@@ -36,7 +36,8 @@ def split_roles(text):
     out = []
     for p in parts:
         p = p.strip(" .;:-–—")
-        if 1 < len(p) <= 40 and not re.search(r"\d{4}", p) and p.lower() not in ("etc",):
+        if 1 < len(p) <= 40 and not re.search(r"\d{4}", p) and p.lower() not in ("etc",) \
+                and not STATUS_ROLE.match(p):
             out.append(p)
     return out
 
@@ -59,7 +60,7 @@ def parse_line(line):
         if body.startswith("]]", i) or body.startswith("}}", i):
             depth -= 1; i += 2; continue
         if depth == 0:
-            for sep in (" – ", " — ", " - ", ": ", " : ", "–", "—"):
+            for sep in (" – ", " — ", " − ", " - ", ": ", " : ", "–", "—", "−"):
                 if body.startswith(sep, i):
                     cut = (i, i + len(sep)); break
             if cut:
@@ -68,6 +69,11 @@ def parse_line(line):
                 paren = i
         i += 1
     in_paren = False
+    if cut is None and ", " in body:
+        # «Nombre, voz, guitarra»: la coma separa el nombre de los papeles si lo que sigue son papeles.
+        k = body.index(", ")
+        if ROLE_WORD.search(strip_markup(body[k + 2:])):
+            cut = (k, k + 2)
     if cut is None and paren is not None:
         # «Nombre (papeles)»: los papeles van entre paréntesis.
         cut = (paren, paren)
@@ -81,7 +87,7 @@ def parse_line(line):
     name = re.sub(r"\s*\([^)]*\)\s*$", "", name).strip()
     if alias:
         name = f"{name}\x00{alias}"
-    if not name or len(name) > 60 or re.search(r"\d{4}", name):
+    if not looks_like_name(name):
         return None
     roles = split_roles(strip_markup(rest))
     # Si el enlace no es del nombre (p. ej. enlace a un instrumento), no se usa.
@@ -89,6 +95,20 @@ def parse_line(line):
             norm(name) not in norm(link):
         link = None
     return name, link, roles
+
+
+ROLE_WORD = re.compile(r"(?i)(voz|voces|vocal|guitar|bajo|bass|bater|drum|teclad|key|piano|percus|coros?\b|"
+                       r"\bdj\b|sint|synth|viol[ií]n|violin|saxo|trompet|trumpet|flaut|flute|produc|programa|"
+                       r"rap|cello|chelo|[oó]rgano|organ|arm[oó]nica|harmonica|banjo|mandolin|ukelele|ukulele|"
+                       r"turntabl|platos|samples?)")
+JUNK_NAME = re.compile(r"(?i)(\[\[|\]\]|\{\{|\}\}|\||=|https?:|^see also|^v[ée]anse?|^list of|^lista de|^anexo|"
+                       r"sources?\b|\btour\b|\bgira\b|^miembros|^members|^former|^current|^antiguos)")
+STATUS_ROLE = re.compile(r"(?i)^(inactiv[oa]|inactive|hiatus|fallecid[oa]|deceased|died|retired|retirad[oa])$")
+
+
+def looks_like_name(name):
+    return bool(name) and len(name) <= 60 and not re.search(r"\d{4}", name) and not JUNK_NAME.search(name) \
+        and "," not in name and len(name.split()) <= 7 and re.search(r"[^\W\d_]", name) is not None
 
 
 def norm(s):
@@ -159,7 +179,7 @@ def infobox_names(field):
         link = first_link(it)
         name = strip_markup(it).strip(" *,}")
         name = re.sub(r"\s*\([^)]*\)\s*$", "", name).strip()
-        if name and len(name) <= 60 and not re.search(r"\d{4}", name):
+        if looks_like_name(name):
             out.append((name, link))
     return out
 
@@ -211,6 +231,11 @@ def merge(wikidata, article_es, article_en):
             return False
         if a == b or (len(a) > 4 and len(b) > 4 and (a in b or b in a)):
             return True
+        wa, wb = a.split(), b.split()
+        # Mismo apellido y un nombre es abreviatura del otro («Oli Sykes» / «Oliver Sykes»).
+        if len(wa) >= 2 and len(wb) >= 2 and wa[-1] == wb[-1] and \
+                (wa[0].startswith(wb[0]) or wb[0].startswith(wa[0])) and min(len(wa[0]), len(wb[0])) >= 3:
+            return True
         return difflib.SequenceMatcher(None, a, b).ratio() >= 0.88
     def find(names, link):
         for e in out:
@@ -230,11 +255,13 @@ def merge(wikidata, article_es, article_en):
             names = name.split("\x00")
             name = names[0]
             e = find(names, link)
-            roles = [role_to_es(x) for x in roles] if lang == "en" else roles
+            roles = [role_to_es(x) for x in roles]
             if e is None:
                 e = dict(name=name, names=list(names), id=None, link=link, roles=[], former=former, src=set())
                 out.append(e)
             e["src"].add(lang)
+            if e["name"] == e["name"].lower() and name != name.lower() and norm(name) == norm(e["name"]):
+                e["name"] = name
             e["names"] += [x for x in names if x not in e["names"]]
             if not e["roles"] and roles:
                 e["roles"] = roles
