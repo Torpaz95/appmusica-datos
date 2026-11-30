@@ -72,7 +72,7 @@ def parse_line(line):
     if cut is None and ", " in body:
         # «Nombre, voz, guitarra»: la coma separa el nombre de los papeles si lo que sigue son papeles.
         k = body.index(", ")
-        if ROLE_WORD.search(strip_markup(body[k + 2:])):
+        if (paren is None or k < paren) and ROLE_WORD.search(strip_markup(body[k + 2:])):
             cut = (k, k + 2)
     if cut is None and paren is not None:
         # «Nombre (papeles)»: los papeles van entre paréntesis.
