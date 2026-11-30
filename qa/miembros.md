@@ -4,13 +4,14 @@
 - Con miembros: solo Wikidata 71 % → combinado 96 %
 - Miembros en total: solo Wikidata 431 → combinado 1674
 - Antiguos miembros: solo Wikidata 77 → combinado 911
-- Miembros con papel: 80 %
+- Miembros con papel: 84 %
+- Papeles sacados del artículo propio del miembro: 66
 
 ## Detalle
 
 ### SS501 (Wikidata: 5)
 - Kim Hyung Joon: — [en+es+wd]
-- Heo Young-saeng: — [en+es+wd]
+- Heo Young-saeng: piano [art+en+es+wd]
 - Park Jung Min: — [en+es+wd]
 - Kim Kyu-jong: — [en+es+wd]
 - Kim Hyun-joong: — [wd]
@@ -44,9 +45,9 @@
 - (antiguo) Seungri: vocalist [en+wd]
 
 ### Erasure (Wikidata: 2)
-- Simon Le Bon: — [wd]
-- Andrew Ivan Bell: — [es+wd]
-- Vince Clarke: — [en+es]
+- Simon Le Bon: Sintetizador, guitarra [art+wd]
+- Andrew Ivan Bell: Voz [art+es+wd]
+- Vince Clarke: Sintetizador, guitarra [art+en+es]
 
 ### The Gathering (Wikidata: 6)
 - (antiguo) Marjolein Kooijman: Bajo [en+es+wd]
@@ -63,11 +64,11 @@
 - (antiguo) Marike Groot: Vocales, Coros [en+es]
 
 ### Opeth (Wikidata: 5)
-- Joakim Svalberg: — [en+es+wd]
-- Martín Méndez: — [en+es+wd]
-- Fredrik Åkesson: — [en+es+wd]
+- Joakim Svalberg: Teclados [art+en+es+wd]
+- Martín Méndez: Bajo [art+en+es+wd]
+- Fredrik Åkesson: Guitarra [art+en+es+wd]
 - Waltteri Väyrynen: — [en+es+wd]
-- Mikael Åkerfeldt: — [en+es+wd]
+- Mikael Åkerfeldt: Voz, guitarra, bajo, piano, teclado [art+en+es+wd]
 
 ### Familia Bach (Wikidata: 3)
 - Erfurt line: — [wd]
@@ -133,7 +134,7 @@
 - Black Flag: — [en]
 - FLAG: — [en]
 - (antiguo) Jim "Kansas" Dearman: — [en]
-- (antiguo) Robo: — [en]
+- (antiguo) Robo: batería [art+en]
 - (antiguo) Austin Sears: — [en]
 - (antiguo) Joseph Noval: — [en]
 - (antiguo) Isaias Gil: — [en]
@@ -142,8 +143,8 @@
 ### Joy Division (Wikidata: 5)
 - (antiguo) Steve Brotherdale: baterista [en+es+wd]
 - (antiguo) Stephen Morris: baterista [en+es+wd]
-- (antiguo) Ian Curtis: cantante principal, guitarrista [en+es+wd]
 - (antiguo) Peter Hook: corista, guitarrista, guitarrista bajo [en+es+wd]
+- (antiguo) Ian Curtis: cantante principal, guitarrista [en+es+wd]
 - (antiguo) Bernard Sumner: guitarrista, guitarrista bajo, tecladista [en+es+wd]
 - Terry Mason: batería [en+es]
 - Tony Tabac: batería [en+es]
@@ -242,7 +243,7 @@
 - (antiguo) Mino Cinélu: percusión, voz, acoustic guitar [en]
 - John Scofield: electric guitar [en]
 - Steve Khan: electric guitar [en]
-- (antiguo) Steve Gadd: — [en]
+- (antiguo) Steve Gadd: batería, percusión [art+en]
 
 ### Talking Heads (Wikidata: 4)
 - (antiguo) Tina Weymouth: bajo, coros [en+es+wd]
@@ -263,8 +264,8 @@
 
 ### Vampire Weekend (Wikidata: 4)
 - Chris Tomson: baterista [en+es+wd]
-- Ezra Koenig: cantante principal [en+es+wd]
 - Chris Baio: guitarrista bajo [en+es+wd]
+- Ezra Koenig: cantante principal [en+es+wd]
 - (antiguo) Rostam Batmanglij: teclados, guitarra, voz [en+es+wd]
 
 ### Metropolitan Opera House (Wikidata: 0)
@@ -466,7 +467,7 @@
 - (antiguo) Glenn Hughes: bajo, coros [en]
 
 ### Control Machete (Wikidata: 1)
-- Fermín IV: — [en+es+wd]
+- Fermín IV: Voz [art+en+es+wd]
 - Antonio Hernández: — [en+es]
 - Patricio Elizalde: — [en+es]
 
@@ -504,10 +505,10 @@
 - Anders Møller: percusión [en]
 - Stian Westerhus: guitarra [en]
 - (antiguo) Sigmund Andreas "Grellmund" Løkken: — [en]
-- (antiguo) Stian "Shagrath" Thoresen: — [en]
+- (antiguo) Stian "Shagrath" Thoresen: voz, guitarra, bajo, batería, teclados [art+en]
 - (antiguo) Torbjørn Heimen Pedersen: Aismal [en]
 - (antiguo) Robin "Mean" Malmberg: — [en]
-- (antiguo) Hugh Steven James Mingay: — [en]
+- (antiguo) Hugh Steven James Mingay: bajo [art+en]
 
 ### Jamiroquai (Wikidata: 15)
 - (antiguo) Howard Whiddett: Ableton Live [en+wd]
@@ -552,8 +553,8 @@
 - (antiguo) Elle Cato: coros [en]
 
 ### M2M (Wikidata: 0)
-- Marit Larsen: — [en+es]
-- Marion Raven: — [en+es]
+- Marit Larsen: Voz, guitarra, piano, celesta, mandolina [art+en+es]
+- Marion Raven: Voz, guitarra acústica, piano, percusión, guitarra eléctrica [art+en+es]
 
 ### America (Wikidata: 3)
 - Gerry Beckley: en Fort Worth, hasta el presente: voz, coros, teclados, guitarras, bajo, armónica [en+es+wd]
@@ -585,7 +586,7 @@
 - (antiguo) Courtney Love: vocalista [en+es+wd]
 - Mike Patton: voz, sintetizadores adicionales [en+es+wd]
 - (antiguo) Jim Martin: guitarra, coros [en+es+wd]
-- (antiguo) Paula Frazer: — [wd]
+- (antiguo) Paula Frazer: guitarra, voz [art+wd]
 - Roddy Bottum: teclado, guitarra rítmica, coros [en+es+wd]
 - (antiguo) Jon Hudson: guitarra líder, coros [en+es+wd]
 - Trey Spruance: guitarra lider, coros [en+es+wd]
@@ -660,7 +661,7 @@
 - (antiguo) Tiwill Duprate: percusión [en]
 - (antiguo) Eric Heigle: percusión, teclados, accordion [en]
 - (antiguo) Adam Etinson: — [en]
-- (antiguo) Sarah Neufeld: — [en]
+- (antiguo) Sarah Neufeld: violín, teclados, percusión, voz [art+en]
 
 ### An Cafe (Wikidata: 0)
 - Miku -: — [en+es]
@@ -690,8 +691,8 @@
 ### Burzum (Wikidata: 0)
 - Erik Lancelot: Vikernes desistió de la idea [es]
 - Øystein Aarseth: tocó la guitarra solista en «War», el gong en «Dungeons of Darkness» [es]
-- Tomas Thormodsæter Haugen: — [es]
-- Varg Vikernes: — [en]
+- Tomas Thormodsæter Haugen: Guitarra, Bajo, Teclado, Batería [art+es]
+- Varg Vikernes: guitarra, bajo, batería, sintetizador, voz [art+en]
 
 ### Steely Dan (Wikidata: 3)
 - (antiguo) Walter Becker: guitarra, bajo, voz principal, coros [en+es+wd]
@@ -730,8 +731,8 @@
 - Sean Hurwitz: guitarrista [en+es+wd]
 - (antiguo) Greg Camp: guitarrista, miembro fundador [en+es+wd]
 - (antiguo) Leroy: guitarrista [en+es+wd]
-- (antiguo) Steven Harwell: cantante principal, miembro fundador [en+es+wd]
 - Paul De Lisle: guitarrista bajo, miembro fundador [en+es+wd]
+- (antiguo) Steven Harwell: cantante principal, miembro fundador [en+es+wd]
 - Michael Klooster: Teclados, programación, coros [en+es]
 - Zach Goode: Vocalista principal [en+es]
 - (antiguo) Mark Cervantes: Percusión, coros [es]
@@ -792,16 +793,16 @@
 - Bob Lewis: guitarra [es+wd]
 
 ### The Saturdays (Wikidata: 5)
-- Rochelle Humes: — [en+es+wd]
-- Frankie Sandford: — [wd]
-- Una Healy: — [en+wd]
+- Rochelle Humes: Voz [art+en+es+wd]
+- Frankie Sandford: Voz [art+wd]
+- Una Healy: Voz, guitarra, piano [art+en+wd]
 - Vanessa White: — [en+es+wd]
-- Mollie King: — [en+es+wd]
-- Frankie Bridge: — [en+es]
-- Una Foden: — [es]
+- Mollie King: Voz [art+en+es+wd]
+- Frankie Bridge: Voz [art+en+es]
+- Una Foden: Voz, guitarra, piano [art+es]
 
 ### Bad Meets Evil (Wikidata: 2)
-- Eminem: — [en+wd]
+- Eminem: Voz [art+en+wd]
 - Royce Da 5'9": — [en+wd]
 
 ### Paradise Lost (Wikidata: 10)
@@ -821,8 +822,8 @@
 - Stephen Edmondson: bajo [en]
 
 ### Gnarls Barkley (Wikidata: 2)
-- Danger Mouse: — [en+es+wd]
-- Cee Lo Green: — [en+es+wd]
+- Danger Mouse: Voz, piano, bajo, guitarra, batería [art+en+es+wd]
+- Cee Lo Green: Voz, piano [art+en+es+wd]
 
 ### Babymetal (Wikidata: 4)
 - Momoko Okazaki: scream [en+wd]
@@ -844,7 +845,7 @@
 - (antiguo) Ryan Neff: Bajo [en+es]
 - (antiguo) Yusuke Hiraga: Guitarra [es]
 - (antiguo) Eiji Matsumoto: Batería [es]
-- Momometal: — [es]
+- Momometal: Voz [art+es]
 - Takayoshi Ohmura: guitarra [en]
 - Riho Sayashi: Avenger [en]
 - Kano Fujihira: Avenger [en]
@@ -958,7 +959,7 @@
 - (antiguo) Alex Casnoff: teclados, coros [en]
 
 ### BGYO (Wikidata: 5)
-- Gelo: — [en+es+wd]
+- Gelo: voz [art+en+es+wd]
 - Akira Morishita: — [en+es+wd]
 - JL: — [en+es+wd]
 - Mikki: — [en+es+wd]
@@ -999,15 +1000,15 @@
 - (antiguo) Ace&nbsp;: bajo [en]
 
 ### Eels (Wikidata: 1)
-- Mark Oliver Everett: — [en+wd]
+- Mark Oliver Everett: Voz, guitarra, piano, bajo, batería [art+en+wd]
 - E: — [es]
 - The Chet: — [en+es]
 - Koool G Murder: — [en+es]
 - P-Boo: — [en+es]
 - Knuckles: — [en+es]
 - Royal Al: — [en+es]
-- (antiguo) Tommy Walter: — [en]
-- (antiguo) Jonathan "Butch" Norton: — [en]
+- (antiguo) Tommy Walter: voz, bajo, guitarra, batería, teclados [art+en]
+- (antiguo) Jonathan "Butch" Norton: batería, percusión, voz, bird calls [art+en]
 
 ### Olsen Brothers (Wikidata: 2)
 - Jørgen Olsen: — [en+es+wd]
@@ -1092,7 +1093,7 @@
 ### 2AM (Wikidata: 0)
 - Changmin: — [en+es]
 - Seulong: — [en+es]
-- Jo Kwon: — [en+es]
+- Jo Kwon: Voz, piano [art+en+es]
 - Jinwoon: — [en+es]
 
 ### Sum 41 (Wikidata: 6)
@@ -1179,7 +1180,7 @@
 - (antiguo) Jennie Vee: bajo, voz [en]
 - (antiguo) Stefan Olsdal: of Placebo [en]
 - (antiguo) Abby Travis: Covered bass for O'Connor [en]
-- (antiguo) Dean Fertita: — [en]
+- (antiguo) Dean Fertita: voz, guitarra, teclados, bajo [art+en]
 - (antiguo) Jon Russo: keyboard on the Zipper Down tour [en]
 - (antiguo) Jack Black a.k.a. Blackjack/Jeff Boyles: voz [en]
 - (antiguo) Dave Grohl a.k.a. Diablo: guitarra [en]
@@ -1197,8 +1198,8 @@
 - (antiguo) Tony Bevilacqua: horns on Heart On [en]
 - (antiguo) Kat Von D: vocals on Heart On [en]
 - (antiguo) Micah Hughes: coros [en]
-- (antiguo) Rat Scabies: — [en]
-- (antiguo) Brent Hinds: — [en]
+- (antiguo) Rat Scabies: batería [art+en]
+- (antiguo) Brent Hinds: guitarra, voz [art+en]
 - (antiguo) See past contributors section: — [en]
 
 ### O'G3NE (Wikidata: 3)
@@ -1215,15 +1216,15 @@
 - Glenn McClelland: teclados, coros [en+es]
 
 ### Rae Sremmurd (Wikidata: 2)
-- Slim Jxmmi: — [en+es+wd]
-- Swae Lee: — [en+es+wd]
+- Slim Jxmmi: Voz [art+en+es+wd]
+- Swae Lee: Voz [art+en+es+wd]
 
 ### VIXX (Wikidata: 1)
 - N: cantante principal, líder de banda [en+es+wd]
-- Leo: — [en+es]
+- Leo: Voz, teclados [art+en+es]
 - Hyuk: — [en+es]
-- (antiguo) Ravi: — [en]
-- (antiguo) Hongbin: — [en]
+- (antiguo) Ravi: voz, teclados, sampler [art+en]
+- (antiguo) Hongbin: voz, guitarra [art+en]
 
 ### HIM (Wikidata: 7)
 - (antiguo) Ville Valo: voz, teclado, guitarra, bajo, batería [en+es+wd]
@@ -1231,8 +1232,8 @@
 - (antiguo) Juhana Rantala: batería [en+es+wd]
 - (antiguo) Jukka Kröger: batería [en+es+wd]
 - (antiguo) Mika Karppinen: batería [en+es+wd]
-- Emerson Burton: — [wd]
-- Migé Amour: — [wd]
+- Emerson Burton: piano, teclado, coros [art+wd]
+- Migé Amour: Bajo [art+wd]
 - (antiguo) Mikko «Mige» Paananen: bajo, coros [en+es]
 - (antiguo) Janne «Burton» Puurtinen: teclado, coros [en+es]
 - (antiguo) Sami «Juippi» Jokilehto: batería [en+es]
@@ -1276,17 +1277,17 @@
 
 ### Union J (Wikidata: 4)
 - JJ Hamblett: — [en+es+wd]
-- George Shelley: — [en+wd]
+- George Shelley: Voz, Guitarra [art+en+wd]
 - Jaymi Hensley: — [en+es+wd]
 - Josh Cuthbert: — [en+wd]
 - (antiguo) Casey Johnson: — [en]
 
 ### Uniting Nations (Wikidata: 1)
-- Paul Keenan: — [en+wd]
+- Paul Keenan: sintetizador [art+en+wd]
 - Daz Sampson: — [en]
 - Nona: — [en]
 - (antiguo) Craig Powell: — [en]
-- (antiguo) Jinian Wilde: — [en]
+- (antiguo) Jinian Wilde: voz [art+en]
 
 ### Sisters of Suffocation (Wikidata: 0)
 - Els Prins: voz [en]
@@ -1354,10 +1355,10 @@
 - Trent Bryson-Dean: drums) --> [en]
 
 ### Nylon Beat (Wikidata: 2)
-- Erin: — [wd]
+- Erin: voz, guitarra [art+wd]
 - Jonna Geagea: — [wd]
 - (antiguo) Jonna Kosonen: — [en]
-- (antiguo) Erin Koivisto: — [en]
+- (antiguo) Erin Koivisto: voz, guitarra [art+en]
 
 ### Bolt Thrower (Wikidata: 9)
 - Gavin Ward: Guitarra rítmica [en+es+wd]
@@ -1394,7 +1395,7 @@
 - John Rigby: — [en]
 - Jerome Alexandre: — [en]
 - (antiguo) Dave Roberts: — [en]
-- (antiguo) Nigel Preston: — [en]
+- (antiguo) Nigel Preston: batería [art+en]
 - (antiguo) Ray Mondo: — [en]
 - (antiguo) Cam Campbell: — [en]
 - (antiguo) Adrian Portas: — [en]
@@ -1411,7 +1412,7 @@
 - The Rzarector: — [es]
 
 ### Lole y Manuel (Wikidata: 2)
-- Manuel Molina Jiménez: — [es+wd]
+- Manuel Molina Jiménez: Guitarra flamenca, voz [art+es+wd]
 - Lole Montoya: — [wd]
 - Dolores Montoya Rodríguez: — [es]
 
@@ -1453,12 +1454,12 @@
 - Earl Van Dyke †: — [en+es]
 - Johnny Griffith †: — [en+es]
 - James Jamerson †: — [en+es]
-- Bob Babbitt †: — [en+es]
+- Bob Babbitt †: Bajo [art+en+es]
 - Richard "Pistol" Allen †: — [en+es]
 - Uriel Jones †: — [en+es]
 - Robert White †: — [es]
 - Eddie "Chank" Willis †: — [en+es]
-- Joe Messina †: — [en+es]
+- Joe Messina †: Guitarra [art+en+es]
 - Wah Wah Watson †: — [es]
 - Jack Ashford: — [en+es]
 - Eddie "Bongo" Brown †: — [en+es]
@@ -1473,12 +1474,12 @@
 - Strings:: — [en]
 - Detroit: Paul Riser: Willie Shorter, David Van De Pitte, Wade Marcus, Johnny Allen, Gil Askey, Ernie Wilkins, Jerry Long, Henry "Hank" Cosby, Slide Hampton, and H. B. Barnum [en]
 - NARAS membership: — [en]
-- Benny Benjamin: — [en]
+- Benny Benjamin: batería [art+en]
 
 ### Los TNT (Wikidata: 0)
 - Nelly Croatto: — [en+es]
 - Tim Croatto: — [en+es]
-- Tony Croatto: — [en+es]
+- Tony Croatto: Guitarra, Voz [art+en+es]
 - (antiguo) es: — [en]
 - (antiguo) Televisión Española: — [en]
 - (antiguo) Yo No Me Marcho de Aquí: — [en]
@@ -1567,7 +1568,7 @@
 - (antiguo) Scott Oord: bajo, coros [en+es]
 - (antiguo) Parker Nelms: batería [en+es]
 - (antiguo) Steve Pullman: batería, teclados [en+es]
-- (antiguo) Wes Borland: — [es]
+- (antiguo) Wes Borland: Guitarra, bajo [art+es]
 
 ### Face to Face (Wikidata: 0)
 - Trever Keith: voz principal, guitarra [en]
@@ -1589,16 +1590,16 @@
 - Evan Gordon: — [en]
 - Geordie Gordon: — [en]
 - Adam Halferty: — [en]
-- Nicholas Thorburn: — [en]
+- Nicholas Thorburn: voz, guitarra, bajo, teclados, batería [art+en]
 - (antiguo) Aaron Harris: — [en]
 - (antiguo) Patrice Agbokou: — [en]
 - (antiguo) Sebastian Chow: — [en]
 - (antiguo) Alexander Chow: — [en]
-- (antiguo) Michael Feuerstack: — [en]
+- (antiguo) Michael Feuerstack: voz, guitarra, lapsteel [art+en]
 - (antiguo) Patrick Gregoire: — [en]
 - (antiguo) Kate Perkins: — [en]
-- (antiguo) Jamie Thompson: — [en]
-- (antiguo) Mike Feuerstack: — [en]
+- (antiguo) Jamie Thompson: batería [art+en]
+- (antiguo) Mike Feuerstack: voz, guitarra, lapsteel [art+en]
 - (antiguo) Luc Laurent: — [en]
 
 ### Archie Bronson Outfit (Wikidata: 0)
@@ -1607,7 +1608,7 @@
 - Mark "Arp" Cleveland: — [es]
 
 ### Foxygen (Wikidata: 2)
-- Jonathan Rado: — [en+es+wd]
+- Jonathan Rado: guitarra, bajo, teclados, sintetizadores [art+en+es+wd]
 - Sam France: — [en+es+wd]
 
 ### Dalriada (Wikidata: 0)
@@ -1778,7 +1779,7 @@
 - Katie Kissoon: coros [en+es]
 
 ### England Dan & John Ford Coley (Wikidata: 1)
-- Dan Seals: — [en+es+wd]
+- Dan Seals: voz, guitarra [art+en+es+wd]
 - John Ford Coley: — [en+es]
 
 ### Strapping Young Lad (Wikidata: 1)
@@ -1874,7 +1875,7 @@
 - (antiguo) John Lennon: cantante, instrumentalista [en+es+wd]
 - (antiguo) Chas Newby: instrumentalista [en+wd]
 - (antiguo) Tommy Moore: instrumentalista [en+wd]
-- Billy Preston: — [en]
+- Billy Preston: voz, teclados [art+en]
 
 ### Queen (Wikidata: 4)
 - (antiguo) Freddie Mercury: voz, piano, teclados, guitarra rítmica [en+es+wd]
@@ -1998,6 +1999,6 @@
 - Yoru: — [en]
 
 ### Café Quijano (Wikidata: 3)
-- Raúl Quijano: — [en+es+wd]
-- Óscar Quijano: — [en+es+wd]
-- Manuel Quijano: — [en+es+wd]
+- Raúl Quijano: Voz, guitarra [art+en+es+wd]
+- Óscar Quijano: Voz, Bajo [art+en+es+wd]
+- Manuel Quijano: Voz, Guitarra, piano [art+en+es+wd]
