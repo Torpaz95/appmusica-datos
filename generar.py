@@ -444,7 +444,11 @@ def main():
                 motivos["no es una persona real"] += 1
                 continue
             desc = e["desc"].get("es") or e["desc"].get("en") or ""
-            if not (descripcion_musical(e["desc"].get("es")) or descripcion_musical(e["desc"].get("en"))):
+            # D14: debe presentarse primero como músico. Si tiene descripción en español y en
+            # inglés, las dos tienen que decirlo («cantante, actor…» en una y «actor, singer…» en
+            # la otra quiere decir que no se dedica principalmente a la música).
+            descs = [x for x in (e["desc"].get("es"), e["desc"].get("en")) if x]
+            if not descs or not all(descripcion_musical(x) for x in descs):
                 motivos["persona sin descripción" if not desc else "descripción no musical"] += 1
                 continue
             tipo = "f" if e["ocup"] & MUJER else "p"
