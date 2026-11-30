@@ -2,10 +2,10 @@
 
 - Bandas de la muestra: 160
 - Con miembros: solo Wikidata 71 % → combinado 96 %
-- Miembros en total: solo Wikidata 431 → combinado 1674
-- Antiguos miembros: solo Wikidata 77 → combinado 911
+- Miembros en total: solo Wikidata 431 → combinado 1666
+- Antiguos miembros: solo Wikidata 77 → combinado 906
 - Miembros con papel: 84 %
-- Papeles sacados del artículo propio del miembro: 66
+- Papeles sacados del artículo propio del miembro: 67
 
 ## Detalle
 
@@ -81,10 +81,10 @@
 - Elísabet Eyþórsdóttir: — [en]
 
 ### Franz Ferdinand (Wikidata: 7)
-- (antiguo) Paul Thomson: baterista [en+es+wd]
-- Audrey Tait: baterista [en+es+wd]
 - Miaoux Miaoux: guitarrista lider, tecladista [wd]
 - Alex Kapranos: cantante principal, guitarrista lider, tecladista [en+es+wd]
+- (antiguo) Paul Thomson: baterista [en+es+wd]
+- Audrey Tait: baterista [en+es+wd]
 - (antiguo) Nick McCarthy: guitarrista rítmico, tecladista [en+es+wd]
 - Bob Hardy: guitarrista bajo, percusionista [en+es+wd]
 - Dino Bardot: guitarrista rítmico [en+es+wd]
@@ -141,10 +141,10 @@
 - (antiguo) Matt Baxter: — [en]
 
 ### Joy Division (Wikidata: 5)
-- (antiguo) Steve Brotherdale: baterista [en+es+wd]
-- (antiguo) Stephen Morris: baterista [en+es+wd]
 - (antiguo) Peter Hook: corista, guitarrista, guitarrista bajo [en+es+wd]
 - (antiguo) Ian Curtis: cantante principal, guitarrista [en+es+wd]
+- (antiguo) Steve Brotherdale: baterista [en+es+wd]
+- (antiguo) Stephen Morris: baterista [en+es+wd]
 - (antiguo) Bernard Sumner: guitarrista, guitarrista bajo, tecladista [en+es+wd]
 - Terry Mason: batería [en+es]
 - Tony Tabac: batería [en+es]
@@ -264,8 +264,8 @@
 
 ### Vampire Weekend (Wikidata: 4)
 - Chris Tomson: baterista [en+es+wd]
-- Chris Baio: guitarrista bajo [en+es+wd]
 - Ezra Koenig: cantante principal [en+es+wd]
+- Chris Baio: guitarrista bajo [en+es+wd]
 - (antiguo) Rostam Batmanglij: teclados, guitarra, voz [en+es+wd]
 
 ### Metropolitan Opera House (Wikidata: 0)
@@ -273,8 +273,6 @@
 ### Blood Red Shoes (Wikidata: 0)
 - Laura-Mary Carter: — [en+es]
 - Steven Ansell: — [en+es]
-- es: — [en]
-- pl: — [en]
 
 ### Bachman-Turner Overdrive (Wikidata: 2)
 - (antiguo) Robbie Bachman: batería, percusión, coros [en+es+wd]
@@ -409,9 +407,9 @@
 ### L'Arc~en~Ciel (Wikidata: 5)
 - Yukihiro Awaji: baterista [en+es+wd]
 - (antiguo) Yasunori Sakurazawa: baterista [en+wd]
-- Tetsuya Ogawa: bajista [en+es+wd]
 - Ken Kitamura: guitarrista [en+es+wd]
 - Hyde: vocalista [en+es+wd]
+- Tetsuya Ogawa: bajista [en+es+wd]
 - (antiguo) Hiro: guitarra [en]
 - (antiguo) Pero: batería [en]
 
@@ -514,18 +512,18 @@
 - (antiguo) Howard Whiddett: Ableton Live [en+wd]
 - Derrick McKenzie: baterista [en+es+wd]
 - Nick Van Gelder: baterista, miembro fundador [en+es+wd]
-- Paul Turner: bajista [en+es+wd]
-- (antiguo) Stuart Zender: bajista, miembro fundador [en+es+wd]
-- (antiguo) Nick Fyffe: bajista [en+es+wd]
+- Jay Kay: cantante principal, miembro fundador [en+es+wd]
 - (antiguo) Simon Bartholomew: guitarrista, miembro fundador [es+wd]
 - (antiguo) Simon Katz: guitarrista [en+es+wd]
 - (antiguo) Glenn Nightingale: guitarrista [es+wd]
 - Rob Harris: guitarrista [en+es+wd]
-- Jay Kay: cantante principal, miembro fundador [en+es+wd]
 - (antiguo) Toby Smith: miembro fundador, tecladista [en+es+wd]
 - Matt Johnson: tecladista [en+es+wd]
 - (antiguo) Sola Akingbola: percusionista [en+es+wd]
 - (antiguo) Wallis Buchanan: miembro fundador [en+es+wd]
+- (antiguo) Stuart Zender: bajista, miembro fundador [en+es+wd]
+- Paul Turner: bajista [en+es+wd]
+- (antiguo) Nick Fyffe: bajista [en+es+wd]
 - Valerie Etienne: coros [en+es]
 - Hazel Fernandez: coros [en+es]
 - Romina Johnson: coros [en+es]
@@ -704,7 +702,6 @@
 - (antiguo) Royce Jones: coros, percusión [en+es]
 - (antiguo) Michael McDonald: teclados, coros [en+es]
 - (antiguo) Jeff Porcaro: batería [es]
-- (antiguo) see List of Steely Dan members: — [en]
 
 ### Voivod (Wikidata: 4)
 - (antiguo) Denis D'Amour: guitarra [en+wd]
@@ -728,11 +725,11 @@
 - (antiguo) Mitch Marine: baterista [en+es+wd]
 - Randy Cooke: baterista [en+es+wd]
 - (antiguo) Michael Urbano: baterista [en+es+wd]
+- (antiguo) Steven Harwell: cantante principal, miembro fundador [en+es+wd]
 - Sean Hurwitz: guitarrista [en+es+wd]
 - (antiguo) Greg Camp: guitarrista, miembro fundador [en+es+wd]
 - (antiguo) Leroy: guitarrista [en+es+wd]
 - Paul De Lisle: guitarrista bajo, miembro fundador [en+es+wd]
-- (antiguo) Steven Harwell: cantante principal, miembro fundador [en+es+wd]
 - Michael Klooster: Teclados, programación, coros [en+es]
 - Zach Goode: Vocalista principal [en+es]
 - (antiguo) Mark Cervantes: Percusión, coros [es]
@@ -961,19 +958,19 @@
 ### BGYO (Wikidata: 5)
 - Gelo: voz [art+en+es+wd]
 - Akira Morishita: — [en+es+wd]
-- JL: — [en+es+wd]
+- JL: — [wd]
 - Mikki: — [en+es+wd]
 - Nate Porcalla: — [en+es+wd]
 
 ### Gorillaz (Wikidata: 9)
 - Remi Kabaka Jr.: baterista, productor musical [en+es+wd]
 - Russel Hobbs: baterista [en+es+wd]
-- Murdoc Niccals: bajista [en+es+wd]
-- (antiguo) Ace: bajista [en+es+wd]
 - Jamie Hewlett: artista [en+es+wd]
+- 2-D: cantante principal, tecladista [en+es+wd]
 - (antiguo) Cyborg Noodle: guitarrista [en+es+wd]
 - Noodle: guitarrista [wd]
-- 2-D: cantante principal, tecladista [en+es+wd]
+- Murdoc Niccals: bajista [en+es+wd]
+- (antiguo) Ace: bajista [en+es+wd]
 - Damon Albarn: voces, teclados, piano, guitarras, bajo, batería, percusión, melódica [en+es+wd]
 - Mike Smith: teclados, coros [es]
 - Jeff Wootton: guitarra líder, guitarra rítmica [es]
@@ -1000,8 +997,7 @@
 - (antiguo) Ace&nbsp;: bajo [en]
 
 ### Eels (Wikidata: 1)
-- Mark Oliver Everett: Voz, guitarra, piano, bajo, batería [art+en+wd]
-- E: — [es]
+- Mark Oliver Everett: Voz, guitarra, piano, bajo, batería [art+wd]
 - The Chet: — [en+es]
 - Koool G Murder: — [en+es]
 - P-Boo: — [en+es]
@@ -1075,7 +1071,6 @@
 - (antiguo) Anže Rozman: live orchestral arrangements [en]
 - (antiguo) Álvaro Domínguez Vázquez: live orchestral arrangements [en]
 - (antiguo) Slavko Avsenik Jr.: orchestral, choir arrangements [en]
-- See the members section: — [en]
 
 ### Tankard (Wikidata: 0)
 - Andreas Geremia o Gerre: voz [en+es]
@@ -1133,7 +1128,6 @@
 - (antiguo) John Bush: voz [es]
 - (antiguo) Rob Caggiano: guitarra líder, coros [es]
 - (antiguo) Dan Nelson: voz [es]
-- (antiguo) See List of former Anthrax members: — [en]
 
 ### Deep Forest (Wikidata: 0)
 - Eric Mouquet: — [en+es]
@@ -1200,7 +1194,6 @@
 - (antiguo) Micah Hughes: coros [en]
 - (antiguo) Rat Scabies: batería [art+en]
 - (antiguo) Brent Hinds: guitarra, voz [art+en]
-- (antiguo) See past contributors section: — [en]
 
 ### O'G3NE (Wikidata: 3)
 - Lisa Vol: — [en+es+wd]
@@ -1220,8 +1213,9 @@
 - Swae Lee: Voz [art+en+es+wd]
 
 ### VIXX (Wikidata: 1)
-- N: cantante principal, líder de banda [en+es+wd]
+- N: cantante principal, líder de banda [wd]
 - Leo: Voz, teclados [art+en+es]
+- Ken: Voz [art+en+es]
 - Hyuk: — [en+es]
 - (antiguo) Ravi: voz, teclados, sampler [art+en]
 - (antiguo) Hongbin: voz, guitarra [art+en]
@@ -1361,6 +1355,7 @@
 - (antiguo) Erin Koivisto: voz, guitarra [art+en]
 
 ### Bolt Thrower (Wikidata: 9)
+- Jo Bench: Bajo [en+es+wd]
 - Gavin Ward: Guitarra rítmica [en+es+wd]
 - (antiguo) Andy Whale: Batería [en+es+wd]
 - Martin Kearns: batería [en+es+wd]
@@ -1369,11 +1364,9 @@
 - (antiguo) Martin van Drunen: Voz [en+es+wd]
 - Barry Thomson: guitarra [en+wd]
 - (antiguo) Alex Thomas: Batería [en+es+wd]
-- Jo Bench: Bajo [en+es+wd]
 - Barry (baz) Thompson: Guitarra líder [es]
 - (antiguo) Alex Tweedy: Bajo [en+es]
 - (antiguo) Alan West: Voz [en+es]
-- (antiguo) See below: — [en]
 
 ### Cymbals Eat Guitars (Wikidata: 0)
 - Joseph D'Agostino: guitarra, voz principal [en]
@@ -1480,7 +1473,6 @@
 - Nelly Croatto: — [en+es]
 - Tim Croatto: — [en+es]
 - Tony Croatto: Guitarra, Voz [art+en+es]
-- (antiguo) es: — [en]
 - (antiguo) Televisión Española: — [en]
 - (antiguo) Yo No Me Marcho de Aquí: — [en]
 - (antiguo) with "Algo prodigioso": — [en]
