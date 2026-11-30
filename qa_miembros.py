@@ -57,10 +57,18 @@ filas, tot = [], dict(bandas=0, con_miembros_wd=0, con_miembros=0, miembros_wd=0
                       antiguos_wd=0, antiguos=0)
 for i in ids:
     v = muestra[i]
-    wdm = [(m, e["name"] or m, sorted(e["roles"]), e["former"]) for m, e in wd[i].items()]
+    wdm = [(m, e["name"] or m, [], e["former"]) for m, e in wd[i].items()]
     es = texts["es"].get(v["titles"].get("es", ""))
     en = texts["en"].get(v["titles"].get("en", ""))
     res = merge(wdm, es, en)
+    from miembros import members_section
+    if any(t and members_section(t) for t in (es, en)):
+        res = [e for e in res if e.get("seen")]
+    for e in res:
+        q = wd[i].get(e.get("id"), {}).get("roles") if e.get("id") else None
+        genericos = {"instrumentalista", "músico", "artista"}
+        if not e["roles"] and q:
+            e["roles"] = [r for r in sorted(q) if r not in genericos]
     pendientes.append((i, res))
 
 
@@ -93,6 +101,22 @@ for e, lang, title in destino:
         if e["roles"]:
             e["src"].add("art")
 
+ids_all = sorted({e["id"] for _, r in pendientes for e in r if e.get("id")})
+muertos = set()
+for k in range(0, len(ids_all), 300):
+    vals2 = " ".join("wd:" + x for x in ids_all[k:k + 300])
+    for x in g.sparql(f"""SELECT ?i WHERE {{ VALUES ?i {{ {vals2} }} ?i wdt:P570 ?d }}"""):
+        muertos.add(g.qid(x["i"]["value"]))
+disueltas = {g.qid(x["b"]["value"]) for x in g.sparql(f"""SELECT ?b WHERE {{ VALUES ?b {{ {vals} }} ?b wdt:P576 ?d }}""")}
+corregidos = 0
+for i, res in pendientes:
+    if i in disueltas:
+        continue
+    for e in res:
+        if e.get("id") in muertos and not e["former"]:
+            e["former"] = True
+            corregidos += 1
+
 for i, res in pendientes:
     v = muestra[i]
     wdm = wd[i]
@@ -115,6 +139,8 @@ L = ["# Prueba de calidad: miembros de bandas", "",
      f"- Antiguos miembros: solo Wikidata {tot['antiguos_wd']} → combinado {tot['antiguos']}",
      f"- Miembros con papel: {pct(tot['con_papel'], tot['miembros'])}",
      f"- Papeles sacados del artículo propio del miembro: {sum(1 for _, r in pendientes for e in r if 'art' in e['src'])}",
+     f"- Fallecidos que figuraban como miembros actuales de bandas en activo (pasados a antiguos): {corregidos}",
+     f"- Bandas disueltas en la muestra: {len(disueltas)}",
      "", "## Detalle", ""]
 for name, n_wd, res in filas:
     L.append(f"### {name} (Wikidata: {n_wd})")

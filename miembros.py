@@ -6,13 +6,14 @@ MEMBER_HEADING = re.compile(
     r"(?i)(miembros|integrantes|componentes|formaci[oó]n|alineaci[oó]n|members|personnel|line-?up)")
 NOT_MEMBERS = re.compile(r"(?i)(l[ií]nea (del|de) tiempo|timeline|cronolog|discograf|galer|referencias|"
                          r"references|tour|gira|premio|award)")
-FORMER = re.compile(r"(?i)(antiguo|antigua|anterior|former|past|pasad|exmiembro|ex miembro|ex-miembro|"
+FORMER = re.compile(r"(?i)(antiguo|antigua|anterior|former|past|pasad|early|primeros|iniciales|exmiembro|ex miembro|ex-miembro|"
                     r"ex integrante|exintegrante|excomponente|ex componente|\bex\b)")
 CURRENT = re.compile(r"(?i)(actual|current|present)")
-TOURING = re.compile(r"(?i)(gira|touring|session|sesi[oó]n|invitad|guest|live|en directo|apoyo|additional|adicional)")
+TOURING = re.compile(r"(?i)(gira|touring|session|sesi[oó]n|invitad|guest|live|en directo|apoyo|additional|adicional|temporar|temporal|other|otros|otras|contribut|colaborad|collaborat|fifth|quinto)")
 
 
 def strip_markup(s):
+    s = s.replace("&nbsp;", " ").replace("&amp;", "&").replace("&ndash;", "–").replace("&mdash;", "—")
     s = re.sub(r"(?is)<ref[^>]*/>|<ref[^>]*>.*?</ref>", "", s)
     s = re.sub(r"(?is)<!--.*?-->", "", s)
     s = re.sub(r"(?is)<small>.*?</small>", "", s)
@@ -44,7 +45,7 @@ def split_roles(text):
 
 def parse_line(line):
     """«* [[Nombre]] – papeles (años)» / «* Nombre: papeles» → (nombre, enlace, papeles)."""
-    body = line.lstrip("*#: ").strip()
+    body = line.replace("&nbsp;", " ").replace("&ndash;", "–").replace("&mdash;", "—").lstrip("*#: ").strip()
     if not body:
         return None
     link = first_link(body)
@@ -260,6 +261,7 @@ def merge(wikidata, article_es, article_en):
                 e = dict(name=name, names=list(names), id=None, link=link, roles=[], former=former, src=set())
                 out.append(e)
             e["src"].add(lang)
+            e["seen"] = True
             if e["name"] == e["name"].lower() and name != name.lower() and norm(name) == norm(e["name"]):
                 e["name"] = name
             e["names"] += [x for x in names if x not in e["names"]]
