@@ -2,7 +2,7 @@
 Escribe qa/miembros.md. Se ejecuta en GitHub (qa.yml)."""
 import json, os, time, urllib.parse, urllib.request
 import generar as g
-from miembros import merge
+from miembros import merge, instruments_from_article
 
 UA = g.UA
 muestra = json.load(open("qa_muestra.json"))
@@ -52,6 +52,7 @@ for x in g.sparql(f"""SELECT ?b ?m ?l ?fin ?r ?rl WHERE {{ VALUES ?b {{ {vals} }
     if "rl" in x:
         e["roles"].add(x["rl"]["value"])
 
+pendientes = []
 filas, tot = [], dict(bandas=0, con_miembros_wd=0, con_miembros=0, miembros_wd=0, miembros=0, con_papel=0,
                       antiguos_wd=0, antiguos=0)
 for i in ids:
@@ -60,15 +61,51 @@ for i in ids:
     es = texts["es"].get(v["titles"].get("es", ""))
     en = texts["en"].get(v["titles"].get("en", ""))
     res = merge(wdm, es, en)
+    pendientes.append((i, res))
+
+
+
+# Paso 3: instrumentos de la ficha del artículo propio de cada miembro sin papel.
+sin_papel = [(i, e) for i, res in pendientes for e in res if not e["roles"]]
+ids_m = sorted({e["id"] for _, e in sin_papel if e.get("id")})
+sl = {}
+for k in range(0, len(ids_m), 300):
+    vals = " ".join("wd:" + x for x in ids_m[k:k + 300])
+    for x in g.sparql(f"""SELECT ?i ?w ?t WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
+        ?a schema:about ?i; schema:isPartOf ?w; schema:name ?t.
+        FILTER(?w IN (<https://es.wikipedia.org/>, <https://en.wikipedia.org/>)) }}"""):
+        sl.setdefault(g.qid(x["i"]["value"]), {})[x["w"]["value"][8:10]] = x["t"]["value"]
+pedir = {"es": set(), "en": set()}
+destino = []
+for i, e in sin_papel:
+    t = sl.get(e.get("id"), {})
+    lang, title = ("es", t["es"]) if "es" in t else (("en", t["en"]) if "en" in t else (None, None))
+    if not title and e.get("link"):
+        lang, title = ("es" if "es" in e["src"] else "en"), e["link"]
+    if title:
+        pedir[lang].add(title)
+        destino.append((e, lang, title))
+textos_m = {l: wikitexts(l, sorted(v)) for l, v in pedir.items()}
+for e, lang, title in destino:
+    txt = textos_m[lang].get(title)
+    if txt and not e["roles"]:
+        e["roles"] = instruments_from_article(txt)
+        if e["roles"]:
+            e["src"].add("art")
+
+for i, res in pendientes:
+    v = muestra[i]
+    wdm = wd[i]
     tot["bandas"] += 1
     tot["con_miembros_wd"] += bool(wdm)
     tot["con_miembros"] += bool(res)
     tot["miembros_wd"] += len(wdm)
     tot["miembros"] += len(res)
     tot["con_papel"] += sum(1 for e in res if e["roles"])
-    tot["antiguos_wd"] += sum(1 for m in wdm if m[3])
+    tot["antiguos_wd"] += sum(1 for m in wdm.values() if m["former"])
     tot["antiguos"] += sum(1 for e in res if e["former"])
     filas.append((v["name"], len(wdm), res))
+
 
 pct = lambda a, b: f"{100 * a / max(b, 1):.0f} %"
 L = ["# Prueba de calidad: miembros de bandas", "",
@@ -76,7 +113,9 @@ L = ["# Prueba de calidad: miembros de bandas", "",
      f"- Con miembros: solo Wikidata {pct(tot['con_miembros_wd'], tot['bandas'])} → combinado {pct(tot['con_miembros'], tot['bandas'])}",
      f"- Miembros en total: solo Wikidata {tot['miembros_wd']} → combinado {tot['miembros']}",
      f"- Antiguos miembros: solo Wikidata {tot['antiguos_wd']} → combinado {tot['antiguos']}",
-     f"- Miembros con papel: {pct(tot['con_papel'], tot['miembros'])}", "", "## Detalle", ""]
+     f"- Miembros con papel: {pct(tot['con_papel'], tot['miembros'])}",
+     f"- Papeles sacados del artículo propio del miembro: {sum(1 for _, r in pendientes for e in r if 'art' in e['src'])}",
+     "", "## Detalle", ""]
 for name, n_wd, res in filas:
     L.append(f"### {name} (Wikidata: {n_wd})")
     for e in res:
@@ -86,3 +125,4 @@ for name, n_wd, res in filas:
 os.makedirs("qa", exist_ok=True)
 open("qa/miembros.md", "w").write("\n".join(L))
 print("\n".join(L[:8]))
+

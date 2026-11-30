@@ -272,3 +272,19 @@ def merge(wikidata, article_es, article_en):
                 if any(norm(name) == norm(s[0].split("\x00")[0]) for s in section):
                     e["former"] = former
     return out
+
+
+def instruments_from_article(text):
+    field = infobox_field(text, ["instrumento", "instrumentos", "instrument", "instruments"])
+    if not field:
+        return []
+    flat = re.sub(r"(?i)<br\s*/?>", ",", field)
+    flat = re.sub(r"(?i)\{\{\s*(hlist|flatlist|plainlist|ubl|unbulleted list)\s*\|", "", flat)
+    flat = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", flat).replace("}}", "")
+    flat = re.sub(r"[|*•]", ",", flat)
+    out = []
+    for r in split_roles(strip_markup(flat)):
+        r = role_to_es(r)
+        if r not in out:
+            out.append(r)
+    return out[:5]
