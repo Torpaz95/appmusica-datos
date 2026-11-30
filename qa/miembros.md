@@ -2,7 +2,7 @@
 
 - Bandas de la muestra: 160
 - Con miembros: solo Wikidata 71 % → combinado 96 %
-- Miembros en total: solo Wikidata 431 → combinado 1673
+- Miembros en total: solo Wikidata 431 → combinado 1674
 - Antiguos miembros: solo Wikidata 77 → combinado 911
 - Miembros con papel: 80 %
 
@@ -142,9 +142,9 @@
 ### Joy Division (Wikidata: 5)
 - (antiguo) Steve Brotherdale: baterista [en+es+wd]
 - (antiguo) Stephen Morris: baterista [en+es+wd]
+- (antiguo) Ian Curtis: cantante principal, guitarrista [en+es+wd]
 - (antiguo) Peter Hook: corista, guitarrista, guitarrista bajo [en+es+wd]
 - (antiguo) Bernard Sumner: guitarrista, guitarrista bajo, tecladista [en+es+wd]
-- (antiguo) Ian Curtis: cantante principal, guitarrista [en+es+wd]
 - Terry Mason: batería [en+es]
 - Tony Tabac: batería [en+es]
 
@@ -263,8 +263,8 @@
 
 ### Vampire Weekend (Wikidata: 4)
 - Chris Tomson: baterista [en+es+wd]
-- Chris Baio: guitarrista bajo [en+es+wd]
 - Ezra Koenig: cantante principal [en+es+wd]
+- Chris Baio: guitarrista bajo [en+es+wd]
 - (antiguo) Rostam Batmanglij: teclados, guitarra, voz [en+es+wd]
 
 ### Metropolitan Opera House (Wikidata: 0)
@@ -420,9 +420,9 @@
 - Ryan Tedder: voz principal, teclados, piano, guitarra, percusión, occasional bass [en+es+wd]
 - Brent Kutzle: bajo, violonchelo, coros, teclados, guitarra rítmica [en+es+wd]
 - Eddie Fisher: batería, percusión, occasional backing vocals [en+es+wd]
-- Brian Willett: coros, batería, percusión) [en+es+wd]
-- (antiguo) Jerrod Bettis (batería: percusión) [en+es]
-- (antiguo) Tim Myers (bajo: guitarra, teclados, percusión, batería, coros) [en+es]
+- Brian Willett: teclados, coros, batería, percusión [en+es+wd]
+- (antiguo) Jerrod Bettis: batería, percusión [en+es]
+- (antiguo) Tim Myers: bajo, guitarra, teclados, percusión, batería, coros [en+es]
 
 ### Death Angel (Wikidata: 1)
 - Rob Cavestany: guitarra líder, coros [en+es+wd]
@@ -522,9 +522,9 @@
 - Rob Harris: guitarrista [en+es+wd]
 - Jay Kay: cantante principal, miembro fundador [en+es+wd]
 - (antiguo) Toby Smith: miembro fundador, tecladista [en+es+wd]
-- (antiguo) Wallis Buchanan: miembro fundador [en+es+wd]
-- (antiguo) Sola Akingbola: percusionista [en+es+wd]
 - Matt Johnson: tecladista [en+es+wd]
+- (antiguo) Sola Akingbola: percusionista [en+es+wd]
+- (antiguo) Wallis Buchanan: miembro fundador [en+es+wd]
 - Valerie Etienne: coros [en+es]
 - Hazel Fernandez: coros [en+es]
 - Romina Johnson: coros [en+es]
@@ -620,9 +620,9 @@
 
 ### Riva (Wikidata: 1)
 - (antiguo) Emilija Kokić: voz [en+es+wd]
-- (antiguo) Dalibor Musap (teclado: voz) [en+es]
-- (antiguo) Nenad Nakić (bajo: voz) [en+es]
-- (antiguo) Zvonimir Zrilić (guitarra: voz) [en+es]
+- (antiguo) Dalibor Musap: teclado, voz [en+es]
+- (antiguo) Nenad Nakić: bajo, voz [en+es]
+- (antiguo) Zvonimir Zrilić: guitarra, voz [en+es]
 - (antiguo) Boško Colić: batería [en+es]
 
 ### Lake Malawi (Wikidata: 1)
@@ -685,7 +685,7 @@
 
 ### Fyr og Flamme (Wikidata: 2)
 - Laurits Emanuel: Morten Fillipsen, Laurits Emanuel started a family, Elisabeth, and their two sons, Hannibal, Isak [en+es+wd]
-- Jesper Groth: — [en+es+wd]
+- Jesper Groth: comedian, "Yes no maybe", "Sygeplejeskolen" [en+es+wd]
 
 ### Burzum (Wikidata: 0)
 - Erik Lancelot: Vikernes desistió de la idea [es]
@@ -730,8 +730,8 @@
 - Sean Hurwitz: guitarrista [en+es+wd]
 - (antiguo) Greg Camp: guitarrista, miembro fundador [en+es+wd]
 - (antiguo) Leroy: guitarrista [en+es+wd]
-- Paul De Lisle: guitarrista bajo, miembro fundador [en+es+wd]
 - (antiguo) Steven Harwell: cantante principal, miembro fundador [en+es+wd]
+- Paul De Lisle: guitarrista bajo, miembro fundador [en+es+wd]
 - Michael Klooster: Teclados, programación, coros [en+es]
 - Zach Goode: Vocalista principal [en+es]
 - (antiguo) Mark Cervantes: Percusión, coros [es]
@@ -805,16 +805,16 @@
 - Royce Da 5'9": — [en+wd]
 
 ### Paradise Lost (Wikidata: 10)
-- (antiguo) Matthew Archer: Batería [en+es+wd]
-- (antiguo) Lee Morris: Batería [en+es+wd]
-- (antiguo) Waltteri Väyrynen: Batería [en+es+wd]
-- (antiguo) Guido Montanarini: Batería [en+es+wd]
-- Jeff Singer: Batería [en+es+wd]
 - Nick Holmes: Voz [en+es+wd]
 - Gregor Mackintosh: Guitarra [en+es+wd]
 - Steve Edmondson: Bajo [en+es+wd]
 - (antiguo) Adrian Erlandsson: Batería [en+es+wd]
 - Aaron Aedy: Guitarra [en+es+wd]
+- (antiguo) Matthew Archer: Batería [en+es+wd]
+- (antiguo) Lee Morris: Batería [en+es+wd]
+- (antiguo) Waltteri Väyrynen: Batería [en+es+wd]
+- (antiguo) Guido Montanarini: Batería [en+es+wd]
+- Jeff Singer: Batería [en+es+wd]
 - (antiguo) Peter Damin: Batería [es]
 - (antiguo) Matt Heron: Batería [es]
 - (antiguo) Andy Corns: guitarra [es]
@@ -1267,7 +1267,8 @@
 
 ### The Luchagors (Wikidata: 0)
 - Amy Dumas: voz [en]
-- Shane Morton (guitar: vocals) [en]
+- Shane Morton: guitarra, voz [en]
+- Jay Hedberg: bajo, voz [en]
 - Racci Shay: batería [en]
 - (antiguo) Troy King: batería [en]
 
@@ -1324,7 +1325,7 @@
 - (antiguo) Jakob Nystrom: teclados [en+es]
 
 ### Killer (Wikidata: 3)
-- Siiri Nordin: piano) [en+es+wd]
+- Siiri Nordin: voz, piano [en+es+wd]
 - Teijo Jämsä: batería [en+es+wd]
 - (antiguo) Tuomas Norvio: guitarra [en+es+wd]
 - (antiguo) Timo Huhtala: bajo [en+es]
@@ -1912,10 +1913,10 @@
 - (antiguo) Kyle Christener: bajo [en+es]
 
 ### Bring Me the Horizon (Wikidata: 4)
-- Oliver Sykes: voz principal [en+es+wd]
-- Lee Malia: guitarra líder [en+es+wd]
 - Matt Nicholls: batería [en+es+wd]
 - Matt Kean: bajo [en+es+wd]
+- Oliver Sykes: voz principal [en+es+wd]
+- Lee Malia: guitarra líder [en+es+wd]
 - (antiguo) Curtis Ward: guitarra rítmica [en+es]
 - (antiguo) Jona Weinhofen: guitarra rítmica, teclados, coros [en+es]
 - (antiguo) Jordan Fish: teclado, programación, coros [en+es]
@@ -1976,11 +1977,11 @@
 - (antiguo) Auri: voz [en]
 
 ### Héroes del Silencio (Wikidata: 4)
-- (antiguo) Pedro Andreu: batería, percusión [en+es+wd]
-- (antiguo) Juan Valdivia: con su hermano Pedro, miembro fundador de Zumo de Vidrio [en+es+wd]
-- (antiguo) Joaquín Cardiel: bajo, coros [en+es+wd]
+- (antiguo) Pedro Andreu: Zaragoza [en+es+wd]
+- (antiguo) Juan Valdivia: Zaragoza, con su hermano Pedro, miembro fundador de Zumo de Vidrio [en+es+wd]
+- (antiguo) Joaquín Cardiel: Zaragoza [en+es+wd]
 - (antiguo) Enrique Bunbury: tocando también la guitarra acústica [en+es+wd]
-- (antiguo) Alan Boguslavsky (Los Ángeles: ocupando su lugar Gonzalo Valdivia [en+es]
+- (antiguo) Alan Boguslavsky: Los Ángeles, ocupando su lugar Gonzalo Valdivia [en+es]
 - Gonzalo Valdivia: autor de varios proyectos musicales [es]
 
 ### Rise of the Northstar (Wikidata: 0)
