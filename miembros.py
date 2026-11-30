@@ -101,13 +101,13 @@ ROLE_WORD = re.compile(r"(?i)(voz|voces|vocal|guitar|bajo|bass|bater|drum|teclad
                        r"\bdj\b|sint|synth|viol[ií]n|violin|saxo|trompet|trumpet|flaut|flute|produc|programa|"
                        r"rap|cello|chelo|[oó]rgano|organ|arm[oó]nica|harmonica|banjo|mandolin|ukelele|ukulele|"
                        r"turntabl|platos|samples?)")
-JUNK_NAME = re.compile(r"(?i)(\[\[|\]\]|\{\{|\}\}|\||=|https?:|^see also|^v[ée]anse?|^list of|^lista de|^anexo|"
+JUNK_NAME = re.compile(r"(?i)(\[\[|\]\]|\{\{|\}\}|\||=|https?:|^see\b|\bsection\b|\bsecci[oó]n\b|contributors|colaboradores|^v[ée]anse?|^list of|^lista de|^anexo|"
                        r"sources?\b|\btour\b|\bgira\b|^miembros|^members|^former|^current|^antiguos)")
 STATUS_ROLE = re.compile(r"(?i)^(inactiv[oa]|inactive|hiatus|fallecid[oa]|deceased|died|retired|retirad[oa])$")
 
 
 def looks_like_name(name):
-    return bool(name) and len(name) <= 60 and not re.search(r"\d{4}", name) and not JUNK_NAME.search(name) \
+    return 3 <= len(name) <= 60 and not re.search(r"\d{4}", name) and not JUNK_NAME.search(name) \
         and "," not in name and len(name.split()) <= 7 and re.search(r"[^\W\d_]", name) is not None
 
 
