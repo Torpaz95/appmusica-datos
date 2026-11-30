@@ -1,0 +1,32 @@
+name: Prueba de calidad de miembros
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - miembros.py
+      - qa_miembros.py
+      - .github/workflows/qa.yml
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python qa_miembros.py
+      - name: Guardar el informe
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qa/
+          git commit -m "Informe de calidad de miembros" || exit 0
+          git pull --rebase -X theirs
+          git push
