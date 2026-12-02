@@ -35,7 +35,7 @@ UA = "AppMusica-datos/0.1 (https://github.com/Torpaz95/appmusica-datos)"
 ENDPOINT = "https://query.wikidata.org/sparql"
 SALIDA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "datos")
 LOTE = 400  # artistas por consulta de detalles
-CABECERA = ["id", "tipo", "fama", "nombre", "alias", "anio", "pais", "papel", "foto"]
+CABECERA = ["id", "tipo", "fama", "nombre", "alias", "anio", "pais", "papel", "foto", "fallecido"]
 
 # Papel principal que muestra la app («Cantante», «Guitarrista»...). Debe coincidir con
 # PERSON_ROLES y GROUP_ROLES de la app (WikidataRepository.kt).
@@ -212,7 +212,7 @@ def candidatos(propiedad, valor, extra=""):
 def detalles(ids):
     vals = " ".join("wd:" + i for i in ids)
     d = {i: dict(nombres={}, alias=set(), desc={}, wp=0, tipos=set(), anio=None, pais=None,
-                 ocup=set(), titulos={}, foto=None)
+                 ocup=set(), titulos={}, foto=None, fallecido=False)
          for i in ids}
 
     # Número de Wikipedias con artículo (las webs *.wikipedia.org/ entre sus enlaces).
@@ -267,6 +267,11 @@ def detalles(ids):
             archivo = urllib.parse.unquote(x["foto"]["value"].rsplit("/", 1)[-1]).replace("_", " ")
             if archivo:
                 d[qid(x["i"]["value"])]["foto"] = archivo
+
+    # Fallecidos (fecha de defunción en Wikidata): la app pone «· †» junto a su nombre.
+    for x in sparql(f"""SELECT DISTINCT ?i WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
+        ?i wdt:P570 ?m }}"""):
+        d[qid(x["i"]["value"])]["fallecido"] = True
 
     # País: de origen (grupos) o nacionalidad (personas). «wdt:» da solo los valores principales
     # (si en Wikidata hay uno marcado como preferido, solo ese).
@@ -472,7 +477,8 @@ def main():
         alias = sorted({a for a in set(e["nombres"].values()) | set(e["titulos"].values()) | e["alias"]
                         if a != nombre})
         artistas.append(dict(id=i, tipo=tipo, fama=e["wp"], nombre=nombre, alias=alias,
-                             anio=e["anio"], pais=e["pais"], papel=papel, foto=e["foto"]))
+                             anio=e["anio"], pais=e["pais"], papel=papel, foto=e["foto"],
+                             fallecido=e["fallecido"] and i in personas))
 
     artistas.sort(key=lambda a: (-a["fama"], a["nombre"]))
     ruta = os.path.join(SALIDA, "artistas.tsv.gz")
@@ -483,7 +489,7 @@ def main():
             f.write("\t".join([a["id"], a["tipo"], str(a["fama"]), limpio(a["nombre"]),
                                "|".join(limpio(x) for x in a["alias"]),
                                str(a["anio"] or ""), a["pais"] or "", a["papel"],
-                               limpio(a["foto"] or "")]) + "\n")
+                               limpio(a["foto"] or ""), "1" if a["fallecido"] else ""]) + "\n")
     tam = os.path.getsize(ruta)
 
     n_p = sum(a["tipo"] != "g" for a in artistas)
@@ -498,6 +504,7 @@ def main():
     sin_anio = sum(a["anio"] is None for a in artistas)
     sin_pais = sum(a["pais"] is None for a in artistas)
     con_foto = sum(bool(a.get("foto")) for a in artistas)
+    fallecidos = sum(bool(a.get("fallecido")) for a in artistas)
     casos = casos_de_prueba(artistas)
     L = [f"# Informe de calidad — {fecha}", ""]
     if prueba:
@@ -507,6 +514,7 @@ def main():
           f"- Sin año: {num(sin_anio)} ({pct(sin_anio)})",
           f"- Sin país: {num(sin_pais)} ({pct(sin_pais)})",
           f"- Con foto: {num(con_foto)} ({pct(con_foto)})",
+          f"- Fallecidos: {num(fallecidos)} ({pct(fallecidos)})",
           f"- Tiempo de generación: {(time.time() - t0) / 60:.0f} min", "",
           "## Descartados", ""]
     L += [f"- {m}: {num(n)}" for m, n in motivos.most_common()]
