@@ -1,0 +1,31 @@
+name: Prueba de calidad de años de las bandas
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - qa_anios.py
+      - .github/workflows/qa-anios.yml
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python qa_anios.py
+      - name: Guardar el resultado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qa/
+          git commit -m "Prueba de calidad de años de las bandas" || exit 0
+          git pull --rebase -X theirs
+          git push
