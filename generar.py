@@ -212,7 +212,7 @@ def candidatos(propiedad, valor, extra=""):
 def detalles(ids):
     vals = " ".join("wd:" + i for i in ids)
     d = {i: dict(nombres={}, alias=set(), desc={}, wp=0, tipos=set(), anio=None, pais=None,
-                 ocup=set(), titulos={}, foto=None, fallecido=False)
+                 ocup=set(), titulos={}, foto=None, fallecido=False, seudonimos=set())
          for i in ids}
 
     # Número de Wikipedias con artículo (las webs *.wikipedia.org/ entre sus enlaces).
@@ -267,6 +267,24 @@ def detalles(ids):
             archivo = urllib.parse.unquote(x["foto"]["value"].rsplit("/", 1)[-1]).replace("_", " ")
             if archivo:
                 d[qid(x["i"]["value"])]["foto"] = archivo
+
+    # Otros nombres con los que se le puede buscar: seudónimo o nombre artístico (P742), apodo
+    # (P1449) y nombre de nacimiento (P1477). Así «Woodkid» y «Yoann Lemoine» encuentran al mismo
+    # artista. Los seudónimos sirven además para mostrarlo con su nombre artístico (ver más abajo).
+    for x in sparql(f"""SELECT ?i ?v ?p WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
+        {{ ?i wdt:P742 ?v BIND("s" AS ?p) }} UNION {{ ?i wdt:P1449 ?v BIND("a" AS ?p) }}
+        UNION {{ ?i wdt:P1477 ?v BIND("a" AS ?p) }} }}"""):
+        texto = x["v"]["value"].strip()
+        lengua = x["v"].get("xml:lang", "")
+        # Solo en escritura latina (los de otros alfabetos no se pueden teclear aquí).
+        if not texto or not re.fullmatch(r"[\w\s.'’&!?+\-,/()]+", texto) or re.search(r"[^\x00-\u024f\s’]", texto):
+            continue
+        if lengua and lengua not in ("es", "en", "mul", "fr", "de", "it", "pt"):
+            continue
+        e = d[qid(x["i"]["value"])]
+        e["alias"].add(texto)
+        if x["p"]["value"] == "s":
+            e["seudonimos"].add(texto.lower())
 
     # Fallecidos (fecha de defunción en Wikidata): la app pone «· †» junto a su nombre.
     for x in sparql(f"""SELECT DISTINCT ?i WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
@@ -379,6 +397,10 @@ CASOS = [
     ("depp", [], ["Johnny Depp"], 10**9),
     ("scarlett", [], ["Scarlett Johansson"], 10**9),
     ("hannah mont", [], ["Hannah Montana"], 10**9),
+    # Nombre artístico y nombre real (03/12/2026): se muestra el artístico y se encuentra por los dos.
+    ("woodkid", ["Woodkid"], [], 3),
+    ("yoann lemoine", ["Woodkid"], [], 3),
+    ("matthew sanders", ["M. Shadows"], [], 5),
 ]
 
 
@@ -439,6 +461,7 @@ def main():
                 print(f"  detalles: lote {n}/{len(lotes)} ({(time.time() - t0) / 60:.0f} min)", flush=True)
 
     motivos = Counter()
+    motivos_nombre = Counter()
     artistas = []
     for i in ids:
         e = info.get(i)
@@ -448,8 +471,13 @@ def main():
         if e["wp"] == 0:
             motivos["sin artículo en Wikipedia"] += 1
             continue
-        nombre = (e["titulos"].get("es") or e["nombres"].get("es") or e["titulos"].get("en")
-                  or e["nombres"].get("en") or e["nombres"].get("mul"))
+        candidatos = [x for x in (e["titulos"].get("es"), e["nombres"].get("es"), e["titulos"].get("en"),
+                                  e["nombres"].get("en"), e["nombres"].get("mul")) if x]
+        # Nombre artístico antes que el real: si uno de los nombres es su seudónimo, ese (Woodkid y
+        # no Yoann Lemoine). Igual que en la ficha de la app.
+        nombre = next((x for x in candidatos if x.lower() in e["seudonimos"]), None) or next(iter(candidatos), None)
+        if nombre and candidatos and nombre != candidatos[0]:
+            motivos_nombre["nombre artístico en vez del real"] += 1
         if not nombre:
             motivos["sin nombre en español, inglés ni multilingüe"] += 1
             continue
@@ -474,8 +502,13 @@ def main():
                 continue
             tipo = "g"
             papel = next((r for r in PAPELES_GRUPO if r in e["tipos"]), "")
-        alias = sorted({a for a in set(e["nombres"].values()) | set(e["titulos"].values()) | e["alias"]
-                        if a != nombre})
+        todos = set(e["nombres"].values()) | set(e["titulos"].values()) | e["alias"]
+        # Personas, sin los nombres de en medio: «Matthew Charles Sanders» también como «Matthew Sanders».
+        for a in (list(todos) if i in personas else []):
+            partes = a.split()
+            if len(partes) >= 3 and not any(p.lower() in ("de", "del", "la", "van", "von", "da", "di", "y", "and", "the") for p in partes):
+                todos.add(partes[0] + " " + partes[-1])
+        alias = sorted({a for a in todos if a != nombre})
         artistas.append(dict(id=i, tipo=tipo, fama=e["wp"], nombre=nombre, alias=alias,
                              anio=e["anio"], pais=e["pais"], papel=papel, foto=e["foto"],
                              fallecido=e["fallecido"] and i in personas))
@@ -515,6 +548,7 @@ def main():
           f"- Sin país: {num(sin_pais)} ({pct(sin_pais)})",
           f"- Con foto: {num(con_foto)} ({pct(con_foto)})",
           f"- Fallecidos: {num(fallecidos)} ({pct(fallecidos)})",
+          f"- Con su nombre artístico en vez del real: {num(motivos_nombre['nombre artístico en vez del real'])}",
           f"- Tiempo de generación: {(time.time() - t0) / 60:.0f} min", "",
           "## Descartados", ""]
     L += [f"- {m}: {num(n)}" for m, n in motivos.most_common()]
