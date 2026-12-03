@@ -471,12 +471,17 @@ def main():
         if e["wp"] == 0:
             motivos["sin artículo en Wikipedia"] += 1
             continue
-        candidatos = [x for x in (e["titulos"].get("es"), e["nombres"].get("es"), e["titulos"].get("en"),
+        nombres_posibles = [x for x in (e["titulos"].get("es"), e["nombres"].get("es"), e["titulos"].get("en"),
                                   e["nombres"].get("en"), e["nombres"].get("mul")) if x]
         # Nombre artístico antes que el real: si uno de los nombres es su seudónimo, ese (Woodkid y
         # no Yoann Lemoine). Igual que en la ficha de la app.
-        nombre = next((x for x in candidatos if x.lower() in e["seudonimos"]), None) or next(iter(candidatos), None)
-        if nombre and candidatos and nombre != candidatos[0]:
+        normal = next(iter(nombres_posibles), None)
+        # No vale como nombre artístico uno que solo añade nombres al de siempre («Tyler Robert
+        # Joseph» en vez de «Tyler Joseph»): eso es el nombre completo, no un seudónimo.
+        def solo_amplia(x):
+            return normal is not None and len(x.split()) > len(normal.split()) and set(normal.lower().split()) <= set(x.lower().split())
+        nombre = next((x for x in nombres_posibles if x.lower() in e["seudonimos"] and not solo_amplia(x)), None) or normal
+        if nombre and nombres_posibles and nombre != nombres_posibles[0]:
             motivos_nombre["nombre artístico en vez del real"] += 1
         if not nombre:
             motivos["sin nombre en español, inglés ni multilingüe"] += 1
