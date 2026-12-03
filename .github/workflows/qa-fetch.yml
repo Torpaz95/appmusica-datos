@@ -1,0 +1,23 @@
+name: Descarga de datos para pruebas
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [qa/urls.txt]
+
+jobs:
+  descargar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python qa_fetch.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: respuestas
+          path: qa_respuestas.jsonl.gz
+          retention-days: 3
