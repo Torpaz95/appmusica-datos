@@ -1,8 +1,2 @@
-https://es.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageimages&piprop=name&pilicense=free&titles=Steven+LaBrie
-https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageprops&ppprop=wikibase_item&titles=Jenny+Frost
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q240485&props=claims%7Csitelinks&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
-https://es.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageimages&piprop=name&pilicense=free&titles=Kerry+Katona
-https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageimages&piprop=name&pilicense=free&titles=Jenny+Frost
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q6183538%7CQ6832869%7CQ5406552%7CQ3496153&props=claims%7Csitelinks&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q6607%7CQ3497972%7CQ48996%7CQ1618971%7CQ1441251%7CQ2332817%7CQ322297%7CQ1441274&props=claims%7Csitelinks&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q132133740&props=claims%7Csitelinks&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
+https://es.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=revisions&rvprop=content&rvslots=main&titles=Guitarra
+https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=revisions&rvprop=content&rvslots=main&titles=Lucas+Harwood
