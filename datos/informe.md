@@ -1,19 +1,19 @@
-# Informe de calidad — 2026-12-04 00:25 UTC
+# Informe de calidad — 2026-12-04 03:11 UTC
 
-- Artistas en la lista: **318.159** (229.548 personas, 88.611 grupos)
+- Artistas en la lista: **318.165** (229.554 personas, 88.611 grupos)
 - Tamaño del archivo: **7,7 MB**
-- Sin año: 47.981 (15.1 %)
-- Sin país: 30.946 (9.7 %)
-- Con foto: 110.160 (34.6 %)
-- Fallecidos: 83.155 (26.1 %)
+- Sin año: 47.983 (15.1 %)
+- Sin país: 30.947 (9.7 %)
+- Con foto: 110.162 (34.6 %)
+- Fallecidos: 83.156 (26.1 %)
 - Con su nombre artístico en vez del real: 536
-- Tiempo de generación: 15 min
+- Tiempo de generación: 31 min
 
 ## Descartados
 
-- descripción no musical: 47.519
+- descripción no musical: 47.520
 - persona sin descripción: 36.903
-- sin nombre en español, inglés ni multilingüe: 21.569
+- sin nombre en español, inglés ni multilingüe: 21.570
 - sin artículo en Wikipedia: 8.273
 
 ## Casos de prueba de las reglas de búsqueda (D14)
@@ -29,11 +29,11 @@
 | stones | ✅ |  | The Rolling Stones, 12 Stones, The Stones, Stonesilk, Age of Stones |
 | rosal | ✅ |  | Rosalía, Arisa, Rosalyn Tureck |
 | bring me | ✅ |  | Bring Me the Horizon |
-| metal | ✅ |  | Metallica, Rob Halford, MF DOOM, Metal Church, Eagles of Death Metal |
+| metal | ✅ |  | Metallica, MF DOOM, Metal Church, Eagles of Death Metal, Metalium |
 | los del r | ✅ |  | Los del Río |
-| camaron | ✅ |  | Camarón de la Isla, Cam, La Susi |
+| camaron | ✅ |  | Camarón de la Isla, Cam, Manuel Blanco Camarón |
 | bad bun | ✅ |  | Bad Bunny |
-| br | ✅ |  | Britney Spears, Bruno Mars, Bruce Springsteen, Dr. Dre, Brian May |
+| br | ✅ |  | Britney Spears, Bruno Mars, Bruce Springsteen, Brian May, Bryan Adams |
 | depp | ✅ |  | Ludwig Deppe, Buddy Deppenschmidt, Gay for Johnny Depp, Depp Jones, Dëppegéisser |
 | scarlett | ✅ |  | Debrah Scarlett, Scarlett la Queen, Scarlett Santana, Scarlett Stevens, Scarlett and Black |
 | hannah mont | ✅ |  |  |
