@@ -539,7 +539,10 @@ def main():
             tipo = "g"
             papel = next((r for r in PAPELES_GRUPO if r in e["tipos"]), "")
         # Nombres oficiales: etiquetas, títulos de Wikipedia, seudónimos y nombre de nacimiento.
-        oficiales = set(e["nombres"].values()) | set(e["titulos"].values()) | e["oficiales_extra"] | e["nacimiento"]
+        # Los seudónimos de Wikidata (P742) a veces son apodos («El Presidente», «Hova», «Weezy»): solo
+        # cuentan si son el nombre que se muestra o el mismo nombre escrito de otra forma.
+        base = set(e["nombres"].values()) | set(e["titulos"].values()) | e["nacimiento"] | {nombre}
+        oficiales = base | {a for a in e["oficiales_extra"] if es_forma_del_nombre(a, base, i in personas)}
         # De los «también conocido como» de Wikidata, solo los que son el mismo nombre escrito de otra
         # forma («Jay Z», «Oli Sykes» de Oliver Sykes, «M Shadows»), no apodos ni motes («King of Pop»,
         # «El Presidente», «The Boss») (petición del propietario, 04/12/2026).
