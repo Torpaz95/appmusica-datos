@@ -212,7 +212,8 @@ def candidatos(propiedad, valor, extra=""):
 def detalles(ids):
     vals = " ".join("wd:" + i for i in ids)
     d = {i: dict(nombres={}, alias=set(), desc={}, wp=0, tipos=set(), anio=None, pais=None,
-                 ocup=set(), titulos={}, foto=None, fallecido=False, seudonimos=set())
+                 ocup=set(), titulos={}, foto=None, fallecido=False, seudonimos=set(), nacimiento=set(),
+                 oficiales_extra=set())
          for i in ids}
 
     # Número de Wikipedias con artículo (las webs *.wikipedia.org/ entre sus enlaces).
@@ -268,12 +269,13 @@ def detalles(ids):
             if archivo:
                 d[qid(x["i"]["value"])]["foto"] = archivo
 
-    # Otros nombres con los que se le puede buscar: seudónimo o nombre artístico (P742), apodo
-    # (P1449) y nombre de nacimiento (P1477). Así «Woodkid» y «Yoann Lemoine» encuentran al mismo
-    # artista. Los seudónimos sirven además para mostrarlo con su nombre artístico (ver más abajo).
+    # Otros nombres con los que se le puede buscar: seudónimo o nombre artístico (P742) y nombre de
+    # nacimiento (P1477). Así «Woodkid» y «Yoann Lemoine» encuentran al mismo artista. Los apodos
+    # (P1449: «The Boss», «El Presidente»…) NO: el buscador es serio, solo nombre real o artístico
+    # (petición del propietario, 04/12/2026). Los seudónimos sirven además para mostrarlo con su
+    # nombre artístico (ver más abajo).
     for x in sparql(f"""SELECT ?i ?v ?p WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
-        {{ ?i wdt:P742 ?v BIND("s" AS ?p) }} UNION {{ ?i wdt:P1449 ?v BIND("a" AS ?p) }}
-        UNION {{ ?i wdt:P1477 ?v BIND("a" AS ?p) }} }}"""):
+        {{ ?i wdt:P742 ?v BIND("s" AS ?p) }} UNION {{ ?i wdt:P1477 ?v BIND("b" AS ?p) }} }}"""):
         texto = x["v"]["value"].strip()
         lengua = x["v"].get("xml:lang", "")
         # Solo en escritura latina (los de otros alfabetos no se pueden teclear aquí).
@@ -282,9 +284,11 @@ def detalles(ids):
         if lengua and lengua not in ("es", "en", "mul", "fr", "de", "it", "pt"):
             continue
         e = d[qid(x["i"]["value"])]
-        e["alias"].add(texto)
         if x["p"]["value"] == "s":
             e["seudonimos"].add(texto.lower())
+            e["oficiales_extra"].add(texto)
+        else:
+            e["nacimiento"].add(texto)
 
     # Fallecidos (fecha de defunción en Wikidata): la app pone «· †» junto a su nombre.
     for x in sparql(f"""SELECT DISTINCT ?i WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
@@ -336,6 +340,33 @@ ARTICULOS = {"the", "a", "an", "el", "la", "los", "las", "le", "les", "l", "il",
              "gli", "o", "os", "as", "die", "der", "das", "de", "het", "en"}
 
 
+def _simple(t):
+    t = unicodedata.normalize("NFD", t.lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    ps = re.sub(r"[^a-z0-9]+", " ", t).split()
+    while len(ps) > 1 and ps[0] in ARTICULOS:
+        ps = ps[1:]
+    return ps
+
+
+def es_forma_del_nombre(alias, oficiales, persona):
+    """El alias es el mismo nombre escrito de otra forma (no un apodo)."""
+    a = _simple(alias)
+    if not a:
+        return False
+    for o in oficiales:
+        b = _simple(o)
+        if not b:
+            continue
+        if "".join(a) == "".join(b):  # «Jay Z» / «Jay-Z», «ACDC» / «AC/DC»
+            return True
+        # Personas: mismo apellido y mismo comienzo del nombre («Oli Sykes» / «Oliver Sykes»,
+        # «M Shadows» / «M. Shadows», «Michael Joseph Jackson» / «Michael Jackson»).
+        if persona and len(a) >= 2 and len(b) >= 2 and a[-1] == b[-1] and a[0][0] == b[0][0]:
+            return True
+    return False
+
+
 def palabras(texto):
     return [w for w in re.split(r"[\W_]+", sin_tildes(texto)) if w]
 
@@ -383,7 +414,7 @@ CASOS = [
     ("brown", ["Chris Brown"], [], 10),
     ("moz", ["Wolfgang Amadeus Mozart"], [], 5),
     ("beeth", ["Ludwig van Beethoven"], [], 3),
-    ("boss", ["Bruce Springsteen"], [], 10),
+    # Apodos fuera del buscador (04/12/2026): «boss» ya no da Bruce Springsteen.
     ("beatles", ["The Beatles"], [], 1),
     ("rolling", ["The Rolling Stones"], [], 3),
     ("stones", ["The Rolling Stones"], [], 10),
@@ -507,7 +538,12 @@ def main():
                 continue
             tipo = "g"
             papel = next((r for r in PAPELES_GRUPO if r in e["tipos"]), "")
-        todos = set(e["nombres"].values()) | set(e["titulos"].values()) | e["alias"]
+        # Nombres oficiales: etiquetas, títulos de Wikipedia, seudónimos y nombre de nacimiento.
+        oficiales = set(e["nombres"].values()) | set(e["titulos"].values()) | e["oficiales_extra"] | e["nacimiento"]
+        # De los «también conocido como» de Wikidata, solo los que son el mismo nombre escrito de otra
+        # forma («Jay Z», «Oli Sykes» de Oliver Sykes, «M Shadows»), no apodos ni motes («King of Pop»,
+        # «El Presidente», «The Boss») (petición del propietario, 04/12/2026).
+        todos = oficiales | {a for a in e["alias"] if es_forma_del_nombre(a, oficiales, i in personas)}
         # Personas, sin los nombres de en medio: «Matthew Charles Sanders» también como «Matthew Sanders».
         for a in (list(todos) if i in personas else []):
             partes = a.split()
