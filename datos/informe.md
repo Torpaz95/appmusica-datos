@@ -1,45 +1,44 @@
-# Informe de calidad — 2026-12-03 20:56 UTC
+# Informe de calidad — 2026-12-04 00:25 UTC
 
-- Artistas en la lista: **318.154** (229.543 personas, 88.611 grupos)
-- Tamaño del archivo: **8,5 MB**
-- Sin año: 47.977 (15.1 %)
-- Sin país: 31.027 (9.8 %)
+- Artistas en la lista: **318.159** (229.548 personas, 88.611 grupos)
+- Tamaño del archivo: **7,7 MB**
+- Sin año: 47.981 (15.1 %)
+- Sin país: 30.946 (9.7 %)
 - Con foto: 110.160 (34.6 %)
-- Fallecidos: 83.154 (26.1 %)
+- Fallecidos: 83.155 (26.1 %)
 - Con su nombre artístico en vez del real: 536
-- Tiempo de generación: 19 min
+- Tiempo de generación: 15 min
 
 ## Descartados
 
-- descripción no musical: 47.518
-- persona sin descripción: 36.901
+- descripción no musical: 47.519
+- persona sin descripción: 36.903
 - sin nombre en español, inglés ni multilingüe: 21.569
-- sin artículo en Wikipedia: 8.270
+- sin artículo en Wikipedia: 8.273
 
 ## Casos de prueba de las reglas de búsqueda (D14)
 
 | Búsqueda | Resultado | Fallos | Primeros resultados |
 |---|---|---|---|
-| cyrus | ✅ |  | Miley Cyrus, Ol' Dirty Bastard, Billy Ray Cyrus, Noah Cyrus, Hins Cheung |
-| brown | ✅ |  | James Brown, Brown Eyed Girls, Chris Brown, Dave Baksh, Les Brown |
-| moz | ✅ |  | Wolfgang Amadeus Mozart, Morrissey, Juan Crisóstomo de Arriaga, Leopold Mozart, Leszek Możdżer |
+| cyrus | ✅ |  | Miley Cyrus, Billy Ray Cyrus, Noah Cyrus, Cyrus Chestnut, Trace Cyrus |
+| brown | ✅ |  | James Brown, Brown Eyed Girls, Chris Brown, Les Brown, Mel B |
+| moz | ✅ |  | Wolfgang Amadeus Mozart, Leopold Mozart, Mozart Camargo Guarnieri, Maria Anna Mozart, Constanze Mozart |
 | beeth | ✅ |  | Ludwig van Beethoven, Beethova Obas, Camper Van Beethoven |
-| boss | ✅ |  | Bruce Springsteen, Rick Ross, Ramsey Lewis, Bosson, Daddy Yankee |
 | beatles | ✅ |  | The Beatles |
 | rolling | ✅ |  | The Rolling Stones, Rolling Quartz, Rolling Blackouts Coastal Fever |
 | stones | ✅ |  | The Rolling Stones, 12 Stones, The Stones, Stonesilk, Age of Stones |
 | rosal | ✅ |  | Rosalía, Arisa, Rosalyn Tureck |
 | bring me | ✅ |  | Bring Me the Horizon |
-| metal | ✅ |  | Metallica, Rob Halford, Alter Bridge, MF DOOM, Metal Church |
+| metal | ✅ |  | Metallica, Rob Halford, MF DOOM, Metal Church, Eagles of Death Metal |
 | los del r | ✅ |  | Los del Río |
-| camaron | ✅ |  | Camarón de la Isla, Cam, Elvis Martínez |
+| camaron | ✅ |  | Camarón de la Isla, Cam, La Susi |
 | bad bun | ✅ |  | Bad Bunny |
-| br | ✅ |  | Johannes Brahms, Britney Spears, Bruno Mars, Bruce Springsteen, Dr. Dre |
+| br | ✅ |  | Britney Spears, Bruno Mars, Bruce Springsteen, Dr. Dre, Brian May |
 | depp | ✅ |  | Ludwig Deppe, Buddy Deppenschmidt, Gay for Johnny Depp, Depp Jones, Dëppegéisser |
 | scarlett | ✅ |  | Debrah Scarlett, Scarlett la Queen, Scarlett Santana, Scarlett Stevens, Scarlett and Black |
 | hannah mont | ✅ |  |  |
 | woodkid | ✅ |  | Woodkid |
 | yoann lemoine | ✅ |  | Woodkid |
-| matthew sanders | ✅ |  | M. Shadows |
+| matthew sanders | ❌ | «M. Shadows» no aparece |  |
 
-**21 de 21 casos correctos.**
+**19 de 20 casos correctos.**
