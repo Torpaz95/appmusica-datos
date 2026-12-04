@@ -1,2 +1,1 @@
-https://es.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageimages&piprop=name&pilicense=free&titles=Eddy+Duffy%7CMichael+MacNeil%7CKenny+Hyslop%7CTony+Donald
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q6183538%7CQ6832869%7CQ3496153%7CQ5406552&props=claims%7Csitelinks&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
+https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageimages&piprop=name&pilicense=free&titles=Michael+Wilk%7CGoldy+McJohn%7CRushton+Moreve
