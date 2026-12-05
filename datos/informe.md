@@ -1,11 +1,11 @@
-# Informe de calidad — 2026-12-05 15:03 UTC
+# Informe de calidad — 2026-12-05 15:35 UTC
 
-- Artistas en la lista: **318.198** (229.567 personas, 88.631 grupos)
+- Artistas en la lista: **318.199** (229.567 personas, 88.632 grupos)
 - Tamaño del archivo: **7,7 MB**
-- Sin año: 47.509 (14.9 %)
-- Sin país: 30.971 (9.7 %)
+- Sin año: 47.463 (14.9 %)
+- Sin país: 31.007 (9.7 %)
 - Con foto: 110.162 (34.6 %)
-- Fallecidos: 83.221 (26.2 %)
+- Fallecidos: 83.234 (26.2 %)
 - Con su nombre artístico en vez del real: 535
 - Tiempo de generación: 31 min
 
