@@ -312,7 +312,7 @@ def detalles(ids):
     # actual (Beethoven: Electorado de Colonia), para dar el país de hoy (Alemania).
     nacio = {}
     for x in sparql(f"""SELECT ?i ?c WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
-        ?i wdt:P19|wdt:P740 ?lugar. ?lugar wdt:P17 ?pa. ?pa wdt:P297 ?c }}"""):
+        ?i wdt:P19|wdt:P740 ?lugar. ?lugar wdt:P17 ?pa. ?pa wdt:P297 ?c. FILTER NOT EXISTS {{ ?pa wdt:P576 [] }} }}"""):
         nacio.setdefault(qid(x["i"]["value"]), set()).add(x["c"]["value"])
     gentilicios = gentilicios_paises()
     for i, opciones in paises.items():
