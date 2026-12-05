@@ -298,8 +298,8 @@ def detalles(ids):
     # País: de origen (grupos) o nacionalidad (personas). «wdt:» da solo los valores principales
     # (si en Wikidata hay uno marcado como preferido, solo ese).
     paises = {i: set() for i in vivos}
-    # Los estados que ya no existen (Unión Soviética, Yugoslavia…) no cuentan: en su lugar, el país de
-    # hoy donde nació (D17; caso Shavo Odadjian: salía «Rusia» por la Unión Soviética).
+    # Los estados que ya no existen (Unión Soviética, Yugoslavia…) no cuentan; si solo tiene de esos,
+    # el país de hoy donde nació (D17; caso Shavo Odadjian: salía «Rusia» por la Unión Soviética).
     desaparecido = set()
     for x in sparql(f"""SELECT ?i ?c ?fin WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
         ?i wdt:P495|wdt:P27 ?pa. ?pa wdt:P297 ?c. OPTIONAL {{ ?pa wdt:P576 ?fin }} }}"""):
@@ -319,8 +319,6 @@ def detalles(ids):
             if len(nacio.get(i, ())) == 1:
                 d[i]["pais"] = next(iter(nacio[i]))
             continue
-        if i in desaparecido:
-            opciones = opciones | nacio.get(i, set())
         en_nacimiento = sorted(c for c in opciones if c in nacio.get(i, ()))
         d[i]["pais"] = (en_nacimiento or sorted(opciones))[0]
     return d
