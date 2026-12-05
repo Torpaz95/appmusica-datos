@@ -318,7 +318,7 @@ def detalles(ids):
     for i, opciones in paises.items():
         # Primero, el país que dice su descripción, como se le presenta (D17, 05/12/2026; caso Shavo
         # Odadjian: «Armenian-American bassist» → Armenia, no Estados Unidos ni «Rusia»).
-        por_descripcion = pais_por_descripcion(d[i]["desc"], nacio.get(i, set()), gentilicios)
+        por_descripcion = pais_por_descripcion(d[i]["desc"], opciones | nacio.get(i, set()), nacio.get(i, set()), gentilicios)
         if por_descripcion:
             d[i]["pais"] = por_descripcion
             continue
@@ -332,15 +332,6 @@ def detalles(ids):
 
 
 _GENTILICIOS = None
-# Gentilicios que Wikidata no pone en el país (las naciones del Reino Unido, formas comunes).
-GENTILICIOS_EXTRA = {
-    "GB": ["english", "scottish", "welsh", "northern irish", "ingles", "inglesa", "escoces", "escocesa",
-           "gales", "galesa", "britanico", "britanica", "british"],
-    "US": ["american", "estadounidense", "norteamericano", "norteamericana"],
-    "KR": ["south korean", "korean", "surcoreano", "surcoreana"],
-}
-
-
 def gentilicios_paises():
     """Gentilicios en inglés y español de cada país actual («armenian», «armenio», «armenia»…)."""
     global _GENTILICIOS
@@ -356,18 +347,23 @@ def gentilicios_paises():
             if x["d"].get("xml:lang") == "es":
                 formas.add(gen[:-1] + "a" if gen.endswith("o") else gen + "a" if gen[-1] in "nlsz" else gen)
             g.setdefault(x["c"]["value"], set()).update(formas)
-        for c, extra in GENTILICIOS_EXTRA.items():
-            g.setdefault(c, set()).update(extra)
+        # Los que faltan en Wikidata (Ucrania, el español de Armenia…), de la tabla gentilicios.py.
+        from gentilicios import GENTILICIOS
+        for c, extra in GENTILICIOS.items():
+            for gen in extra:
+                gen = re.sub(r"[^a-z]+", " ", gen).strip()
+                g.setdefault(c, set()).update({gen, gen[:-1] + "a" if gen.endswith("o") else gen + "a" if gen[-1] in "nlsz" else gen})
         _GENTILICIOS = g
     return _GENTILICIOS
 
 
-def pais_por_descripcion(descripciones, nacimiento, gentilicios):
+def pais_por_descripcion(descripciones, candidatos, nacimiento, gentilicios):
     """País según cómo presentan al artista sus descripciones (inglés y español).
 
     Si nombran el país donde nació, ese (Shavo Odadjian: «Armenian-American», nacido en Ereván →
     Armenia; Carlos Santana: «mexicano nacionalizado estadounidense» → México). Si no, el primero que
-    nombran (Freddie Mercury: «British singer» → Reino Unido).
+    nombran (Freddie Mercury: «British singer» → Reino Unido). Solo cuentan sus nacionalidades y el país
+    donde nació: las descripciones a veces están mal (Usher: «Venezuelan singer») y entonces no se usan.
     """
     nombrados = []
     for lengua in ("en", "es"):
@@ -379,7 +375,7 @@ def pais_por_descripcion(descripciones, nacimiento, gentilicios):
                 if pos >= 0:
                     hallados.append((pos, -len(gen), c))
         for _, _, c in sorted(hallados):
-            if c not in nombrados:
+            if c in candidatos and c not in nombrados:
                 nombrados.append(c)
     if not nombrados:
         return None
