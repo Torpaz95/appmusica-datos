@@ -1,8 +1,1 @@
-https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P297&entity=Q35
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q1748%7CQ35%7CQ756617%7CQ997481%7CQ216961%7CQ211756%7CQ37073%7CQ517415%7CQ287329%7CQ1369910%7CQ1319904%7CQ517584%7CQ488205%7CQ177220%7CQ17172850%7CQ2252262%7CQ130857%7CQ52954%7CQ6607%7CQ36834%7CQ183945%7CQ753110&props=labels&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
-https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P297&entity=Q1108445
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q36036%7CQ164193%7CQ212%7CQ11399%7CQ11366%7CQ183504%7CQ484641%7CQ217467%7CQ2622781%7CQ4139748%7CQ4170245%7CQ4175005%7CQ20066280%7CQ17172850%7CQ6607%7CQ177220%7CQ753110%7CQ36834%7CQ128309%7CQ386854%7CQ46185%7CQ5994%7CQ158852%7CQ855091&props=labels&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q1748%7CQ35%7CQ756617%7CQ38848%7CQ132438%7CQ313818%7CQ17172850%7CQ52954%7CQ177220%7CQ753110%7CQ36834&props=labels&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q36036%7CQ164193%7CQ212&props=labels&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q36036%7CQ164193%7CQ212%7CQ37073%7CQ211756%7CQ11700058%7CQ205049&props=labels&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
-https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=Q1748%7CQ35%7CQ756617%7CQ29999&props=labels&languages=es%7Cen%7Cmul&sitefilter=eswiki%7Cenwiki
+https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P576&entity=Q35
