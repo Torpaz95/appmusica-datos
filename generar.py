@@ -298,9 +298,15 @@ def detalles(ids):
     # País: de origen (grupos) o nacionalidad (personas). «wdt:» da solo los valores principales
     # (si en Wikidata hay uno marcado como preferido, solo ese).
     paises = {i: set() for i in vivos}
-    for x in sparql(f"""SELECT ?i ?c WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
-        ?i wdt:P495|wdt:P27 ?pa. ?pa wdt:P297 ?c }}"""):
-        paises[qid(x["i"]["value"])].add(x["c"]["value"])
+    # Los estados que ya no existen (Unión Soviética, Yugoslavia…) no cuentan: en su lugar, el país de
+    # hoy donde nació (D17; caso Shavo Odadjian: salía «Rusia» por la Unión Soviética).
+    desaparecido = set()
+    for x in sparql(f"""SELECT ?i ?c ?fin WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
+        ?i wdt:P495|wdt:P27 ?pa. ?pa wdt:P297 ?c. OPTIONAL {{ ?pa wdt:P576 ?fin }} }}"""):
+        if "fin" in x:
+            desaparecido.add(qid(x["i"]["value"]))
+        else:
+            paises[qid(x["i"]["value"])].add(x["c"]["value"])
     # País actual del lugar de nacimiento (personas) o de formación (grupos). Sirve para elegir
     # entre varias nacionalidades y, si la nacionalidad es un estado histórico sin código
     # actual (Beethoven: Electorado de Colonia), para dar el país de hoy (Alemania).
@@ -313,6 +319,8 @@ def detalles(ids):
             if len(nacio.get(i, ())) == 1:
                 d[i]["pais"] = next(iter(nacio[i]))
             continue
+        if i in desaparecido:
+            opciones = opciones | nacio.get(i, set())
         en_nacimiento = sorted(c for c in opciones if c in nacio.get(i, ()))
         d[i]["pais"] = (en_nacimiento or sorted(opciones))[0]
     return d
@@ -530,8 +538,13 @@ def main():
                 motivos["persona sin descripción" if not desc else "descripción no musical"] += 1
                 continue
             tipo = "f" if e["ocup"] & MUJER else "p"
-            papel = (papel_por_descripcion(e["desc"].get("es")) or papel_por_descripcion(e["desc"].get("en"))
-                     or next((r for r in PAPELES_PERSONA if r in e["ocup"]), ""))
+            # D17: el primer papel concreto de la descripción (es o en); «músico» solo si no hay otro
+            # (caso Shavo Odadjian: «músico estadounidense» / «Armenian-American bassist» → Bajista).
+            concretos = [x for x in (papel_por_descripcion(e["desc"].get("es")), papel_por_descripcion(e["desc"].get("en")))
+                         if x and x != MUSICO]
+            papel = (concretos[0] if concretos else None) or next((r for r in PAPELES_PERSONA if r in e["ocup"] and r != MUSICO), None) \
+                or (papel_por_descripcion(e["desc"].get("es")) or papel_por_descripcion(e["desc"].get("en"))
+                    or next((r for r in PAPELES_PERSONA if r in e["ocup"]), ""))
         else:
             if not (e["tipos"] & grupo_set):
                 motivos["ya no figura como grupo musical"] += 1
