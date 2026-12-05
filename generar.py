@@ -316,8 +316,16 @@ def detalles(ids):
         nacio.setdefault(qid(x["i"]["value"]), set()).add(x["c"]["value"])
     gentilicios = gentilicios_paises()
     for i, opciones in paises.items():
-        # Primero, el país que dice su descripción, como se le presenta (D17, 05/12/2026; caso Shavo
-        # Odadjian: «Armenian-American bassist» → Armenia, no Estados Unidos ni «Rusia»).
+        # Personas (05/12/2026): el país donde nacieron, el mismo que la ficha muestra como «Lugar de
+        # nacimiento», para que nunca se contradigan (caso Serj Tankian: Beirut → Líbano). Su
+        # nacionalidad, si es otra, la muestra la ficha aparte.
+        if HUMANO in d[i]["tipos"] and nacio.get(i):
+            nacidos = nacio[i]
+            d[i]["pais"] = next(iter(nacidos)) if len(nacidos) == 1 else (
+                pais_por_descripcion(d[i]["desc"], nacidos, nacidos, gentilicios) or sorted(nacidos)[0])
+            continue
+        # Si no se sabe dónde nació (y en grupos), el país que dice su descripción, como se le
+        # presenta (D17; caso Shavo Odadjian: «Armenian-American bassist» → Armenia, nunca «Rusia»).
         por_descripcion = pais_por_descripcion(d[i]["desc"], opciones | nacio.get(i, set()), nacio.get(i, set()), gentilicios)
         if por_descripcion:
             d[i]["pais"] = por_descripcion
