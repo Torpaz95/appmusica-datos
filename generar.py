@@ -317,10 +317,8 @@ def detalles(ids):
     gentilicios = gentilicios_paises()
     for i, opciones in paises.items():
         # Primero, el país que dice su descripción, como se le presenta (D17, 05/12/2026; caso Shavo
-        # Odadjian: «Armenian-American bassist» → Armenia, no Estados Unidos ni «Rusia»). Solo entre
-        # sus nacionalidades y el país donde nació.
-        candidatos = opciones | nacio.get(i, set())
-        por_descripcion = pais_por_descripcion(d[i]["desc"], candidatos, gentilicios)
+        # Odadjian: «Armenian-American bassist» → Armenia, no Estados Unidos ni «Rusia»).
+        por_descripcion = pais_por_descripcion(d[i]["desc"], nacio.get(i, set()), gentilicios)
         if por_descripcion:
             d[i]["pais"] = por_descripcion
             continue
@@ -350,29 +348,45 @@ def gentilicios_paises():
         g = {}
         for x in sparql("""SELECT ?c ?d WHERE { ?pa wdt:P297 ?c. FILTER NOT EXISTS { ?pa wdt:P576 [] }
             ?pa wdt:P1549 ?d. FILTER(LANG(?d) = "en" || LANG(?d) = "es") }"""):
-            g.setdefault(x["c"]["value"], set()).add(sin_tildes(x["d"]["value"]).lower().strip())
+            gen = re.sub(r"[^a-z]+", " ", sin_tildes(x["d"]["value"]).lower()).strip()
+            if len(gen) < 4:
+                continue
+            formas = {gen}
+            # Femenino en español («mexicano» → «mexicana», «aleman» → «alemana»).
+            if x["d"].get("xml:lang") == "es":
+                formas.add(gen[:-1] + "a" if gen.endswith("o") else gen + "a" if gen[-1] in "nlsz" else gen)
+            g.setdefault(x["c"]["value"], set()).update(formas)
         for c, extra in GENTILICIOS_EXTRA.items():
             g.setdefault(c, set()).update(extra)
         _GENTILICIOS = g
     return _GENTILICIOS
 
 
-def pais_por_descripcion(descripciones, candidatos, gentilicios):
-    """El país cuyo gentilicio sale antes en la descripción (inglés y, si no, español)."""
+def pais_por_descripcion(descripciones, nacimiento, gentilicios):
+    """País según cómo presentan al artista sus descripciones (inglés y español).
+
+    Si nombran el país donde nació, ese (Shavo Odadjian: «Armenian-American», nacido en Ereván →
+    Armenia; Carlos Santana: «mexicano nacionalizado estadounidense» → México). Si no, el primero que
+    nombran (Freddie Mercury: «British singer» → Reino Unido).
+    """
+    nombrados = []
     for lengua in ("en", "es"):
         texto = " " + re.sub(r"[^a-z]+", " ", sin_tildes(descripciones.get(lengua) or "").lower()) + " "
-        mejor = None
-        for c in candidatos:
-            for gen in gentilicios.get(c, ()):
-                gen = re.sub(r"[^a-z]+", " ", gen).strip()
-                if not gen:
-                    continue
+        hallados = []
+        for c, gens in gentilicios.items():
+            for gen in gens:
                 pos = texto.find(" " + gen + " ")
-                if pos >= 0 and (mejor is None or pos < mejor[0] or (pos == mejor[0] and len(gen) > mejor[2])):
-                    mejor = (pos, c, len(gen))
-        if mejor:
-            return mejor[1]
-    return None
+                if pos >= 0:
+                    hallados.append((pos, -len(gen), c))
+        for _, _, c in sorted(hallados):
+            if c not in nombrados:
+                nombrados.append(c)
+    if not nombrados:
+        return None
+    for c in nombrados:
+        if c in nacimiento:
+            return c
+    return nombrados[0]
 
 
 FALLIDOS = []
