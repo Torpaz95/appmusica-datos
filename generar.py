@@ -314,7 +314,16 @@ def detalles(ids):
     for x in sparql(f"""SELECT ?i ?c WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
         ?i wdt:P19|wdt:P740 ?lugar. ?lugar wdt:P17 ?pa. ?pa wdt:P297 ?c }}"""):
         nacio.setdefault(qid(x["i"]["value"]), set()).add(x["c"]["value"])
+    gentilicios = gentilicios_paises()
     for i, opciones in paises.items():
+        # Primero, el país que dice su descripción, como se le presenta (D17, 05/12/2026; caso Shavo
+        # Odadjian: «Armenian-American bassist» → Armenia, no Estados Unidos ni «Rusia»). Solo entre
+        # sus nacionalidades y el país donde nació.
+        candidatos = opciones | nacio.get(i, set())
+        por_descripcion = pais_por_descripcion(d[i]["desc"], candidatos, gentilicios)
+        if por_descripcion:
+            d[i]["pais"] = por_descripcion
+            continue
         if not opciones:
             if len(nacio.get(i, ())) == 1:
                 d[i]["pais"] = next(iter(nacio[i]))
@@ -322,6 +331,48 @@ def detalles(ids):
         en_nacimiento = sorted(c for c in opciones if c in nacio.get(i, ()))
         d[i]["pais"] = (en_nacimiento or sorted(opciones))[0]
     return d
+
+
+_GENTILICIOS = None
+# Gentilicios que Wikidata no pone en el país (las naciones del Reino Unido, formas comunes).
+GENTILICIOS_EXTRA = {
+    "GB": ["english", "scottish", "welsh", "northern irish", "ingles", "inglesa", "escoces", "escocesa",
+           "gales", "galesa", "britanico", "britanica", "british"],
+    "US": ["american", "estadounidense", "norteamericano", "norteamericana"],
+    "KR": ["south korean", "korean", "surcoreano", "surcoreana"],
+}
+
+
+def gentilicios_paises():
+    """Gentilicios en inglés y español de cada país actual («armenian», «armenio», «armenia»…)."""
+    global _GENTILICIOS
+    if _GENTILICIOS is None:
+        g = {}
+        for x in sparql("""SELECT ?c ?d WHERE { ?pa wdt:P297 ?c. FILTER NOT EXISTS { ?pa wdt:P576 [] }
+            ?pa wdt:P1549 ?d. FILTER(LANG(?d) = "en" || LANG(?d) = "es") }"""):
+            g.setdefault(x["c"]["value"], set()).add(sin_tildes(x["d"]["value"]).lower().strip())
+        for c, extra in GENTILICIOS_EXTRA.items():
+            g.setdefault(c, set()).update(extra)
+        _GENTILICIOS = g
+    return _GENTILICIOS
+
+
+def pais_por_descripcion(descripciones, candidatos, gentilicios):
+    """El país cuyo gentilicio sale antes en la descripción (inglés y, si no, español)."""
+    for lengua in ("en", "es"):
+        texto = " " + re.sub(r"[^a-z]+", " ", sin_tildes(descripciones.get(lengua) or "").lower()) + " "
+        mejor = None
+        for c in candidatos:
+            for gen in gentilicios.get(c, ()):
+                gen = re.sub(r"[^a-z]+", " ", gen).strip()
+                if not gen:
+                    continue
+                pos = texto.find(" " + gen + " ")
+                if pos >= 0 and (mejor is None or pos < mejor[0] or (pos == mejor[0] and len(gen) > mejor[2])):
+                    mejor = (pos, c, len(gen))
+        if mejor:
+            return mejor[1]
+    return None
 
 
 FALLIDOS = []
