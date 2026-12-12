@@ -1,0 +1,301 @@
+# Informe de discos — 2026-12-12 14:44 UTC
+
+- Discos: **195.877**
+- Tamaño: **3,8 MB**
+- Con año: 186.048
+- Con artículo en inglés: 152.972
+- Tiempo: 10 min
+
+## Tipos (según Wikidata)
+
+- sin tipo en Wikidata: 112.822
+- S: 45.347
+- C: 12.239
+- L: 12.025
+- E: 11.755
+- B: 1.689
+
+## Descartados
+
+- más de 2 intérpretes: 1.106
+- repetido: 837
+- vídeo: 129
+- artículo de discografía: 26
+
+## Los 40 más conocidos
+
+- Sgt. Pepper's Lonely Hearts Club Band — The Beatles (1967) · 80 Wikipedias
+- A Night at the Opera — Queen (1975) · 66 Wikipedias
+- The Dark Side of the Moon — Pink Floyd (1973) · 65 Wikipedias
+- Abbey Road — The Beatles (1969) · 65 Wikipedias
+- Thriller — Michael Jackson (1982) · 65 Wikipedias
+- The Fame — Lady Gaga (2008) · 61 Wikipedias
+- Please Please Me — The Beatles (1963) · 59 Wikipedias
+- The Beatles — The Beatles (1968) · 59 Wikipedias
+- With the Beatles — The Beatles (1963) · 57 Wikipedias
+- A Hard Day's Night — The Beatles (1964) · 57 Wikipedias
+- Revolver — The Beatles (1966) · 57 Wikipedias
+- Queen — Queen (1973) · 57 Wikipedias
+- Let It Be — The Beatles (1970) · 57 Wikipedias
+- Help! — The Beatles (1965) · 55 Wikipedias
+- The Fame Monster — Lady Gaga (2009) · 54 Wikipedias
+- Born This Way — Lady Gaga (2011) · 54 Wikipedias
+- Nevermind — Nirvana (1991) · 54 Wikipedias
+- Mayhem — Lady Gaga (2025) · 53 Wikipedias
+- Kill 'Em All — Metallica (1983) · 53 Wikipedias
+- Rubber Soul — The Beatles (1965) · 53 Wikipedias
+- The Doors — The Doors (1967) · 53 Wikipedias
+- Yellow Submarine — The Beatles, George Martin (1969) · 53 Wikipedias
+- Master of Puppets — Metallica (1986) · 52 Wikipedias
+- Wish You Were Here — Pink Floyd (1975) · 52 Wikipedias
+- Innuendo — Queen (1991) · 52 Wikipedias
+- Beatles for Sale — The Beatles (1964) · 51 Wikipedias
+- Sheer Heart Attack — Queen (1974) · 51 Wikipedias
+- The Wall — Pink Floyd (1979) · 50 Wikipedias
+- Ride the Lightning — Metallica (1984) · 50 Wikipedias
+- Meteora — Linkin Park (2003) · 50 Wikipedias
+- Hybrid Theory — Linkin Park (2000) · 50 Wikipedias
+- Queen II — Queen (1974) · 50 Wikipedias
+- News of the World — Queen (1977) · 50 Wikipedias
+- Femme Fatale — Britney Spears (2011) · 49 Wikipedias
+- Hard Candy — Madonna (2008) · 49 Wikipedias
+- Get Heavy — Lordi (2002) · 49 Wikipedias
+- Led Zeppelin — Led Zeppelin (1969) · 48 Wikipedias
+- I Am... Sasha Fierce — Beyoncé (2008) · 48 Wikipedias
+- The Game — Queen (1980) · 48 Wikipedias
+- A Day at the Races — Queen (1976) · 48 Wikipedias
+
+## Linkin Park (47)
+
+- 1999 · Hybrid Theory (EP) [E]
+- 2000 · Hybrid Theory [S]
+- 2002 · Reanimation []
+- 2002 · In the end: live & rare [E]
+- 2002 · Underground V2.0 [E]
+- 2002 · Demo e inediti dei Linkin Park []
+- 2003 · Meteora [S]
+- 2003 · Live in Texas [L]
+- 2003 · LP Underground 3.0 [E]
+- 2003 · Breaking the Habit []
+- 2004 · Collision Course [E]
+- 2004 · LP Underground 4.0 [E]
+- 2005 · LP Underground 5.0 [E]
+- 2006 · Underground 6 [E]
+- 2007 · Minutes to Midnight [S]
+- 2007 · LP Underground 7.0 [E]
+- 2008 · Road to Revolution: Live at Milton Keynes [L]
+- 2008 · Songs from the Underground [C]
+- 2008 · Live from SoHo [E]
+- 2008 · LP Underground 8.0 [E]
+- 2009 · LP Underground 9.0 [E]
+- 2009 · Transformers: Revenge of the Fallen – The Album []
+- 2010 · A Thousand Suns [S]
+- 2010 · A Decade Underground [C]
+- 2010 · Underground X: Demos [E]
+- 2010 · 2011 North American Tour EP [E]
+- 2011 · LP Underground 11.0 [E]
+- 2011 · A Thousand Suns+ [L]
+- 2011 · A Thousand Suns: Puerta de Alcalá [E]
+- 2011 · ITunes Festival: London 2011 [E]
+- 2012 · Living Things [S]
+- 2012 · Underground 12 [E]
+- 2013 · Recharged []
+- 2013 · Studio Collection 2000–2012 [C]
+- 2013 · LP Underground XIII [E]
+- 2014 · The Hunting Party [S]
+- 2014 · LP Underground XIV []
+- 2015 · LP Underground 15 [E]
+- 2016 · Underground Sixteen [E]
+- 2017 · One More Light [S]
+- 2017 · One More Light Live [L]
+- 2023 · Lost Demos []
+- 2024 · From Zero [S]
+- 2024 · Papercuts (Singles Collection 2000–2023) [C]
+- 2026 · Unshatter Film Soundtrack (Live in São Paulo) [L]
+- ¿? · Forgotten []
+- ¿? · Linkin Park: Live In Madrid []
+
+## The Beatles (147)
+
+- 1963 · Please Please Me [S]
+- 1963 · With the Beatles [S]
+- 1963 · Twist and Shout (EP) [E]
+- 1963 · The Beatles' Hits [E]
+- 1963 · The Beatles (No. 1) [E]
+- 1963 · Beatlemania! With the Beatles [S]
+- 1963 · The Beatles (EP) [E]
+- 1963 · My Bonnie (EP) [E]
+- 1964 · A Hard Day's Night [S]
+- 1964 · Beatles for Sale [S]
+- 1964 · Meet the Beatles! [S]
+- 1964 · Introducing... The Beatles [S]
+- 1964 · Long Tall Sally (EP) [E]
+- 1964 · Beatles '65 [S]
+- 1964 · Something New [S]
+- 1964 · The Beatles' Second Album [S]
+- 1964 · The Beatles' Story [C]
+- 1964 · All My Loving (EP) [E]
+- 1964 · Extracts from the Film A Hard Day's Night [E]
+- 1964 · Extracts from the Album A Hard Day's Night [E]
+- 1964 · Twist and Shout [S]
+- 1964 · Four by The Beatles [E]
+- 1964 · Souvenir of Their Visit to America [E]
+- 1964 · The Beatles' First [C]
+- 1964 · Long Tall Sally [S]
+- 1964 · The Beatles with Tony Sheridan & Guests [C]
+- 1964 · The Beatles Beat [C]
+- 1964 · Jolly What! The Beatles & Frank Ifield on Stage [C]
+- 1964 · Les Beatles [C]
+- 1964 · Requests [E]
+- 1965 · Help! [S]
+- 1965 · Rubber Soul [S]
+- 1965 · The Early Beatles [C]
+- 1965 · Beatles VI [S]
+- 1965 · 4-by The Beatles [E]
+- 1965 · Beatles for Sale (No. 2) [E]
+- 1965 · The Beatles' Million Sellers [E]
+- 1965 · Beatles for Sale (EP) [E]
+- 1965 · The Beatles in Italy [C]
+- 1965 · The Beatles' Greatest [C]
+- 1965 · Los Beatles [C]
+- 1965 · Les Beatles dans leurs 14 plus grands succès [C]
+- 1965 · Beatles Forever [E]
+- 1965 · Long Tall Sally (EP giapponese) [E]
+- 1965 · Rock and Roll Music (EP Beatles) [E]
+- 1966 · Revolver [S]
+- 1966 · Yesterday and Today [S]
+- 1966 · A Collection of Beatles Oldies [C]
+- 1966 · Yesterday (EP) [E]
+- 1966 · Nowhere Man (EP) [E]
+- 1966 · Greatest Hits Volume 1 [C]
+- 1966 · You're Going to Lose That Girl (EP) [E]
+- 1966 · Bad Boy [E]
+- 1967 · Sgt. Pepper's Lonely Hearts Club Band [S]
+- 1967 · Magical Mystery Tour [B]
+- 1967 · Greatest Hits Volume 2 [C]
+- 1968 · The Beatles [S]
+- 1968 · Revolution 1 []
+- 1969 · Abbey Road [S]
+- 1969 · Yellow Submarine [B]
+- 1969 · Very Together [C]
+- 1969 · Kum Back []
+- 1969 · Happy Christmas 1969 []
+- 1970 · Let It Be [S]
+- 1970 · Hey Jude [C]
+- 1970 · The Beatles Christmas Album [C]
+- 1970 · In the Beginning (Circa 1960) [C]
+- 1970 · From Then to You [C]
+- 1971 · Por siempre Beatles [C]
+- 1973 · The Beatles/1962-1966 [C]
+- 1973 · The Beatles/1967-1970 [C]
+- 1976 · Rock 'n' Roll Music [C]
+- 1977 · Love Songs [C]
+- 1977 · The Beatles at the Hollywood Bowl [L]
+- 1977 · Live! at the Star-Club in Hamburg, Germany; 1962 [L]
+- 1978 · The Beatles Collection [C]
+- 1979 · First Live Recordings [L]
+- 1979 · The Decca Tapes []
+- 1980 · The Beatles' Ballads [C]
+- 1980 · The Beatles Box [C]
+- 1980 · Rarities [C]
+- 1981 · The Beatles E.P. Collection [C]
+- 1981 · The Beatles (EP bonus) [E]
+- 1982 · 20 Greatest Hits [C]
+- 1982 · Reel Music [C]
+- 1982 · The Beatles: The Collection [C]
+- 1982 · The Beatles Mono Collection [C]
+- 1982 · The Complete Silver Beatles [C]
+- 1982 · 20 Golden Hits [C]
+- 1983 · The Number Ones [C]
+- 1984 · The Early Tapes of The Beatles [C]
+- 1986 · Only The Beatles... [C]
+- 1988 · Past Masters [C]
+- 1988 · The Beatles Box Set [C]
+- 1989 · Five Nights in a Judo Arena [L]
+- 1994 · Live at the BBC [L]
+- 1995 · Anthology 1 [C]
+- 1995 · The Beatles Anthology [C]
+- 1995 · Baby It's You (EP) [E]
+- 1995 · Free as a Bird (Maxisingle/EP) [E]
+- 1995 · Forthlin Road Tapes []
+- 1996 · Anthology 3 [C]
+- 1996 · Anthology 2 [C]
+- 1996 · Real Love (Maxisingle/EP) [E]
+- 1999 · Yellow Submarine Songtrack [C]
+- 2000 · 1 [C]
+- 2001 · Beatles Bop – Hamburg Days [C]
+- 2003 · Let It Be… Naked []
+- 2004 · The Capitol Albums Vol. 1 [C]
+- 2006 · Love [B]
+- 2006 · The Capitol Albums Vol. 2 [C]
+- 2009 · The Beatles in Mono [C]
+- 2009 · The Beatles Stereo Box Set [C]
+- 2009 · Everyday Chemistry []
+- 2009 · Mono Masters [C]
+- 2011 · Anthology Highlights [C]
+- 2012 · Tomorrow Never Knows [C]
+- 2013 · On Air - Live at the BBC Volume 2 [L]
+- 2013 · The Beatles Bootleg Recordings 1963 [L]
+- 2013 · I Saw Her Standing There [C]
+- 2014 · The U.S. Albums [C]
+- 2014 · The Japan Box [C]
+- 2014 · The Black Album []
+- 2015 · 1+ []
+- 2017 · Sgt. Pepper's Lonely Hearts Club Band: 50th Anniversary Edition [C]
+- 2018 · The Beatles: 50th Anniversary Edition [S]
+- 2019 · Abbey Road: 50th Anniversary Edition [S]
+- 2021 · Inspirations [E]
+- 2021 · Let It Be: Special Edition [C]
+- 2022 · Revolver: Special Edition [C]
+- 2022 · Get Back – The Rooftop Performance [L]
+- 2024 · 1964 US Albums in Mono []
+- 2025 · Anthology 4 [C]
+- 2025 · Anthology Collection [C]
+- 2026 · Rubber Soul: Special Edition [C]
+- ¿? · Sessions [C]
+- ¿? · Kansas City/Hey, Hey, Hey, Hey []
+- ¿? · The Singles Collection 1962–1970 [C]
+- ¿? · The Essential Beatles [C]
+- ¿? · The Beatles: 1964 U.S. Albums in Mono []
+- ¿? · Sgt. Pepper’s Lonely Hearts Club Band (Reprise) []
+- ¿? · The Beatles Were Born []
+- ¿? · The Beatles’ Soul [E]
+- ¿? · Compilation Deluxe []
+- ¿? · Kinfauns Demo []
+- ¿? · Paperback Writer []
+- ¿? · Beatles Again []
+
+## Rosalía (7)
+
+- 2017 · Los ángeles [S]
+- 2018 · El mal querer [S]
+- 2019 · Fucking Money Man [E]
+- 2022 · Motomami [S]
+- 2023 · RR (EP) [E]
+- 2025 · Lux [S]
+- ¿? · Mio Cristo Piange Diamanti []
+
+## Bring Me the Horizon (19)
+
+- 2003 · The Bedroom Sessions [E]
+- 2004 · This is what the edge of your seat was made for [E]
+- 2006 · Count Your Blessings []
+- 2008 · Suicide Season [S]
+- 2009 · Suicide Season: Cut Up! []
+- 2010 · There Is a Hell, Believe Me I've Seen It. There Is a Heaven, Let's Keep It a Secret [S]
+- 2012 · The Chill Out Sessions [E]
+- 2013 · Sempiternal [S]
+- 2014 · Limited Edition Vinyl Box Set []
+- 2015 · That's the Spirit [S]
+- 2015 · Live at Wembley [L]
+- 2016 · Live at the Royal Albert Hall [L]
+- 2016 · Live from Maida Vale [E]
+- 2017 · 2004-2013 [C]
+- 2019 · Amo [S]
+- 2019 · Music to Listen To... [E]
+- 2020 · Post Human: Survival Horror [E]
+- 2024 · Post Human: Nex Gen [S]
+- 2026 · L.I.V.E. in São Paulo (Live Immersive Virtual Experiment) [L]
+
+## Ludwig van Beethoven (0)
+
