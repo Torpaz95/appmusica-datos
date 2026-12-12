@@ -78,7 +78,7 @@ def discos_de(artistas):
     wikis = " ".join(f"<{w}>" for w in WIKIS)
     b = sparql(f"""SELECT DISTINCT ?d WHERE {{ VALUES ?p {{ {vals} }} VALUES ?t {{ {tipos} }} VALUES ?w {{ {wikis} }}
         ?d wdt:P175 ?p. {{ ?d wdt:P31 ?t }} UNION {{ ?d wdt:P7937 ?t }}
-        ?art schema:about ?d; schema:isPartOf ?w. FILTER NOT EXISTS {{ ?art wikibase:badge ?bd. VALUES ?bd {{ wd:Q70893996 wd:Q70894304 }} }} }}""")
+        ?art schema:about ?d; schema:isPartOf ?w. }}""")
     return {qid(x["d"]["value"]) for x in b}
 
 
@@ -86,14 +86,22 @@ def detalles(ids):
     vals = " ".join("wd:" + i for i in ids)
     d = {i: dict(titulos={}, wp=0, tipos=set(), interpretes=set(), anio=None) for i in ids}
     for x in sparql(f"""SELECT ?i ?w ?t WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
-        ?a schema:about ?i; schema:isPartOf ?w; schema:name ?t.
-        FILTER NOT EXISTS {{ ?a wikibase:badge ?bd. VALUES ?bd {{ wd:Q70893996 wd:Q70894304 }} }} }}"""):
+        ?a schema:about ?i; schema:isPartOf ?w; schema:name ?t }}"""):
         w = x["w"]["value"]
         if w.endswith(".wikipedia.org/"):
             e = d[qid(x["i"]["value"])]
             e["wp"] += 1
             if w in WIKIS:
                 e["titulos"][WIKIS[w]] = x["t"]["value"]
+    # Enlaces que son redirecciones (insignia «sitelink to redirect»): no son artículo propio.
+    for x in sparql(f"""SELECT ?i ?w WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
+        ?a schema:about ?i; schema:isPartOf ?w; wikibase:badge ?b. VALUES ?b {{ wd:Q70893996 wd:Q70894304 }} }}"""):
+        e = d[qid(x["i"]["value"])]
+        w = x["w"]["value"]
+        if w.endswith(".wikipedia.org/"):
+            e["wp"] = max(0, e["wp"] - 1)
+            if w in WIKIS:
+                e["titulos"].pop(WIKIS[w], None)
     for x in sparql(f"""SELECT ?i ?t WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
         {{ ?i wdt:P31 ?t }} UNION {{ ?i wdt:P7937 ?t }} }}"""):
         d[qid(x["i"]["value"])]["tipos"].add(qid(x["t"]["value"]))
