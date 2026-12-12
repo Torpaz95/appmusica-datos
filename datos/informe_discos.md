@@ -1,26 +1,27 @@
-# Informe de discos — 2026-12-12 14:44 UTC
+# Informe de discos — 2026-12-12 17:05 UTC
 
-- Discos: **195.877**
-- Tamaño: **3,8 MB**
-- Con año: 186.048
-- Con artículo en inglés: 152.972
-- Tiempo: 10 min
+- Discos: **179.735**
+- Tamaño: **3,5 MB**
+- Con año: 171.581
+- Con artículo en inglés: 137.205
+- Tiempo: 30 min
 
 ## Tipos (según Wikidata)
 
-- sin tipo en Wikidata: 112.822
-- S: 45.347
-- C: 12.239
-- L: 12.025
-- E: 11.755
-- B: 1.689
+- sin tipo en Wikidata: 103.519
+- S: 43.120
+- L: 10.975
+- C: 10.775
+- E: 9.822
+- B: 1.524
 
 ## Descartados
 
+- sin artículo en los 6 idiomas: 16.305
 - más de 2 intérpretes: 1.106
-- repetido: 837
+- repetido: 678
 - vídeo: 129
-- artículo de discografía: 26
+- artículo de discografía: 22
 
 ## Los 40 más conocidos
 
@@ -31,12 +32,12 @@
 - Thriller — Michael Jackson (1982) · 65 Wikipedias
 - The Fame — Lady Gaga (2008) · 61 Wikipedias
 - Please Please Me — The Beatles (1963) · 59 Wikipedias
-- The Beatles — The Beatles (1968) · 59 Wikipedias
-- With the Beatles — The Beatles (1963) · 57 Wikipedias
+- The Beatles — The Beatles (1968) · 58 Wikipedias
 - A Hard Day's Night — The Beatles (1964) · 57 Wikipedias
 - Revolver — The Beatles (1966) · 57 Wikipedias
-- Queen — Queen (1973) · 57 Wikipedias
 - Let It Be — The Beatles (1970) · 57 Wikipedias
+- With the Beatles — The Beatles (1963) · 56 Wikipedias
+- Queen — Queen (1973) · 56 Wikipedias
 - Help! — The Beatles (1965) · 55 Wikipedias
 - The Fame Monster — Lady Gaga (2009) · 54 Wikipedias
 - Born This Way — Lady Gaga (2011) · 54 Wikipedias
@@ -44,11 +45,11 @@
 - Mayhem — Lady Gaga (2025) · 53 Wikipedias
 - Kill 'Em All — Metallica (1983) · 53 Wikipedias
 - Rubber Soul — The Beatles (1965) · 53 Wikipedias
-- The Doors — The Doors (1967) · 53 Wikipedias
-- Yellow Submarine — The Beatles, George Martin (1969) · 53 Wikipedias
-- Master of Puppets — Metallica (1986) · 52 Wikipedias
 - Wish You Were Here — Pink Floyd (1975) · 52 Wikipedias
+- The Doors — The Doors (1967) · 52 Wikipedias
+- Yellow Submarine — The Beatles, George Martin (1969) · 52 Wikipedias
 - Innuendo — Queen (1991) · 52 Wikipedias
+- Master of Puppets — Metallica (1986) · 51 Wikipedias
 - Beatles for Sale — The Beatles (1964) · 51 Wikipedias
 - Sheer Heart Attack — Queen (1974) · 51 Wikipedias
 - The Wall — Pink Floyd (1979) · 50 Wikipedias
@@ -57,54 +58,53 @@
 - Hybrid Theory — Linkin Park (2000) · 50 Wikipedias
 - Queen II — Queen (1974) · 50 Wikipedias
 - News of the World — Queen (1977) · 50 Wikipedias
-- Femme Fatale — Britney Spears (2011) · 49 Wikipedias
 - Hard Candy — Madonna (2008) · 49 Wikipedias
-- Get Heavy — Lordi (2002) · 49 Wikipedias
-- Led Zeppelin — Led Zeppelin (1969) · 48 Wikipedias
-- I Am... Sasha Fierce — Beyoncé (2008) · 48 Wikipedias
+- Femme Fatale — Britney Spears (2011) · 48 Wikipedias
 - The Game — Queen (1980) · 48 Wikipedias
 - A Day at the Races — Queen (1976) · 48 Wikipedias
+- Led Zeppelin — Led Zeppelin (1969) · 47 Wikipedias
+- I Am... Sasha Fierce — Beyoncé (2008) · 47 Wikipedias
+- Jazz — Queen (1978) · 47 Wikipedias
 
-## Linkin Park (47)
+## Linkin Park (45)
 
 - 1999 · Hybrid Theory (EP) [E]
 - 2000 · Hybrid Theory [S]
 - 2002 · Reanimation []
-- 2002 · In the end: live & rare [E]
 - 2002 · Underground V2.0 [E]
+- 2002 · In the end: live & rare [E]
 - 2002 · Demo e inediti dei Linkin Park []
 - 2003 · Meteora [S]
 - 2003 · Live in Texas [L]
-- 2003 · LP Underground 3.0 [E]
 - 2003 · Breaking the Habit []
+- 2003 · Underground 3 [E]
 - 2004 · Collision Course [E]
-- 2004 · LP Underground 4.0 [E]
-- 2005 · LP Underground 5.0 [E]
+- 2004 · Underground 4.0 [E]
+- 2005 · Underground 5.0 [E]
 - 2006 · Underground 6 [E]
 - 2007 · Minutes to Midnight [S]
-- 2007 · LP Underground 7.0 [E]
+- 2007 · Underground 7 [E]
 - 2008 · Road to Revolution: Live at Milton Keynes [L]
 - 2008 · Songs from the Underground [C]
 - 2008 · Live from SoHo [E]
-- 2008 · LP Underground 8.0 [E]
-- 2009 · LP Underground 9.0 [E]
+- 2008 · MMM...Cookies - Sweet Hamster Like Jewels from America! [E]
 - 2009 · Transformers: Revenge of the Fallen – The Album []
+- 2009 · Underground 9 – Demos [E]
 - 2010 · A Thousand Suns [S]
 - 2010 · A Decade Underground [C]
 - 2010 · Underground X: Demos [E]
 - 2010 · 2011 North American Tour EP [E]
-- 2011 · LP Underground 11.0 [E]
-- 2011 · A Thousand Suns+ [L]
+- 2011 · Underground Eleven [E]
 - 2011 · A Thousand Suns: Puerta de Alcalá [E]
 - 2011 · ITunes Festival: London 2011 [E]
 - 2012 · Living Things [S]
 - 2012 · Underground 12 [E]
 - 2013 · Recharged []
 - 2013 · Studio Collection 2000–2012 [C]
-- 2013 · LP Underground XIII [E]
+- 2013 · Underground XIII [E]
 - 2014 · The Hunting Party [S]
-- 2014 · LP Underground XIV []
-- 2015 · LP Underground 15 [E]
+- 2014 · Underground XIV []
+- 2015 · Underground 15 [E]
 - 2016 · Underground Sixteen [E]
 - 2017 · One More Light [S]
 - 2017 · One More Light Live [L]
@@ -112,17 +112,15 @@
 - 2024 · From Zero [S]
 - 2024 · Papercuts (Singles Collection 2000–2023) [C]
 - 2026 · Unshatter Film Soundtrack (Live in São Paulo) [L]
-- ¿? · Forgotten []
 - ¿? · Linkin Park: Live In Madrid []
 
-## The Beatles (147)
+## The Beatles (142)
 
 - 1963 · Please Please Me [S]
 - 1963 · With the Beatles [S]
 - 1963 · Twist and Shout (EP) [E]
 - 1963 · The Beatles' Hits [E]
 - 1963 · The Beatles (No. 1) [E]
-- 1963 · Beatlemania! With the Beatles [S]
 - 1963 · The Beatles (EP) [E]
 - 1963 · My Bonnie (EP) [E]
 - 1964 · A Hard Day's Night [S]
@@ -157,8 +155,8 @@
 - 1965 · Beatles for Sale (EP) [E]
 - 1965 · The Beatles in Italy [C]
 - 1965 · The Beatles' Greatest [C]
-- 1965 · Los Beatles [C]
 - 1965 · Les Beatles dans leurs 14 plus grands succès [C]
+- 1965 · Los Beatles [C]
 - 1965 · Beatles Forever [E]
 - 1965 · Long Tall Sally (EP giapponese) [E]
 - 1965 · Rock and Roll Music (EP Beatles) [E]
@@ -174,7 +172,6 @@
 - 1967 · Magical Mystery Tour [B]
 - 1967 · Greatest Hits Volume 2 [C]
 - 1968 · The Beatles [S]
-- 1968 · Revolution 1 []
 - 1969 · Abbey Road [S]
 - 1969 · Yellow Submarine [B]
 - 1969 · Very Together [C]
@@ -197,7 +194,6 @@
 - 1979 · The Decca Tapes []
 - 1980 · The Beatles' Ballads [C]
 - 1980 · The Beatles Box [C]
-- 1980 · Rarities [C]
 - 1981 · The Beatles E.P. Collection [C]
 - 1981 · The Beatles (EP bonus) [E]
 - 1982 · 20 Greatest Hits [C]
@@ -215,7 +211,7 @@
 - 1994 · Live at the BBC [L]
 - 1995 · Anthology 1 [C]
 - 1995 · The Beatles Anthology [C]
-- 1995 · Baby It's You (EP) [E]
+- 1995 · Baby It’s You (EP) [E]
 - 1995 · Free as a Bird (Maxisingle/EP) [E]
 - 1995 · Forthlin Road Tapes []
 - 1996 · Anthology 3 [C]
@@ -247,7 +243,6 @@
 - 2021 · Inspirations [E]
 - 2021 · Let It Be: Special Edition [C]
 - 2022 · Revolver: Special Edition [C]
-- 2022 · Get Back – The Rooftop Performance [L]
 - 2024 · 1964 US Albums in Mono []
 - 2025 · Anthology 4 [C]
 - 2025 · Anthology Collection [C]
@@ -257,13 +252,12 @@
 - ¿? · The Singles Collection 1962–1970 [C]
 - ¿? · The Essential Beatles [C]
 - ¿? · The Beatles: 1964 U.S. Albums in Mono []
-- ¿? · Sgt. Pepper’s Lonely Hearts Club Band (Reprise) []
 - ¿? · The Beatles Were Born []
 - ¿? · The Beatles’ Soul [E]
 - ¿? · Compilation Deluxe []
+- ¿? · Sgt. Pepper’s Lonely Hearts Club Band (Reprise) []
 - ¿? · Kinfauns Demo []
 - ¿? · Paperback Writer []
-- ¿? · Beatles Again []
 
 ## Rosalía (7)
 
