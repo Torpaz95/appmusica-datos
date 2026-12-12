@@ -5,7 +5,8 @@ Sale de Wikidata, con las mismas reglas que la discografía de la app:
 - de un tipo de disco (álbum, de estudio, en directo, recopilatorio, EP, banda sonora…), sin vídeos;
 - con algún intérprete (P175) que esté en la lista de artistas (datos/artistas.tsv.gz);
 - con 1 o 2 intérpretes como mucho (fuera los recopilatorios de muchos artistas);
-- con artículo en la Wikipedia de alguno de los 6 idiomas de la app.
+- con artículo en la Wikipedia de alguno de los 6 idiomas de la app (las redirecciones no cuentan:
+  enlaces con la insignia «sitelink to redirect», caso LP Underground XIV).
 
 Salida:
   datos/discos.tsv.gz      una línea por disco (ver CABECERA)
@@ -77,7 +78,7 @@ def discos_de(artistas):
     wikis = " ".join(f"<{w}>" for w in WIKIS)
     b = sparql(f"""SELECT DISTINCT ?d WHERE {{ VALUES ?p {{ {vals} }} VALUES ?t {{ {tipos} }} VALUES ?w {{ {wikis} }}
         ?d wdt:P175 ?p. {{ ?d wdt:P31 ?t }} UNION {{ ?d wdt:P7937 ?t }}
-        ?art schema:about ?d; schema:isPartOf ?w }}""")
+        ?art schema:about ?d; schema:isPartOf ?w. FILTER NOT EXISTS {{ ?art wikibase:badge ?bd. VALUES ?bd {{ wd:Q70893996 wd:Q70894304 }} }} }}""")
     return {qid(x["d"]["value"]) for x in b}
 
 
@@ -85,7 +86,8 @@ def detalles(ids):
     vals = " ".join("wd:" + i for i in ids)
     d = {i: dict(titulos={}, wp=0, tipos=set(), interpretes=set(), anio=None) for i in ids}
     for x in sparql(f"""SELECT ?i ?w ?t WHERE {{ VALUES ?i {{ {vals} }} hint:Query hint:optimizer "None".
-        ?a schema:about ?i; schema:isPartOf ?w; schema:name ?t }}"""):
+        ?a schema:about ?i; schema:isPartOf ?w; schema:name ?t.
+        FILTER NOT EXISTS {{ ?a wikibase:badge ?bd. VALUES ?bd {{ wd:Q70893996 wd:Q70894304 }} }} }}"""):
         w = x["w"]["value"]
         if w.endswith(".wikipedia.org/"):
             e = d[qid(x["i"]["value"])]
