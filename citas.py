@@ -86,7 +86,6 @@ def section_ok(path):
 SENSITIVE = re.compile(r"(\bgays?\b|schwul|\bgai\b|homosex|lesbi|\bjew|jüd|judí|judeu|\bjuif|ebre[oi]|nazi|hitler|\brap(e|ed|ing)\b|viola(r|da|ción)|vergewalt|stupr|estupr|suicid|selbstmord|\bkill|\bmat(ar|é|aron)\b|töte|uccid|\btuer\b|\bdrug|droga|drogue|heroin|hero[ií]na|cocain|coca[ií]na|kokain|\bsex|fuck|shit|\bmerd|mierda|scheiß|scheiss|pussy|nigg|\bnegr[oa]s?\b|nègre|racis|rassis|razzis|bitch|\bputa|\bhure|putain|whore|\bdick|\bcock|porn)", re.I)
 
 def good_text(q):
-    if SENSITIVE.search(q): return False
     if "//" in q or q.count('"') % 2 or q.count("«") != q.count("»"): return False
     if not (40 <= len(q) <= 260): return False
     if re.search(r"<br|<poem|\n| / ", q): return False

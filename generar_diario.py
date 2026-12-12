@@ -9,7 +9,7 @@ Todo se baraja con una semilla fija: mismo orden en todos los móviles; cada dí
 import gzip, json, random, re, sys, time, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from citas import extract
-from dyk import hooks, clean, GRIM
+from dyk import hooks, clean
 
 UA = "AppMusicaDatos/1.0 (https://github.com/Torpaz95/appmusica-datos)"
 LANGS = ["en", "es", "de", "fr", "it", "pt"]
@@ -112,7 +112,7 @@ def main(out_path="datos/diario.json.gz"):
         subj = [q for q in subj if q in names]
         if not subj: continue
         text = clean(raw)
-        if GRIM.search(text) or not text.endswith("?") or not (40 <= len(text) <= 300): continue
+        if not text.endswith("?") or not (40 <= len(text) <= 300): continue
         key = text.lower()
         if key in seen: continue
         seen.add(key)
