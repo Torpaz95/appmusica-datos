@@ -1,0 +1,47 @@
+name: Traducir cita y curiosidad (DeepL)
+
+on:
+  schedule:
+    - cron: "41 4 * * 3"   # cada miércoles a las 04:41 UTC
+  workflow_run:
+    workflows: ["Cita y curiosidad del día"]
+    types: [completed]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - traducir_diario.py
+      - .github/workflows/traducir.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diario
+  cancel-in-progress: false
+
+jobs:
+  traducir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Traducir con DeepL lo de los próximos días
+        env:
+          DEEPL_KEY: ${{ secrets.DEEPL_KEY }}
+        run: python traducir_diario.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/diario.json.gz datos/traducciones.json qa/traducciones.md 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Traducciones DeepL ($(date -u +%Y-%m-%d))"
+            git pull --rebase -X theirs
+            git push
+          fi
