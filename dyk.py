@@ -22,3 +22,23 @@ def clean(raw):
     s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"\s+([,.?])", r"\1", s)
     return s
+
+
+def protected(raw):
+    """Títulos y nombres que no se deben traducir: lo que va en cursiva (''Silk Worms''), entre
+    comillas ("I Only Have Eyes for You") o en negrita (el artista). La app los deja tal cual al
+    traducir (caso «gusanos de seda», 14/12/2026)."""
+    out = []
+    for m in re.finditer(r"'''+(.+?)'''+", raw):
+        out.append(clean(m.group(1)))
+    sin_negrita = re.sub(r"'''+(.+?)'''+", r"\1", raw)
+    for m in re.finditer(r"''(.+?)''", sin_negrita):
+        out.append(clean(m.group(1)))
+    for m in re.finditer(r'"([^"]{2,80})"', clean(raw)):
+        out.append(m.group(1).strip())
+    res = []
+    for t in out:
+        t = t.strip(" ,.;:")
+        if len(t) >= 2 and t not in res and any(c.isalpha() for c in t):
+            res.append(t)
+    return res

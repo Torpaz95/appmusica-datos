@@ -9,7 +9,7 @@ Todo se baraja con una semilla fija: mismo orden en todos los móviles; cada dí
 import gzip, json, random, re, sys, time, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from citas import extract
-from dyk import hooks, clean
+from dyk import hooks, clean, protected
 
 UA = "AppMusicaDatos/1.0 (https://github.com/Torpaz95/appmusica-datos)"
 LANGS = ["en", "es", "de", "fr", "it", "pt"]
@@ -116,7 +116,8 @@ def main(out_path="datos/diario.json.gz"):
         key = text.lower()
         if key in seen: continue
         seen.add(key)
-        facts.append([subj[0], "Did you know that " + text, next(b for b in bold if title_q.get(b) == subj[0] or title_q.get(b[:1].upper() + b[1:]) == subj[0])])
+        facts.append([subj[0], "Did you know that " + text, next(b for b in bold if title_q.get(b) == subj[0] or title_q.get(b[:1].upper() + b[1:]) == subj[0]),
+                      [t for t in protected(raw) if t in text]])
     random.Random("curiosidades").shuffle(facts)
     informe["curiosidades"] = {"total": len(facts), "artistas": len({f[0] for f in facts})}
     print(informe["curiosidades"], flush=True)
