@@ -1,24 +1,24 @@
-# Informe de discos — 2026-12-12 17:05 UTC
+# Informe de discos — 2026-12-16 02:39 UTC
 
-- Discos: **179.735**
+- Discos: **179.886**
 - Tamaño: **3,5 MB**
-- Con año: 171.581
-- Con artículo en inglés: 137.205
-- Tiempo: 30 min
+- Con año: 171.736
+- Con artículo en inglés: 137.335
+- Tiempo: 11 min
 
 ## Tipos (según Wikidata)
 
-- sin tipo en Wikidata: 103.519
-- S: 43.120
-- L: 10.975
-- C: 10.775
-- E: 9.822
-- B: 1.524
+- sin tipo en Wikidata: 103.475
+- S: 43.267
+- L: 10.996
+- C: 10.788
+- E: 9.834
+- B: 1.526
 
 ## Descartados
 
-- sin artículo en los 6 idiomas: 16.305
-- más de 2 intérpretes: 1.106
+- sin artículo en los 6 idiomas: 16.306
+- más de 2 intérpretes: 1.113
 - repetido: 678
 - vídeo: 129
 - artículo de discografía: 22
