@@ -1,1 +1,1 @@
-https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=categories|revisions&rvprop=content&rvslots=main&rvsection=0&cllimit=max&clshow=!hidden&titles=LP%20Underground%20XIV
+https://es.wikiquote.org/w/index.php?title=Jacques_Brel&action=raw
