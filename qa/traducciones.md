@@ -4,7 +4,7 @@
 
 - **en:** Did you know that mezzo-soprano Sara Sheffield is the first female feature vocalist in the history of the "the President's Own" United States Marine Band?
 - **es:** ¿Sabías que la mezzosoprano Sara Sheffield es la primera mujer en ocupar el puesto de vocalista principal en la historia de la Banda de los Marines de los Estados Unidos, conocida como «the President's Own»?
-- **de:** Wussten Sie, dass die Mezzosopranistin Sara Sheffield die erste Solosängerin in der Geschichte der United States Marine Band, auch bekannt als „the President's Own“, ist?
+- **de:** Wusstest du, dass die Mezzosopranistin Sara Sheffield die erste Solosängerin in der Geschichte der United States Marine Band, auch bekannt als „the President's Own“, ist?
 - **fr:** Saviez-vous que la mezzo-soprano Sara Sheffield est la première chanteuse soliste de l'histoire de l'orchestre des Marines des États-Unis, surnommé « the President's Own » ?
 - **it:** Sapevate che la mezzosoprano Sara Sheffield è la prima cantante solista donna nella storia della Banda dei Marines degli Stati Uniti, nota come “the President's Own”?
 - **pt:** Você sabia que a mezzo-soprano Sara Sheffield é a primeira vocalista principal mulher na história da Banda dos Fuzileiros Navais dos Estados Unidos, conhecida como “the President's Own”?
@@ -58,7 +58,7 @@
 
 - **en:** Did you know that AJ Glueckert appeared at the Metropolitan Opera as Erik in 2017, described as a "clarion sensitive tenor", and at the Oper Frankfurt as Flamand in 2018, with "passionate power"?
 - **es:** ¿Sabías que AJ Glueckert actuó en la Ópera Metropolitana como Erik en 2017, donde fue descrito como un «clarion sensitive tenor», y en la Ópera de Fráncfort como Flamand en 2018, con «passionate power»?
-- **de:** Wussten Sie, dass AJ Glueckert 2017 an der Metropolitan Opera als Erik auftrat – beschrieben als „clarion sensitive tenor“ – und 2018 an der Oper Frankfurt als Flamand mit „passionate power“?
+- **de:** Wusstest du, dass AJ Glueckert 2017 an der Metropolitan Opera als Erik auftrat – beschrieben als „clarion sensitive tenor“ – und 2018 an der Oper Frankfurt als Flamand mit „passionate power“?
 - **fr:** Saviez-vous qu'AJ Glueckert s'est produit au Metropolitan Opera dans le rôle d'Erik en 2017, où il a été décrit comme un « clarion sensitive tenor », et à l'Opéra de Francfort dans le rôle de Flamand en 2018, où il a fait preuve d'une « passionate power » ?
 - **it:** Sapevate che AJ Glueckert si è esibito al Metropolitan Opera nel ruolo di Erik nel 2017, descritto come un “clarion sensitive tenor”, e all’Oper Frankfurt nel ruolo di Flamand nel 2018, con “passionate power”?
 - **pt:** Você sabia que AJ Glueckert se apresentou na Metropolitan Opera como Erik em 2017, descrito como um “clarion sensitive tenor”, e na Oper Frankfurt como Flamand em 2018, com “passionate power”?
