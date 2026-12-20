@@ -114,6 +114,12 @@ def extract(lang, wikitext, name, works=()):
         src = strip_markup(source) if source else ""
         if not src or SONG.search(source) or SONG.search(src): return
         if not PRESS.search(source): return
+        # «Menciones en GLibros» (búsqueda de Google Libros): no dice de dónde sale la frase; muchas
+        # son letras (Sabina, 20/12/2026).
+        if re.search(r"tbm=bks|menciones\]?\s+en\s+glibros", source, re.I): return
+        # La fuente empieza por un título en cursiva (la obra: «''Óleo de mujer con sombrero''. Citado
+        # por…») y no nombra prensa, entrevista ni nada parecido: es una canción o un poema.
+        if re.match(r"\s*(<ref[^>]*>)?\s*\[*\s*''", source) and not PRESS.search(re.sub(r"https?://\S+", "", source)): return
         # Solo cuenta si el título va en cursiva en la fuente (así se citan las obras): evita
         # falsos positivos con discos que se llaman como el artista («Madonna») o palabras comunes.
         cursivas = {_norm(strip_markup(m)) for m in re.findall(r"''([^']{2,120})''", source or "")}
