@@ -54,6 +54,19 @@ def main(out_path="datos/diario.json.gz"):
         names[f[0]] = f[3]
         fame[f[0]] = int(f[2]) if f[2].isdigit() else 0
     print("artistas", len(names), flush=True)
+    # Títulos de discos de cada artista (lista de discos, D35), para descartar letras (citas.extract).
+    works = {}
+    try:
+        f = gzip.open("datos/discos.tsv.gz", "rt", encoding="utf-8")
+        cab = f.readline().rstrip("\n").split("\t")
+        for line in f:
+            c = dict(zip(cab, line.rstrip("\n").split("\t")))
+            tits = [t.split("=", 1)[1] for t in c.get("titulos", "").split("|") if "=" in t]
+            for a in c.get("artistas", "").split("|"):
+                works.setdefault(a, set()).update(tits)
+    except FileNotFoundError:
+        pass
+    print("artistas con discos", len(works), flush=True)
 
     # ---- Citas ----
     citas, informe = {}, {}
@@ -66,7 +79,7 @@ def main(out_path="datos/diario.json.gz"):
         for qid, page in pages.items():
             w = wikitext(bodies.get(parse_url(f"{lang}.wikiquote.org", page)))
             if not w: continue
-            found = extract(lang, w, names[qid])
+            found = extract(lang, w, names[qid], works.get(qid, ()))
             seen = set()
             for c in found[:MAX_PER_ARTIST]:
                 if c["q"] in seen: continue

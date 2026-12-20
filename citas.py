@@ -1,7 +1,7 @@
 """Extrae citas de músicos de Wikiquote evitando letras de canciones (D1)."""
 import re, html
 
-SONG = re.compile(r"\b(songs?|lyrics?|canci[oó]n|canciones|letras?|canzon[ei]|testo|testi|chansons?|paroles|lied|lieder|songtext|can[cç][aã]o|can[cç][oõ]es|album|álbum|albums|single|track|tracks|réf chanson|réf album|cancionero|verso|versos|in song|liner notes|poem|poema|poesia|poésie|gedicht)\b", re.I)
+SONG = re.compile(r"\b(songs?|lyrics?|canci[oó]n|canciones|letras?|canzon[ei]|testo|testi|chansons?|paroles|lied|lieder|songtext|can[cç][aã]o|can[cç][oõ]es|album|álbum|albums|single|track|tracks|réf chanson|réf album|cancionero|verso|versos|in song|liner notes|poem|poema|poesia|poésie|gedicht|texto de|texte de|text von|testo di|estribillo|estrofas?|refrain|ritornello|chorus|strophe|couplet)\b", re.I)
 PRESS = re.compile(r"(interview|entrevista|intervista|entretien|entrevue|magazine|revista|zeitschrift|rivista|newspaper|peri[oó]dico|diario|jornal|giornale|journal|zeitung|rolling stone|nme|kerrang|spin|billboard|guitar world|playboy|guardian|times|mtv|bbc|radio|r[aá]dio|television|televisi[oó]n|televis[aã]o|fernsehen|televisione|tv|documentar|documental|dokumentation|documentário|documentaire|speech|discurso|rede\b|discorso|discours|press conference|conferencia de prensa|rueda de prensa|pressekonferenz|conferenza stampa|autobiograph|autobiograf|memoir|memorias|mémoires|twitter|tweet|instagram|facebook|blog|podcast|https?://|\bisbn\b|chronicles)", re.I)
 BAD_SECTION = re.compile(r"(lyric|song|canci|cancion|verso|canzon|testi|chanson|parole|lied|songtext|can[cç]|album|álbum|misattribut|disputed|dubious|attributed|atribuid|attribu|zugeschrieben|attribuit|unsourced|sin fuente|ohne quelle|unbelegt|sans source|senza fonte|sem fonte|about|sobre|über|bezug|sur |à propos|su |citazioni su|quotes about|stage banter|see also|véase|siehe|voir aussi|vedi anche|ver também|external|enlaces|weblinks|liens|collegamenti|ligações|referenc|referências|note|notas|bibliograf|filmograf|altri progetti|other)", re.I)
 
@@ -92,8 +92,15 @@ def good_text(q):
     if not re.search(r"[.!?…»\"”]$", q): return False
     return True
 
-def extract(lang, wikitext, name):
+def _norm(t):
+    return " " + re.sub(r"[^\w]+", " ", t.lower()).strip() + " "
+
+
+def extract(lang, wikitext, name, works=()):
+    """[works]: títulos de discos del artista. Si la fuente de una cita nombra uno, la cita sale
+    de ese disco (es letra) y se descarta: caso Jacques Brel, «texto de Les Marquises» (20/12/2026)."""
     out = []
+    works_n = [_norm(w) for w in works if len(w.strip()) >= 4]
     marks = sections_at(wikitext)
     def add(raw, source, pos):
         path = path_for(marks, pos)
@@ -106,6 +113,8 @@ def extract(lang, wikitext, name):
         src = strip_markup(source) if source else ""
         if not src or SONG.search(source) or SONG.search(src): return
         if not PRESS.search(source): return
+        src_n = _norm(src)
+        if any(w in src_n for w in works_n): return
         if not good_text(q + ("." if q and q[-1].isalnum() else "")): return
         if q and q[-1].isalnum(): q += "."
         out.append({"q": q, "src": src[:200], "sec": " / ".join(strip_markup(h) for h in path)})
