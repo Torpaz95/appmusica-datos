@@ -4,7 +4,9 @@ traducidas (D32). Así el móvil recibe el texto ya traducido con buena calidad,
 traducirlo él con el traductor del móvil (decisión del propietario, 14/12/2026).
 
 - Solo los próximos DIAS_ADELANTE días (lo que de verdad se va a ver), para no gastar de más:
-  el plan gratuito de DeepL permite 500.000 caracteres al mes y cada día gasta unos 1.000.
+  el plan Developer de DeepL (gratuito) da 1.000.000 de caracteres en total, sin renovarse, y
+  cada día gasta unos 1.000 (da para unos 2 años y medio). Al acabarse, la app vuelve a usar el
+  traductor del móvil.
 - Lo ya traducido se guarda en datos/traducciones.json y no se vuelve a pedir.
 - Los nombres y títulos que no se traducen (cuarto elemento de cada curiosidad y el artista)
   se marcan para que DeepL los deje tal cual.
@@ -22,6 +24,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date
@@ -35,9 +38,28 @@ DIAS_ADELANTE = 120
 RESERVA = 20_000         # caracteres que se dejan sin gastar del mes
 
 
+BASE = None
+
+
 def api(path, datos=None):
+    global BASE
     clave = os.environ["DEEPL_KEY"].strip()
-    base = "https://api-free.deepl.com" if clave.endswith(":fx") else "https://api.deepl.com"
+    if BASE is None:
+        # Las claves gratuitas antiguas («:fx») van a api-free; las demás (Developer, Growth) a
+        # api.deepl.com. Si una no responde con esa clave, se prueba la otra.
+        orden = ["https://api-free.deepl.com", "https://api.deepl.com"]
+        if not clave.endswith(":fx"):
+            orden.reverse()
+        for b in orden:
+            try:
+                urllib.request.urlopen(urllib.request.Request(b + "/v2/usage", headers={"Authorization": "DeepL-Auth-Key " + clave}), timeout=30)
+                BASE = b
+                break
+            except urllib.error.HTTPError:
+                continue
+        if BASE is None:
+            raise SystemExit("DeepL no acepta la clave en ningún servidor.")
+    base = BASE
     cuerpo = urllib.parse.urlencode(datos, doseq=True).encode() if datos is not None else None
     req = urllib.request.Request(base + path, data=cuerpo, headers={"Authorization": "DeepL-Auth-Key " + clave})
     for intento in range(5):
