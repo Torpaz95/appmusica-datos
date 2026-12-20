@@ -100,7 +100,8 @@ def extract(lang, wikitext, name, works=()):
     """[works]: títulos de discos del artista. Si la fuente de una cita nombra uno, la cita sale
     de ese disco (es letra) y se descarta: caso Jacques Brel, «texto de Les Marquises» (20/12/2026)."""
     out = []
-    works_n = [_norm(w) for w in works if len(w.strip()) >= 4]
+    nombre = _norm(name)
+    works_set = {w for w in (_norm(t) for t in works if len(t.strip()) >= 4) if w != nombre}
     marks = sections_at(wikitext)
     def add(raw, source, pos):
         path = path_for(marks, pos)
@@ -113,8 +114,10 @@ def extract(lang, wikitext, name, works=()):
         src = strip_markup(source) if source else ""
         if not src or SONG.search(source) or SONG.search(src): return
         if not PRESS.search(source): return
-        src_n = _norm(src)
-        if any(w in src_n for w in works_n): return
+        # Solo cuenta si el título va en cursiva en la fuente (así se citan las obras): evita
+        # falsos positivos con discos que se llaman como el artista («Madonna») o palabras comunes.
+        cursivas = {_norm(strip_markup(m)) for m in re.findall(r"''([^']{2,120})''", source or "")}
+        if cursivas & works_set: return
         if not good_text(q + ("." if q and q[-1].isalnum() else "")): return
         if q and q[-1].isalnum(): q += "."
         out.append({"q": q, "src": src[:200], "sec": " / ".join(strip_markup(h) for h in path)})
