@@ -9,13 +9,13 @@
  },
  "es": {
   "paginas": 222,
-  "citas": 230,
-  "artistas": 121
+  "citas": 215,
+  "artistas": 115
  },
  "de": {
   "paginas": 140,
-  "citas": 108,
-  "artistas": 66
+  "citas": 77,
+  "artistas": 48
  },
  "fr": {
   "paginas": 422,
@@ -24,7 +24,7 @@
  },
  "it": {
   "paginas": 1801,
-  "citas": 692,
+  "citas": 690,
   "artistas": 374
  },
  "pt": {
@@ -41,455 +41,455 @@
 
 ## Citas (en): 40 al azar
 
-- **Lisa Marie Presley**: I don't ask tabloids to chase me around every week. But at the same time, I would never take back any part of who I am or where I came from. I would never want to be part of anything else. I'm honored and proud of my family and my dad.  
-  _Fuente:_ ** As quoted in Playboy (July 2003) · _Sección:_ Quotes
-- **Amanda Palmer**: I write a lot, but it's not all fantastic. There's plenty of terrible crap. We work on a few things at a time, let some things fall away, make changes. We certainly have enough for the next album, which could take at least another year to come out.  
-  _Fuente:_ **Interview in Only Angels Have Wings (April 2004) · _Sección:_ Quotes
-- **Coco Lee**: Be a caring person and help other people, have a kind heart and be very disciplined – because life is hard.  
-  _Fuente:_ ** (2023) · _Sección:_ Quotes / 2020s
-- **Zeynab Habib**: can say that this is the sixth or seventh time I have seen Zeynab on stage and I still have the same emotion, I still have the same satisfaction, Zeynab has once again offered us a quality show today.  
-  _Fuente:_ ** Benin: Portrait of the artist, composer and performer Zeynab Habib, By The editorial staff · _Sección:_ Quotes
-- **Natalie Imbruglia**: There is no kind way to rip the skin off animals’ backs. Anyone who wears any fur shares the blame for the torture and gruesome deaths of millions of animals each year. … Saving animals is as simple as choosing synthetic alternatives instead of real fur.  
-  _Fuente:_ ** "Natalie Imbruglia Speaks Out Against Fur in New PETA Video", PETA.org.uk (9 September 2010). · _Sección:_ Quotes
-- **Beyoncé**: They come to my office after school, and they are in the studio with me. They are in dance rehearsals. It's natural that they would learn my choreography.  
-  _Fuente:_ **Beyoncé Says She Builds Her Work Schedule 'Around My Family': 'No Amount of Money Is Worth My Peace' People (September 10, 2024). · _Sección:_ Quotes / Remarks at a rally for the Kamala Harris presidential campaign (2024)
-- **Salima Ziani**: The reason we took to the street is because we love our nation, not just the Rif.  
-  _Fuente:_ **Al Jazeera interview · _Sección:_ Quotes
-- **Shankar-Ehsaan-Loy**: Loy Mendonsa: Technology has changed a lot and has made copying easier. People are not morally hassled by it any more. Morality has changed.  
-  _Fuente:_ ** "I have to compliment Himesh. If we have 2 hits a year, he has 20 - Ehsaan", Bollywood Hungama, March 24, 2006. · _Sección:_ Quotes
-- **Eno Barony**: The criticism will always be there, but I just focus on my goals and keep moving.  
-  _Fuente:_ **Eno Barony Reflects on Her Journey in Music: Exclusive Interview on Orange 107.9;By Adwoa Afranewaa · _Sección:_ Quotes
-- **Miley Cyrus**: I understand... the pressure is definitely hard, but I think just keeping your head on your shoulders is easier than it looks. I think if you know who you are, then I think you'll be fine for the rest of the way.  
-  _Fuente:_ **OK! Magazine (January 18, 2008) · _Sección:_ Quotes
-- **Gangsta Boo**: It wasn’t even nothing personal. I left the group when I was 21. They were my manager, my producers, my label. Also, I was just young. I was on a spiritual journey. At the time, I thought it was religion.  
-  _Fuente:_ ** About leaving Three 6 Mafia, Gangsta Boo proudly gives fellow Memphis emcee GloRilla her blessing Revolt.TV, Malcolm Trapp. Publication date September 26, 2022 · _Sección:_ Quotes
-- **Blackie Lawless**: If you’re gonna take the audience on a life long ride, you’ve got to allow them to become intimate with you. If they’re not intimate, they’re never gonna know you.  
-  _Fuente:_ ** KNAC Interview in 2002 · _Sección:_ Quotes
-- **Dolores O'Riordan**: One of the things I always miss, is the pub culture You know, the atmosphere, the music, the craic, all the things you won't find anywhere else.  
-  _Fuente:_ ** "Dolores O'Riordan on life with and without The Cranberries", in The Irish News (6 May 2017) · _Sección:_ Quotes
-- **Rachid Taha**: If you're not clean yourself you can't ask others to be clean.  
+- **Angelique Kidjo**: I never use someone just because they are great musicians. I work with people who have the same kind of feeling towards the music that I do, and the subject that I’m speaking of at that time.  
   _Fuente:_ ** · _Sección:_ Quotes
-- **Joe Satriani**: I can embarrass myself very easily on guitar. It's funny because people say to me I can play anything; I'm God on the guitar. But I could make a big list of everything I can't play... I'm grateful that people don't notice that.  
+- **Gilberto Gil**: [on the "tropicalization" of intellectual property laws] To make the digital world join in the samba…  
+  _Fuente:_ ** · _Sección:_ Quotes
+- **Coco Lee**: I am CoCo Lee and it has been 27 years since my debut. No matter how big I stand on the international stage, I can still proudly say that I am Chinese and I am from Hong Kong, China.  
+  _Fuente:_ ** (2022) · _Sección:_ Quotes / 2020s
+- **Zbigniew Karkowski**: I do not want to create only one style of my music and then spend the rest of my life just repeating it — I’m very curious and I always want to try new angles to my sound production.  
+  _Fuente:_ ** Interview with Marc Weidenbaum, Diquiet, October 29 2000 · _Sección:_ Quotes
+- **Cina Soul**: So the thing about me is, I’ve always considered myself to be a very versatile artist. From the very first EP, all five to six songs on are completely different and I’ve never wanted to box myself.  
+  _Fuente:_ **Ivy Kekeli, Cina Soul shares her musical journey, yfmghana, 7 November 2022. · _Sección:_ Quotes
+- **Lee Ranaldo**: When you tuned a guitar a new way you were a beginner all over again and you could discover all sorts of new things...It allowed us to throw out a whole broad body of knowledge about how to play the guitar.  
+  _Fuente:_ **As quoted by Dan Orkin of · _Sección:_ Quotes
+- **Mbuya Dyoko**: I am still active on stage and it is only a matter of time before I resume live shows. If it wasn’t for ill health I would be staging shows because music is in me.  
+  _Fuente:_ ** Blast from the past. The Herald, 10 September 2012. · _Sección:_ Quotes
+- **Nneka**: Making collaboration with me? Yes, why not! If you got the interest, you like me and I like you, then we are good.  
+  _Fuente:_ **Julius Bizimungu, Nneka promises fun-filled Kigali festival, The New Times, 11 February 2016. · _Sección:_ Quotes
+- **Flo Milli**: The way the sample was singing, they made it sound so much higher than their actual song, so we thought it was girls. We looked it up, and we saw it was slower and everything, and we were just in awe, and we loved it.  
+  _Fuente:_ **Flo Milli Talks ‘Perfect Person,’ Motherhood & Working With Tate McRae: ‘It’s Just Such a Blessing’;By Michael Saponara · _Sección:_ Quotes
+- **John Cale**: The viola is the saddest of all instruments.  
+  _Fuente:_ ** Attributed without citation at · _Sección:_ 
+- **Maynard James Keenan**: The process that we go through in recording with Tool is very organic, but at the same time it is very thought out. There is a very left-brain process of dissecting what we're doing and drawing from source material; it's very research oriented and esoteric.  
+  _Fuente:_ **Neil Strauss (March 29, 2000) "A brain comes full circle: Rock musician Maynard James Keenan, of the bands Tool and A Perfect Circle", The New York Times, p. B3. · _Sección:_ Quotes
+- **Bradley Joseph**: My songs bring images to the listener's mind. The object is to transport my listeners to another place, some place sacred and spiritual that will make them glad they took the ride.  
+  _Fuente:_ ** Official Bio and Reflections Bio · _Sección:_ Quotes
+- **Serguéi Prokófiev**: This is my best work, but only because The Flaming Angel is my greatest.  
+  _Fuente:_ ** He made a rare admission to a visiting musicologist when he was conducting his Third Symphony in Rome in 1934. ** time.com · _Sección:_ Quotes
+- **Sampa the Great**: I just have to represent being an artist.  
+  _Fuente:_ ** · _Sección:_ Quotes
+- **Joe Satriani**: My first [guitar] lessons lasted two weeks and it was "Jingle Bells." It didn't make any sense at all. I wanted to know how to play like Hendrix..  
   _Fuente:_ ** As quoted in BAM Magazine (6 April 1990). · _Sección:_ Quotes
-- **Andy Gibb**: I definitely have a sexual ego thing. But if I'm suggestive, it's in a nice way. Luckily, no one's ever been hurt...a few girls have passed out, that's all.  
+- **Dolly Parton**: I just depend on a lot of prayer and meditation. I believe that without God I am nobody, but that with God, I can do anything.  
+  _Fuente:_ **As quoted in "Dolly Parton: Gee, She’s So Nice" (7 December 1980), by Roger Ebert, Roger Ebert · _Sección:_ Quotes / 1980s
+- **Harry Belafonte**: When I was 40 and looking at 60, it seemed like a thousand miles away. But 62 feels like a week and a half away from 80. I must now get on with those things I always talked about doing but put off.  
+  _Fuente:_ ** As quoted in Jet magazine (‪‪8 January 1990‬‬), p. 40 · _Sección:_ Quotes
+- **Zara Larsson**: If kindness lives in everyone Then all it takes isn’t enough.  
   _Fuente:_ ** · _Sección:_ Quotes
-- **Anne Murray**: [Anne Murray] embodies the Canadian popular music industry. She's been so successful within Canada and internationally. She's really identified with Canada, even one of her songs Snowbird, that's so Canada.  
-  _Fuente:_ **Brock Silversides, director of University of Toronto Libraries' Media Commons **As quoted in Noreen Ahmed-Ullah, "'Canada's sweetheart' Anne Murray donates archives to U of T", 16 November 2017, Uni · _Sección:_ Quotes on Murray
-- **Bob Dylan**: Keep a good head and always carry a light bulb.  
-  _Fuente:_ ** Heard in the D. A. Pennebaker documentary Dont Look Back (1967) · _Sección:_ Quotes
-- **Kitchie Nadal**: mixing genres and creating moments that are totally unexpected, something fans definitely haven’t seen from me yet.  
-  _Fuente:_ **Kitchie Nadal shares reason behind her break from the music scene, Toff C., Push Team, 9 January 2025. · _Sección:_ Quotes
+- **Lindsey Abudei**: Anywhere could make for a dream arena as long as it’s an amazing stage with great lighting and perfect sound.  
+  _Fuente:_ **Lindsey Abudei's quote · _Sección:_ Quotes
 - **Elvis Presley**: Rock and roll is a music, and why should a music contribute to ... juvenile delinquency? If people are going to be juvenile delinquents, they're going to be delinquents if they hear ... Mother Goose rhymes.  
   _Fuente:_ **Pop Chronicles, Show 7 – The All American Boy: Enter Elvis and the rock-a-billies. Part 1, interview recorded 1956. · _Sección:_ Quotes by Elvis Presley
-- **Glen Benton**: Religion is a three-legged dog, and it’s on its way out. I think people know how to treat each other, and don’t need a book full of bullshit to tell them how to do it.  
-  _Fuente:_ https://www.loudersound.com/features/glen-benton-talks-blasphemy-fatherhood-and-the-night-a-deicide-gig-got-bombed · _Sección:_ Quotes
-- **Diana Hamilton**: I think I have walked with God to a point where I am not fully there, but I know he is God.  
-  _Fuente:_ ** Diana Hamilton shares insights on songwriting, faith, and life’s lessons, February 10 2025 · _Sección:_ Quotes
-- **Bobi Wine**: We are the generation that was created by Museveni’s failures..  
-  _Fuente:_ ** Uganda's Reggae Star Turned Politician Bobi Wine Puts His Future on the Line for a Shot at the Presidency,Interview with Aryn Baker,19 November 2020,Time Magazine. · _Sección:_ Quotes
-- **Maynard James Keenan**: It’s in my blood. My great-grandfather made wine and it’s a tradition I want to pass on to my son.  
-  _Fuente:_ **On his work with his vineyard in Northern Arizona and wine label of the same name, Caduceus — reported in Jon Dolan (August 2006) "33 Things You Should Know About Tool", Blender, Alpha Media Group I · _Sección:_ Quotes
-- **Emma Nyra**: Just to be able to achieve one of my biggest goals, this was to move into my dream home in Lagos. I was in a place in my life where I could imagine being more content.  
-  _Fuente:_ **Emma Nyra's word about her life · _Sección:_ Quotes
-- **Jennifer Lopez**: Everyone who works with me calls me "Ma." I'm the motherly type.  
-  _Fuente:_ ** Interview for E! Online, 15 August 2000. · _Sección:_ Quotes
-- **Sandara Park**: It feels so good to be back home. This is my second home, and it’s always wonderful to be here.  
-  _Fuente:_ **Sandara Park returns to the Philippines to host new talent show, Jan Milo Severo - Philstar.com, 27 January 2025. · _Sección:_ Quotes
-- **Waje**: A girl needs a father. A girl needs her father, this girl will always love her father. This girl will dearly miss her father. Rest well daddy, you will always be in our hearts!  
-  _Fuente:_ ** Waje wrote a eulogy to her Late Father. · _Sección:_ Quotes
-- **«Weird Al» Yankovic**: What kind of bananas do you have working at newspapers in Austin that would base an entire review of an artist's performance on whether or not they had a good seat?  
-  _Fuente:_ ** Replying to a fan criticizing the poor seats a reviewer of a concert received. "Ask Al" Q&As for September 6, 2004. · _Sección:_ Quotes
-- **Snoop Dogg**: Fuck Bill O'Reilly. He's a muthafucking prick.  
-  _Fuente:_ **"Jensen TV Series (Dutch)", (2007). · _Sección:_ Quotes
-- **Kaakie**: Later when I am done with my Masters and I get the opportunity to work on my music I will.  
-  _Fuente:_ ** Doing music on my own is not easy – Kaakie,By Kwame Dadzie, retrieved on January 31, 2019 · _Sección:_ Quotes
-- **Helen Reddy**: I believe that we are consciousness, consciousness is energy, and energy can never be destroyed. It can be transformed, but it can never be destroyed.  
-  _Fuente:_ **On reincarnation, as quoted in "AN INTERVIEW WITH HELEN REDDY" by Gary Barg, TheSilverPages.com, 22 April 2014 · _Sección:_ Quotes
-- **Abiodun Koya**: Be prepared to personally invest in your dreams, no matter how gifted you are. Allow your intuition to lead and guide you. Trust it ALWAYS.  
-  _Fuente:_ **Abiodun Koya's quote · _Sección:_ Quotes
-- **Joe Hisaishi**: It still starts the same way - with a piano.I use technology but don't really rely upon it.I think it should be part of the process,not the entire process.  
-  _Fuente:_ ** Joe Hisaishi, who wrote music for Hayao Miyazaki's films,South China Morning Post · _Sección:_ Quotes
-- **Kevin MacLeod**: It is always easiest to write for the mood I'm in... and after a few hours, I am almost always IN the mood of the music. Because... that's what music does.  
-  _Fuente:_ **I am Kevin MacLeod, the composer in millions of YouTube videos, thousands of films, and apparently one amusement park. AMA! (October 14, 2014) · _Sección:_ Quotes
-- **Burna Boy**: Find out who is truly for you and who is really your Enemy. Let conscience and Confidence Lead you all, As it has lead me all my Life.  
-  _Fuente:_ ** "Burna Boy's quotes", Uganda Empya · _Sección:_ Quotes
-- **Nat King Cole**: There's just one thing I can't understand. My income tax!  
-  _Fuente:_ Nat King Cole at Todomusica.org · _Sección:_ Quotes
-- **Hawa Al-Tagtaga**: I started singing when I was a little girl, but my family prevented me and opposed my singing.  
-  _Fuente:_ ** Alnilin, interview with Hawa Al-Tagtaga (original interview in Arabic; translation needed) · _Sección:_ Quotes
+- **Kiri Te Kanawa**: I don't want to hear my voice... It is in the past. When I'm teaching young singers and hearing beautiful young fresh voices, I don't want to put my voice next to theirs.  
+  _Fuente:_ **As stated in BBC's "Dame Kiri Te Kanawa: I won't sing in public again," Jones, Rebecca 2017. BBC. Published 13 September 2017. · _Sección:_ Quotes
+- **Eno Barony**: I don’t think I have to prove anything to males. My objective is self-improvement and personal growth. I push myself all the time to become a better artiste and to go beyond my past successes.  
+  _Fuente:_ **I Don’t Do Music To Prove Myself – Eno Barony;Retrieved on June 18, 2024 · _Sección:_ Quotes
+- **Deborah Fraser**: I am performing still because there’s nothing wrong with my voice or hands, except there’s a headache that comes and goes.  
+  _Fuente:_ ** ‘I’m losing my mind’: Deborah Fraser’s last interview before her death by Naledi de Wee,17-05-2022 Retrieved 13/11/2023 · _Sección:_ Quotes
+- **Tricky**: I never thought of my music as dark…It can’t be that dark to get people through a dark period, can it?  
+  _Fuente:_ ** On how Tricky views his music and impact in “Tricky: ‘I’ve lost people before and bounced back. This is different’” in The Guardian (2019 Oct 14) · _Sección:_ Quotes
+- **Lisa Marie Presley**: I don't ask tabloids to chase me around every week. But at the same time, I would never take back any part of who I am or where I came from. I would never want to be part of anything else. I'm honored and proud of my family and my dad.  
+  _Fuente:_ ** As quoted in Playboy (July 2003) · _Sección:_ Quotes
+- **Frank Sinatra**: Whatever else has been said about me personally is unimportant. When I sing, I believe. I'm honest.  
+  _Fuente:_ ** As quoted in And I Quote : The Definitive Collection of Quotes, Sayings, and Jokes for the Contemporary Speechmaker (2003) by Ashton Applewhite , Tripp Evans, and Andrew Frothingham. · _Sección:_ Quotes
+- **IU**: How do you win against tough times? Sometimes, I lose.  
+  _Fuente:_ ** · _Sección:_ Quotes
+- **Tina Turner**: My work is noisy, but my life is quiet. I need nature and solitude — they nurture me. My idea of a vacation is reading a book on the terrace while my boyfriend cooks us dinner.  
+  _Fuente:_ ** Speaking of her boyfriend Erwin Bach, whom she would marry in 2013, Judith Thurman, "Tina Turner's House in the South of France", Architectural Digest (9 November 2016) [originally appeared in the  · _Sección:_ Quotes / 2000s
+- **Weird MC**: My Lagos, Even as crazy as it is, the traffic jam and all that, this is where everything happens.  
+  _Fuente:_ **Weird MC - 'My Lagos, Even as crazy as it is, the traffic jam and all that, this is where everything happens'. 21 March 2018, Encomium. · _Sección:_ Quotes
+- **Megan Thee Stallion**: Women, we naturally want to be the best…And I can’t be mad at the next girl for wanting to be the best! Why would I get mad at you for saying you the baddest? Why can’t we both agree that we bad, and that just be that?  
+  _Fuente:_ **On preferring collaboration rather than rivalry in “'When a woman raps, she spitting!' Megan Thee Stallion, the hot girl taking over hip-hop” in The Guardian (2020 May 8) · _Sección:_ Quotes
+- **Tyla**: If I don’t have that feeling, then I know it’s not meant to be.  
+  _Fuente:_ ** Tyla’s Aim is Not to Sweat papermag (16 OCTOBER ,2026) · _Sección:_ Tyla's commitment
+- **Howard Shore**: I’m close to nature, and I draw a lot inspiration from nature. And I think my connection to Tolkien was also through nature. I think that’s how I made that connection to his writing: the love of everything green and good.  
+  _Fuente:_ **INTERVIEW: Howard Shore (April 27, 2018) · _Sección:_ Quotes
+- **Monica Omorodion Swaida**: As a Nigerian singer, people don’t need to understand a word of what you are saying to enjoy your music.  
+  _Fuente:_ ** · _Sección:_ Quotes
+- **Questlove**: I still don’t know if I am truly creative...At times I feel like I’m a way better student than I am teacher or maker.  
+  _Fuente:_ ** As stated in the introduction of his book Creative Quest (as quoted in “The Last Word: Questlove on Why He Doesn’t Drink, Idolizing Dave Chappelle” in Rolling Stone; 2018 Apr 19) · _Sección:_ Quotes
+- **Louis Armstrong**: The way they're treating my people in the South, the government can go to hell.  
+  _Fuente:_ **As quoted in The New York Times (19 September 1967)] · _Sección:_ Quotes
+- **Nicki Minaj**: Your victory is right around the corner. Never give up.  
+  _Fuente:_ ** · _Sección:_ Quotes
+- **Johnnie Ray**: Americans are the most over-entertained people on the face of the earth.  
+  _Fuente:_ **Interview with Dennis Hunt in Las Vegas, c. 1982 · _Sección:_ Quotes
+- **Ari Lennox**: I just want my music to be pretty and meaningful.  
+  _Fuente:_ **“Vacancy” and Vibes: Ari Lennox Opens Up About Music and Growth;By Nia Noelle on March 19, 2026 · _Sección:_ Quotes
 - **Omah Lay**: Still don't like being boxed in some type of way, I'm not that kind of artist.  
   _Fuente:_ **Interview: Omah Lay Is Nigeria's New Young Act to W​atch. 6 July 2020, Okay Africa. · _Sección:_ Quotes
-- **George Harrison**: The money we raised was secondary. The main thing was, we spread the word and helped get the war ended ... What we did show was that musicians and people are more humane than politicians.  
-  _Fuente:_ **– George Harrison, 1992 in Joshua M. Greene, Here Comes the Sun: The Spiritual and Musical Journey of George Harrison, John Wiley & Sons (Hoboken, NJ, 2006; ISBN 978-0-470-12780-3). · _Sección:_ Quotes
+- **Helen Reddy**: I believe that we are consciousness, consciousness is energy, and energy can never be destroyed. It can be transformed, but it can never be destroyed.  
+  _Fuente:_ **On reincarnation, as quoted in "AN INTERVIEW WITH HELEN REDDY" by Gary Barg, TheSilverPages.com, 22 April 2014 · _Sección:_ Quotes
 
 ## Citas (es): 40 al azar
 
-- **Gustav Mahler**: Sólo compongo cuando tengo experiencias intensas. Y sólo cuando compongo tengo experiencias intensas.  
-  _Fuente:_ Citado en Introduction to Contemporary Music (1963), Machlis. La música en citas: diccionario de citas de la música y los músicos, Crofton, Ian y Donald Fraser. p. 173. Editorial Grasindo, 2007. ISBN  · _Sección:_ Citas
-- **Pink**: Vulnerabilidad significa la capacidad de ser herido y he decidido hacer de ello el trabajo de mi vida.  
-  _Fuente:_ Pink presume de hijos en ¡Hola! del 28.03.2023 · _Sección:_ Citas
-- **Silvio Rodríguez**: La cobardía es asunto de los hombres, no de los amantes.  
-  _Fuente:_ Óleo de mujer con sombrero. Citado por F. J. Gutiérrez (1999). pág. 264, pág. 211 · _Sección:_ Citas
-- **Frédéric Chopin**: Toda dificultad eludida se convertirá en un fantasma que perturbará nuestro reposo.  
-  _Fuente:_ (1997), p. 4. (2013), p. 97. · _Sección:_ Citas
-- **Simón Díaz**: Caballo viejo no puede perder la flor que le dan, porque después de esta vida no hay otra oportunidad.  
-  _Fuente:_ «Caballo viejo». ** Fuente: «Caballo viejo» · _Sección:_ Citas
-- **Keith Richards**: El rock es fácil, pero el roll es otra cosa.  
-  _Fuente:_ ** Original: «The rock's easy, but the roll is another thing». · _Sección:_ Citas de Keith Richards
+- **Khaira Arby**: Prohibir la música en Mali, o en el mundo, es como dejar a la gente sin oxígeno. Lo único que quiero es actuar en Tombuctú, mi hogar.  
+  _Fuente:_ Ayanz, Miguel. “Las guitarras que desafían a la yihad en Mali”. · _Sección:_ Citas
+- **Loreena McKennitt**: Desde la Revolución Industrial, el progreso tecnológico nos preocupa a costa del progreso ético, a pesar de que ambos deberían ir de la mano.  
+  _Fuente:_ Noticia en agencia EFE] · _Sección:_ Citas
+- **Flor Silvestre**: Desde los ocho años cantaba. Mi papá me hacía cantar porque oía mis canciones, y las canciones viejas me las aprendía completitas. Me subía a un árbol y cantaba en un limón, ya tenía mis pasos marcados en el limón, para subirme.  
+  _Fuente:_ «Flor Silvestre estrena documental en Guadalajara». Vanguardia. 12 de marzo de 2015. · _Sección:_ Citas
+- **Luigi Cherubini**: La única cosa peor que una flauta son dos flautas.  
+  _Fuente:_ Nancy Toff: The Flute Book: A Complete Guide for Students and Performers, pp. 45-6. Oxford University Press, 1996. ISBN 9780195105025.] · _Sección:_ Citas
+- **Dizzy Gillespie**: ... Charlie Parker oía ritmos y frases de manera distinta y cuando empezamos a tocar juntos, yo comencé a tocar con más rítmo, más como él.  
+  _Fuente:_ ** Original (en inglés): «... Charlie Parker heard rhythms and patterns differently and after we started playing together, I began to play rhythmically, more like him». · _Sección:_ Citas
 - **Béla Bartók**: El orden natural de las cosas nos enseña que la praxis precede a la teoría.  
   _Fuente:_ Raschella, Roberto V. Béla Bartók, escritos sobre música popular, ed. 1979, introducción pág. 10. ISBN 968-23-0375-3 · _Sección:_ Citas
-- **Khaira Arby**: Vinieron a mi casa e intentaron detenerme porque soy músico.Encontraron todos mis instrumentos y los tomaron y los quemaron. Pensé que si hubiese estado allí tal vez me hubiesen atrapado y hecho lo mismo conmigo.  
-  _Fuente:_ English, Charlie. Women of Timbuktu find their voice again after nightmare of jihadi rule. ** Nota: Refiriéndose al momento en que las milicias islamistas invadieron Tombuctú, y tuvo que exiliarse a B · _Sección:_ Citas
-- **Miguel Abuelo**: El pensamiento corre. ¡El cuerpo baila! ¡Los ojos iluminan! La voz... llega y escapa.  
-  _Fuente:_ La historia del palo: diario del rock argentino, 1981-1984. Autora Gloria Guerrero. Edición ilustrada. Ediciones de la Urraca, 1994. p. 61. · _Sección:_ Citas
-- **Mon Laferte**: Es lamentable que en el festival musical del año sea más importante un vestido.  
-  _Fuente:_ ** Entrevista al diario La Tercera, sobre la importancia de los vestidos en la gala por sobre la música. · _Sección:_ Citas de Mon Laferte
-- **Louis Armstrong**: Toda la música es música folk, nunca he escuchado a un caballo cantar una canción.  
-  _Fuente:_ ISBN 8423992543. · _Sección:_ Citas
-- **Elvis Presley**: Los valores son como huellas dactilares. Nadie es igual, pero los dejas en todo lo que haces.  
-  _Fuente:_ ** Original: «Values are like fingerprints. Nobody's are the same, but you leave 'em all over everything you do». · _Sección:_ Citas
-- **Rubén Blades**: El poder no corrompe; el poder desenmascara.  
-  _Fuente:_ ISBN 8423992543. · _Sección:_ Citas
-- **Ludwig van Beethoven**: El único símbolo de superioridad que conozco es la bondad.  
-  _Fuente:_ (2013), p. 54. · _Sección:_ Citas
-- **John Lennon**: El cristianismo se irá. Va a encoger y desaparecer. No necesito argumentarlo, tengo razón y el tiempo lo demostrará. Ahora mismo [The Beatles] somos más populares que Jesús. No sé qué se irá antes, si el rock o el cristianismo.  
-  _Fuente:_ Entrevista en Evening Standard, 1966. Recogida en El País, por G. Alonso. 04.03. 2020. · _Sección:_ Citas
-- **Diana Krall**: El único concepto del que partimos es no tener ningún concepto del que partir [Turn Up The Quiet].  
-  _Fuente:_ Diana Krall, viaje al corazón del jazz. Publicado en El País del 05.10.2017 · _Sección:_ Citas
-- **Pablo Milanés**: Las ideas se discuten y se combaten, no se encarcelan.  
-  _Fuente:_ "Pablo Milanés: Revolución y desengaño", en El Mundo del 2019/02/07. · _Sección:_ Citas
-- **Imanol Larzabal**: Los pasos de la libertad, se están afianzando.  
-  _Fuente:_ "Imanol". Semblanza por Javier Elorrieta en El País del 03.08.1998. · _Sección:_ Citas
-- **Charles Ives**: Ponte en pie y toma tu disonancia como un hombre.  
-  _Fuente:_ ** En el original: «Stand up and take your dissonance like a man». · _Sección:_ Citas
-- **Clara Schumann**: Antes pensaba que tenía talento creativo, pero he cambiado de opinión al respecto; una mujer no debe desear componer. Ninguna ha sido capaz de hacerlo hasta ahora. ¿Por qué iba a estar yo destinada a ello?  
-  _Fuente:_ Diario, noviembre de 1839. Citado por Stuart Isacoff (trad. Mariano Peyrou). Una historia natural del piano: De Mozart al jazz moderno. Turner, 2013. ISBN 9788415427735. · _Sección:_ Citas
-- **Piotr Ilich Chaikovski**: El lago de los cisnes es pobre en comparación con Sylvia. En los últimos años, nada me ha encantado tantísimo como este ballet de Delibes y Carmen.  
-  _Fuente:_ , Peter (en inglés). Delphi Masterworks of Pyotr Ilyich Tchaikovsky. Delphi Classics, 2018. ISBN 1786561239, 9781786561237. En Google Libros. Consultado el 23 de agosto de 2019. ** Fuente: Carta desde · _Sección:_ Citas
-- **Pau Casals**: Nunca olvidaré la forma en que su mente y cuerpo irradiaba vitalidad al elevar la batuta. Fue motivo de inspiración para el resto de mi vida.  
-  _Fuente:_ Ashley, Susan (en inglés). Yo-Yo Ma, p. 17. Gareth Stevens Publishing LLLP, 2004. ISBN 0836854977, 9780836854978. En Google Libros. Consultado el 27 de julio de 2020. · _Sección:_ Citas por autor / Yo-Yo Ma
-- **Maria Callas**: Debe haber una ley que prohiba a los menores actuar en público a una temprana edad. Los niños deberían disfrutar de una niñez maravillosa. No se les debería imponer demasiada responsabilidad.  
-  _Fuente:_ , George (en inglés). Callas: Portrait of a Prima Donna, p. 316. Courier Corporation, 1986. ISBN 0486250474, 9780486250472. En Google Books. Consultado el 4 de septiembre de 2019. ** Fuente: Entrevist · _Sección:_ Citas
-- **Sting**: He usado mi dinero para vivir en casas bonitas y comprar cuadros.  
-  _Fuente:_ Entrevista de S. Faillaci en Vanityfair del 24.07.2017. · _Sección:_ Citas
-- **Mick Jagger**: Está muy bien seguir adelante, siempre y cuando puedas regresar.  
-  _Fuente:_ En la revista MIA (1997), p. 581. · _Sección:_ Citas
-- **Les Luthiers**: Cosas muy importantes han sucedido en los baños; ¡cuantas decisiones se han tomado, cuantos libros se han leído!  
-  _Fuente:_ http://www.lesluthiers.org/verversion.php?ID=135 · _Sección:_ Citas / Loas al cuarto de baño
-- **Dizzy Gillespie**: Si hay hombres que han muerto por esta música, el asunto debe de ser muy serio. Ha llegado, pues, la hora de que los negros escriban esa historia, porque los blancos no han parado de hacerlo y ahora nos toca a nosotros contar lo ocurrido.  
-  _Fuente:_ «Publicadas en España las memorias del padre del bebop Dizzy Gillespie.» La Vanguardia. Consultado el 23 de marzo de 2019. · _Sección:_ Citas
-- **Miles Davis**: Si tuviera que explicar la historia del jazz en cuatro palabras diría: Louis Armstrong-Charlie Parker.  
-  _Fuente:_ Solà Gimferrer, Pere. «“Mi Rey del Jazz es Miles Davis con Tete Montoliu como Primer Ministro”.» La Vanguardia. Consultado el 20 de enero de 2020. Morton, Brian (en inglés). Miles Davis: Life & times, · _Sección:_ Citas
-- **Hector Berlioz**: Se dice que el tiempo es un gran maestro; lo malo es que va matando a sus discípulos.  
-  _Fuente:_ (2013), p. 3987. · _Sección:_ Citas
-- **Claude Debussy**: La música es el espacio entre las notas.  
-  _Fuente:_ Koomey, Johnathan G. (2001). Turning Numbers into Knowledge, p. 96. Oakland: Analytics Press. ISBN 0-9706019-0-5. · _Sección:_ Citas
-- **Julian Casablancas**: Muchas veces tengo miedos nocturnos, piensa en la peor situación que se te ocurra y para mi es algo común. Ya morí de 23 maneras diferentes mientras dormía.  
-  _Fuente:_ ** Nota: Sobre su vida personal en una entrevista a la revista Rolling Stone. · _Sección:_ Citas
-- **Miles Davis**: Para mí, en la música y en la vida todo es estilo.  
-  _Fuente:_ ** Fuente: The Autobiography Miles Davis with Quincy Troupe. · _Sección:_ Citas
-- **Jean Sibelius**: ¡Es tan difícil mezclarse con artistas! Debes elegir hombres de negocios con quienes hablar, porque los artistas solo hablan de dinero.  
-  _Fuente:_ ** En el original: «It is so difficult to mix with artists! You must choose business men to talk to, because artists only talk of money». · _Sección:_ Citas
-- **Amália Rodrigues**: Estoy desprendida de la vida, y si no cantara ya estaría muerta [...] Siempre he sido una persona desencantada, desilusionada. Demasiado idealista. Tengo toda la angustia, toda la soledad. Todo lo que necesita el fado.  
-  _Fuente:_ Amália Rodrigues: "Estoy desprendida de la vida, y si no cantara ya estaría muerta". Entrevista de Ignacio Saenz de Tejada. Publicado en El País del 1990/02/15. · _Sección:_ Citas
-- **Alfredo Kraus**: Belcanto —canto bien hecho, canto bello— es todo aquel que cumplimenta las reglas del bien decir y del bien cantar y que ha de aplicarse a la expresión lírica de cualquier época, desde Haendel hasta Mascagni pasando por Mozart, Rossini y los románticos.  
-  _Fuente:_ Alfredo Kraus: una guía de escucha. Reverter, Arturo. En Scherzo del15.09.2019. · _Sección:_ Citas
-- **Jordi Savall**: La música es lo único que ayuda a soportar el dolor... Sin emoción no hay memoria, sin memoria no hay justicia, sin justicia no hay civilización y sin civilización el ser humano no tiene futuro.  
-  _Fuente:_ Semblanza en musicaantigua.com · _Sección:_ Citas
+- **John Lydon**: Da conciertos de cuatro horas y media. Eso es tortura ¿Odia a su público?  
+  _Fuente:_ ** Original: «He plays four-and-a-half-hour sets, that's torture - does he hate his audience?» ** Nota: sobre Bruce Springsteen ** Fuente: BBC News Profiles Unit's Bob Chaundy: John Lydon. Consultado  · _Sección:_ Citas
+- **Jim Morrison**: La muerte hace ángeles de todos nosotros y nos da alas donde antes teníamos sólo hombros... suaves como garras de cuervo.  
+  _Fuente:_ Romero, Sara. "15 frases célebres de Jim Morrison", según S. Romero, para Muy interesante en línea · _Sección:_ Citas
+- **Aníbal Troilo**: ¿Cómo me van a decir que me fui del barrio? Pero ¿cuándo..., cuándo...? ¡Si todavía estoy llegando!  
+  _Fuente:_ Varela, Gustavo. Mal de tango: historia y genealogía moral de la música ciudadana. Paidós, 2005. ISBN 9789501205091. Página 128. ** Fuente: Tango Nocturno a mi barrio (1969). · _Sección:_ Citas
+- **Pete Doherty**: Tuvimos una visión. Albión es el nombre de un barco en el que viajábamos. Y Arcadia, el destino: el reino de los sentidos, un lugar idílico, donde olvidar las dudas.  
+  _Fuente:_ ** Fuente: Enríquez, Mariana. Retrato de romántico con heroína. Publicado en Página 12 el 9 de octubre de 2005. Consultado el 18 de marzo de 2019. · _Sección:_ Citas
+- **Ray Charles**: El blues y el rhythm and blues son una manera de vivir más que un estilo musical.  
+  _Fuente:_ Ray Charles, 'el genio de Georgia', por M. Jurado, en El País del 11.06.2004. · _Sección:_ Citas
+- **Amaia Zubiria**: He tenido muchas vidas. Y veo cada una de ellas como un círculo. Hasta no cerrar el anterior no entro en el siguiente. Si es que lo hubiera. Además, cuando cierro un círculo siempre intento dejar abierta una rendija, porque quién sabe.  
+  _Fuente:_ "Amaia Zubiria cierra un círculo con el premio Adarra"; en Gara del 28.04.2021. · _Sección:_ Citas
+- **Piotr Ilich Chaikovski**: La considero, sin lugar a dudas, la mejor y, en particular, la más sincera de todas mis obras. La quiero como nunca he querido ningúna otra de mis obras ["descendientes musicales"].  
+  _Fuente:_ Jackson, Timothy L. (en inglés). Tchaikovsky: Symphony No. 6 (Pathétique), p. 1. Cambridge University Press, 1999. ISBN 0521646766, 9780521646765. En Google Libros. Consultado el 13 de junio de 2020.  · _Sección:_ Citas
+- **John Lydon**: Haz música. La música es solo un conjunto de ruidos. Si puedes hacer ese ruido dos veces ya estas haciendo música.  
+  _Fuente:_ Planeta de libros. Volumen 2. Autores Antonio Ortuño, Kirén Miret, y otros. Editorial Grupo Planeta - México, 2016. ISBN 9786070738197. · _Sección:_ Citas
+- **Pete Doherty**: Ser yonqui te da un aire barriobajero que vuelve locas a las mujeres.  
+  _Fuente:_ ** Fuente: Pete Doherty. Publicado en La Vanguardia el 9 de enero de 2008. Consultado el 18 de marzo de 2019. · _Sección:_ Citas
+- **Flor Silvestre**: En ese tiempo se estaba pasando la película Flor silvestre, estelarizada por Dolores del Río. Fue así como me pusieron Flor Silvestre.  
+  _Fuente:_ «Flor Silvestre estrena documental en Guadalajara». Vanguardia. 12 de marzo de 2015. · _Sección:_ Citas
+- **Javier Krahe**: Los finales no se pueden prever, simplemente suceden.  
+  _Fuente:_ Originalmente en una entrevista en Compostimes. Publicada el 5-6-2013. Citada en su obituario del diario El Mundo 2015/07/12. · _Sección:_ Citas
+- **Frédéric Chopin**: Cuando las penas del corazón se convierten en enfermedades, estamos perdidos.  
+  _Fuente:_ "Carta a el Marqués de Custine", en "Chapeau bas, messieurs, un génie", Michel Pazdro, ed. Gallimard,1989 (ISBN 2-07-053080-9), p. 79 · _Sección:_ Citas
+- **Giacomo Puccini**: La soledad es tan ancha como el mar; es tan lisa como un lago; tan negra como la noche y tan verde como el bilis. Mi indecisión actual me deja exhausto, me agobia, me irrita y me deprime...  
+  _Fuente:_ Phillips-Matz, Mary Jane (en inglés). Puccini: A Biography, pp. 130, 239. UPNE, 2002. ISBN 1555535305, 9781555535308. En Google Libros. Consultado el 22 de enero de 2020. ** Fuente: Carta a Giuseppe A · _Sección:_ Citas
+- **Ludwig van Beethoven**: ¡Actúa en vez de suplicar! ¡Sacrifícate sin esperanza de gloria ni recompensa!  
+  _Fuente:_ (2013), p. 94. · _Sección:_ Citas
+- **Miguel Abuelo**: Sobre la palma de mi lengua vive el himno de mi corazón, siento la alianza más perfecta que en justicia me une a vos.  
+  _Fuente:_ El Fuego Que Nos Encandila. Autor De la Horra, Gustavo Adrián. Editorial Dunken, 2013. ISBN 9789870268635. p. 46. · _Sección:_ Citas
+- **Wojciech Kilar**: La música seria, que yo compongo, sólo va firmada con mi nombre, y esto me complace en verdad.  
+  _Fuente:_ La nación · _Sección:_ Citas
+- **Martirio**: He tenido la vida que yo me habría dibujado.  
+  _Fuente:_ Entrevista en ABC del 05/02/2017. · _Sección:_ Citas
+- **Arnold Schönberg**: Mi trabajo debería ser juzgado por los oídos y las cabezas de los oyentes, no por los ojos de los lectores.  
+  _Fuente:_ Entrevista con José Rodriguez (c. 1936), citado por Merle Armitage en Schoenberg‎ (1971), p. 419. · _Sección:_ Citas
 - **Javier Krahe**: No hay manera de matar limpiamente, o sea... sí se puede matar limpiamente, pero eso tiene que ser con la colaboración del que va a morir.  
   _Fuente:_ La vida moderna. Entrevista de David Broncano en la Cadena Ser, publicada el 30.06.2015. · _Sección:_ Citas
-- **John Cage**: El arte, en vez de ser un objeto hecho por una persona, es un proceso puesto en movimiento por un grupo de personas. El arte está socializado.  
-  _Fuente:_ El arte urbano, p. 15. Universidad Nacional Autónoma de México. Humanidades 1980. ISBN 9789685828406 [requiere enlace] · _Sección:_ Citas
 - **Elvis Presley**: Los animales no odian y se supone que somos mejores que ellos.  
   _Fuente:_ ** Original: «Animals don't hate, and we're supposed to be better than them». [https://books.google.es/books?id=WnpB4pj8bVEC&pg=PT82&dq=false Tear Down the Iron Curtains: -A Letter to the KKK. Dele Aj · _Sección:_ Citas
-- **Riccardo Muti**: La educación musical, no nos cansaremos de repetirlo, es fundamental para una buena sociedad. Espero que algo se esté moviendo para remediar las vergonzosas brechas en nuestro sistema educativo.  
-  _Fuente:_ ** De la entrevista con Valeria Ronzani. · _Sección:_ Citas
+- **Ludwig van Beethoven**: No les robes a Handel, Haydn y Mozart sus coronas de laurel. Ellos tienen derecho a las suyas, pero yo aún no tengo derecho a una.  
+  _Fuente:_ Carta de 17 de julio de 1812. Lockwood, Lewis. Beethoven: The Music and the Life, pp. 9-10, 174. W. W. Norton & Company, 2005. ISBN 9780393347555. · _Sección:_ Citas
+- **Diana Krall**: El único concepto del que partimos es no tener ningún concepto del que partir [Turn Up The Quiet].  
+  _Fuente:_ Diana Krall, viaje al corazón del jazz. Publicado en El País del 05.10.2017 · _Sección:_ Citas
+- **Mercedes Sosa**: El ser humano está lleno de prejuicios y preconceptos, y la falta de libertad no solo se siente en la libertad colectiva, sino en la libertad mental de cada persona.  
+  _Fuente:_ "Como un pájaro libre, La Negra, símbolo y bandera", en pagina12.com del 16.10.2009. · _Sección:_ Citas
+- **Israel Kamakawiwoʻole**: Lo he visto todo, lo he hecho todo, lo sé todo.  
+  _Fuente:_ ** Original: «I've seen it all, done it all, known it all». · _Sección:_ Citas
+- **Mercedes Sosa**: La canción tiene que tocar mi corazón primero. Porque yo soy como una antena parabólica con la gente: si yo no siento la canción, es muy difícil que la gente la sienta.  
+  _Fuente:_ «Mercedes Sosa, diez años sin la vida, el amor y la lucha de América Latina" en La Vanguardia del 03.10.2003. · _Sección:_ Citas
+- **Miles Davis**: Si tuviera que explicar la historia del jazz en cuatro palabras diría: Louis Armstrong-Charlie Parker.  
+  _Fuente:_ Solà Gimferrer, Pere. «“Mi Rey del Jazz es Miles Davis con Tete Montoliu como Primer Ministro”.» La Vanguardia. Consultado el 20 de enero de 2020. Morton, Brian (en inglés). Miles Davis: Life & times, · _Sección:_ Citas
+- **Amália Rodrigues**: Estoy desprendida de la vida, y si no cantara ya estaría muerta [...] Siempre he sido una persona desencantada, desilusionada. Demasiado idealista. Tengo toda la angustia, toda la soledad. Todo lo que necesita el fado.  
+  _Fuente:_ Amália Rodrigues: "Estoy desprendida de la vida, y si no cantara ya estaría muerta". Entrevista de Ignacio Saenz de Tejada. Publicado en El País del 1990/02/15. · _Sección:_ Citas
+- **Belinda**: Empecé a los nueve años pero mi gusto por la música y por la composición empezó mucho antes. Desde que estaba en la escuela, siempre me encantaba cantar, siempre estaba componiendo canciones y cantando canciones de Disney.  
+  _Fuente:_ ** Fuente: Belinda en entrevista para la revista Para Todos, octubre de 2012. · _Sección:_ Citas
+- **Jacques Brel**: Sólo los imbéciles no cambian nunca de opinión.  
+  _Fuente:_ "Jacques Brel, de pie". Jurado, Miquel. El País del 11-10-2003. · _Sección:_ Citas
+- **Taylor Swift**: Ninguna mujer debería ser asesinada por no cubrirse la cabeza.  
+  _Fuente:_ Entrevista en Ciudad Magazine del 08.11.2023. · _Sección:_ Citas
+- **Dizzy Gillespie**: El jazz es, sobre todo, imaginación y libertad. La música y los músicos vamos acercándonos poco a poco.  
+  _Fuente:_ Barbería, José Luis. «Dizzy Gillespie: "Me gustará vivir y morir en una película que refleje el mundo del jazz".» El País. Consultado el 23 de marzo de 2019. · _Sección:_ Citas
+- **Frank Sinatra**: Uno conduce un Ferrari cuando quiere ser alguien y conduce un Lamborghini cuando ya es alguien .  
+  _Fuente:_ Blanco Mauro (2022),o Ferrari: Frank Sinatra tenía una opinión al respecto". · _Sección:_ Citas
+- **Édith Piaf**: Cantar es una forma de escapar. Es otro mundo.  
+  _Fuente:_ "12 frases célebres de Édith Piaf", por Sarah Romero, en Revista "Muy Historia".en línea. · _Sección:_ Citas
+- **Keith Richards**: El rock es fácil, pero el roll es otra cosa.  
+  _Fuente:_ ** Original: «The rock's easy, but the roll is another thing». · _Sección:_ Citas de Keith Richards
 
 ## Citas (de): 40 al azar
 
-- **Frank Zappa**: Politik ist die Unterhaltungsabteilung der Wirtschaft.  
-  _Fuente:_ :*(Original engl.: What I always say is that politics is the entertainment branch of industry.) RockHEAD, Vol. 17, No. 4, Summer 1990, Online auf afka.net. Übersetzung: Benutzer:Hei ber · _Sección:_ Zitate mit Quellenangabe
-- **Rolando Villazón**: Ich habe keine Angst vor der Stille. Die Oper hat Momente, in denen Stille die schönste Musik ist.  
-  _Fuente:_ Frankfurter Allgemeine Sonntagszeitung Nr. 6/2007 vom 11. Februar 2007, S. 26 · _Sección:_ Zitate mit Quellenangabe
-- **Pierre Boulez**: Ja, es gibt einen inneren Widerspruch zwischen dem Vokabular, das immer Variation verlangt, und einer Technik, die Wiederholung verbietet. Es ist interessant zu sehen, welche Probleme Schönberg gehabt hat und wie er versuchte, zur tonalen Welt zurückzukommen.  
-  _Fuente:_ Interview mit Volker Straebel im April 1999, straebel.de · _Sección:_ Pierre Boulez (1925–2016)
-- **Kurt Huber**: Ich habe die Überwindung dieser Tyrannis durch die Macht des Geistes verlangt. Durch die Macht des Geistes, nicht durch Gewalt!  
-  _Fuente:_ Verteidigungsrede vor dem Volksgerichtshof, 19. April 1943; weisse-rose-stiftung.de · _Sección:_ Kurt Huber (1893-1943)
-- **Max Goldt**: Das Publikum klatscht doch nicht, weil ein Lied besonders gut ist, sondern weil es ein Lied bereits kennt. Es beklatscht sein eigenes Gedächtnis.  
-  _Fuente:_ Okay Mutter, ich nehme die Mittagsmaschine, Zürich 1999, ISBN 3 251 00440 9 · _Sección:_ Zitate mit Quellenangabe
-- **Carla Bruni**: Das Paradies, das wären ein französischer Koch, ein britischer Polizist, ein deutscher Manager und ein italienischer Liebhaber. Die Hölle, das sind ein britischer Koch, ein deutscher Polizist, ein italienischer Manager und ein französischer Liebhaber.  
-  _Fuente:_ :*(Original französisch: "Le paradis, ce serait un cuisinier français, un policier anglais, un manager allemand et un amant italien. L’enfer, ce serait un cuisinier anglais, un policier allemand, un m · _Sección:_ Zitate mit Quellenangabe
-- **Kurt Huber**: Die Forderung der freien Selbstbestimmung auch des kleinsten Volksteils ist in ganz Europa vergewaltigt, nicht minder die Forderung der Wahrung der rassischen und völkischen Eigenart.  
-  _Fuente:_ Verteidigungsrede vor dem Volksgerichtshof, 19. April 1943; weisse-rose-stiftung.de · _Sección:_ Kurt Huber (1893-1943)
-- **Carla Bruni**: Sehr angenehm, der Sex. Es ist einer der Vorteile des Älterwerdens: er wird besser. Sinnlichkeit und Begierde nehmen zu.  
-  _Fuente:_ :*(Original französisch: "Très agréable, le sexe. C’est un des avantages de vieillir : c’est mieux. J’ai 39 ans et l’âge augmente la sensualité et le plaisir." - im Interview mit Richard Gianorio: Car · _Sección:_ Zitate mit Quellenangabe
-- **Gerhard Gundermann**: Na klar habe ich ein paarmal überlegt, ob ich das jetzt ansage. Die Frage war nur, wie. Ich kann mich doch nicht im Konzert zwischen zwei Nummern hinstellen und sagen: Hört mal zu Kinder, ich war bei der Stasi.  
-  _Fuente:_ über seine Tätigkeit für das Ministerium für Staatssicherheit, Alexander Osang: Eines Tages wollte Grigori Egon Krenz verbrennen, Berliner Zeitung, 28. April 1995, S. 3, berlinonline.de, z, zitiert in · _Sección:_ Zitate mit Quellenangabe
-- **Angus Young**: Meine Frau sagt, sie erkennt ein Riff der Rolling Stones sofort an den klassischen drei Akkorden. Sehr schön, sag’ ich dazu, aber viel zu aufwendig.  
-  _Fuente:_ DER SPIEGEL, 47/1997 · _Sección:_ Zitate mit Quellenangabe
+- **Wolfgang Amadeus Mozart**: Ich hoffe nicht daß es nöthig ist zu sagen, daß mir an salzburg sehr wenig und am erzb[ischof]. gar nichts gelegen ist, und ich auf beÿdes scheisse.  
+  _Fuente:_ und mein lebetage mir nicht im kopf kommen liesse, extra eine reise hinzumachen, wenn nicht sie und meine schwester daselbst wären." - Brief an den Vater Leopold Mozart, "Vienne ce 12 de Juillet 1783" · _Sección:_ Zitate mit Quellenangabe
+- **Reinhard Mey**: In einer Familie, die nicht nur als Mumien besteht, gehören Konflikte dazu.  
+  _Fuente:_ Interview im Reader's Digest, Oktober 2005 · _Sección:_ Zitate mit Quellenangabe
+- **Neil Tennant**: Der Bürgermeister von Berlin ist schwul. Und er hat das vor der Wahl auf einem Parteitag gesagt. Mutig.  
+  _Fuente:_ :* (Original engl.: "The mayor of Berlin is gay. And he said so during a party convention before the election. Courageous - still.") immer noch." - über Klaus Wowereit, britisches Magazin TV Times, 7/ · _Sección:_ Zitate mit Quellenangabe
+- **Charles-Marie Widor**: Für mich ist Bach der größte Prediger. Seine Kantaten und Passionen wirken eine Ergriffenheit der Seele, in welcher der Mensch für alles Wahre und Einende empfänglich und über das Kleine und Trennende erhoben wird..  
+  _Fuente:_ in der Vorrede zur Bach-Biographie von Albert Schweitzer, Breitkopf & Härtel, Leipzig, 1908, S. XI books.google · _Sección:_ Zitate mit Quellenangabe
 - **Adam Green**: Gott ist die Mutter aller Verschwörungstheorien.  
   _Fuente:_ Interview im Magazin »Unclesally's«, Ausgabe März 2006; sallys.net · _Sección:_ Zitate mit Quellenangabe
-- **Julio Iglesias**: Die Musik kann das Zusammenleben erleichtern. Aber das Wichtigste ist Bildung und medizinische Versorgung.  
-  _Fuente:_ im Interview mit Patricia Batlle 10. Oktober 2006, eurovision.de · _Sección:_ Zitate mit Quellenangabe
-- **Reinhard Mey**: Image ist eine Sache, über die ich mir nie Gedanken gemacht habe. Ich war zu faul, mir ein Image auszusuchen. Denn ich wusste, dann muss ich mich vielen Zwängen unterwerfen, um diesem Image zu entsprechen.  
-  _Fuente:_ Interview im Reader's Digest, Oktober 2005 · _Sección:_ Zitate mit Quellenangabe
-- **Joe E. Lewis**: Wenn mich jemand fragt, ob ich Wasser zu meinem Scotch möchte, antworte ich, dass ich durstig bin und nicht schmutzig.  
-  _Fuente:_ :*(Original engl.: "Whenever someone asks me if I want water with my Scotch, I say I'm thirsty, not dirty.") zitiert in: A Double Scotch, How Chivas Regal and the Glenlivet Became Global Icons, F. Pau · _Sección:_ Joe E. Lewis (1902-1971)
-- **Jakob Adlung**: Ich breche ab, und sage nicht mehr, als daß diejenigen Recht zu haben scheinen, welche viel Künstler gehört, aber doch alle bekennen, es sey nur ein Bach in der Welt gewesen; und ich thue noch hinzu, daß die bachischen Schuhe wenigen gerecht sind.  
-  _Fuente:_ Anleitung zu der musikalischen Gelahrtheit, Erfurt 1758, S. 692 books.google · _Sección:_ Zitate mit Quellenangabe
-- **Daniel Küblböck**: Das ist keine Kamera und auch sonst nicht irgendwas. Das ist total Hightech.  
-  _Fuente:_ als er während eines Konzerts mit einem Infrarotsichtgerät die Reihen durchleuchtet, zitiert in der Stuttgarter Zeitung Nr. 298/2006 vom 27. Dezember 2006 · _Sección:_ Zitate mit Quellenangabe
+- **Gerhard Gundermann**: Ich weiß nicht, warum ich diese Scheiße geschrieben habe. Diese Petzberichte. Vielleicht lag es daran, daß ich anderen keine Privatsphäre zubilligte, weil ich ja auch keine beanspruchte. Vielleicht war es einfach nur Geltungsbedürfnis. Ich weiß nicht.  
+  _Fuente:_ über seine Tätigkeit für das Ministerium für Staatssicherheit, Alexander Osang: Eines Tages wollte Grigori Egon Krenz verbrennen, Berliner Zeitung, 28. April 1995, S. 3, berlinonline.de, zitiert in Al · _Sección:_ Zitate mit Quellenangabe
+- **John Taylor**: Ruhm ist, als würde man ein sehr lautes, lärmiges Zimmer betreten und da dann für fünf Jahre bleiben.  
+  _Fuente:_ : * (Original engl.: "Fame is like walking into a very loud and noisy room, and staying there for five years.") zitiert in Malins, Steve: »Duran Duran, Notorious«. Andre Deutsch, 2006. ISBN 0233001751 · _Sección:_ Zitate mit Quellenangabe
+- **Carl Philipp Emanuel Bach**: Mich deucht, die Musik müsse vornemlich das Herz rühren, und dahin bringt es ein Clavierspieler nie durch blosses Poltern, Trommeln und Harpeggiren, wenigstens bey mir nicht.  
+  _Fuente:_ Autobiographie aus: Carl Burney’s der Musik Doctors Tagebuch seiner Musikalischen Reisen. Dritter Band. Durch Böhmen, Sachsen, Brandenburg, Hamburg und Holland. Hamburg, 1773. :s:CPE Bach – Lebensskiz · _Sección:_ Carl Philipp Emanuel Bach (1714–1788)
 - **Nick Rhodes**: Mit anzusehen, wie die eigene Frau ein Kind zur Welt bringt ist nichts für Feiglinge.  
   _Fuente:_ :* (Original engl.: "Watching your own wife give birth is nothing for cowards.") Hello Magazine, 1/1994; Übersetzung: Toledo · _Sección:_ Zitate mit Quellenangabe
-- **Max Raabe**: Bei Mann und Frau handelt es sich um zwei ganz unterschiedliche Lebensformen. Dennoch dulden viele Frauen einen Mann in ihrer Behausung.  
-  _Fuente:_ Stuttgarter Zeitung Nr. 267/2008 vom 15. November 2008, S. 42 · _Sección:_ Zitate mit Quellenangabe
-- **Olga Neuwirth**: Die Macht fühlt sich immer von der Kunst bedroht, und anscheinend von einer kleinen Frau besonders.  
-  _Fuente:_ in ihrer Dankesrede zur Verleihung des Großen Österreichischen Staatspreises am 9.4.2010, zitiert u. a. in diestandrad online · _Sección:_ Zitate mit Quellenangabe
-- **Victoria Beckham**: Mode hat absolut nichts mit Geld zu tun.  
-  _Fuente:_ Interview mit InStyle 12/2006 · _Sección:_ Zitate mit Quellenangabe
-- **Bela B.**: Frank Zappas Musik wäre ohne seinen Humor furzbeschissener Jazzrock gewesen.  
-  _Fuente:_ Interview auf welt.de, 31. Oktober 2007 · _Sección:_ Zitate mit Quellenangabe
-- **Frank Zander**: Wenn man früher einen guten Song hatte, wusste man: Der verkauft sich auch. Heute ist das anders. Ob ein Song gut ist, interessiert die Plattenfirmen nicht. Was sie wollen, sind Künstler, die die Hosen runterlassen und den Leuten ins Gesicht rotzen.  
-  _Fuente:_ Stern Nr. 2/2009 vom 2. Januar 2009, S. 130, www.stern.de · _Sección:_ Zitate mit Quellenangabe
-- **Noel Gallagher**: Es ist zugleich toll und sehr seltsam, in unserem Alter schon irgendwie legendär zu sein und nostalgisch verehrt zu werden. Wir sind noch jung.  
-  _Fuente:_ und trotzdem eine Legende." - über seine Band Oasis, Spiegel Online, 7. Juni 2005, spiegel.de · _Sección:_ Zitate mit Quellenangabe
-- **Fritz Wunderlich**: Wie klein und erbärmlich kommt man sich vor, wenn man die Majestät einer Symphonie erlebt, wenn man die ganze Urgewalt fühlt, die das Wort Musik als Begriff in sich trägt.  
-  _Fuente:_ in einem Brief an seine Frau aus dem Jahr 1953, zitiert in Werner Pfister: Fritz Wunderlich - Eine Biographie, Schott, Mainz 2005. S.7; auch im Booklet des CD-Sets "The Art of Fritz Wunderlich". Deuts · _Sección:_ Zitate mit Quellenangabe
-- **Chris Martin**: Wie macht man eine Frau in einem englischen Pub an? Du sagst einfach: Du hast wunderschöne Augen, deshalb möchte ich jetzt deine Brüste anfassen.  
-  _Fuente:_ Stern Nr. 25/2008 vom 12. Juni 2008, S. 141 stern.de · _Sección:_ Zitate mit Quellenangabe
-- **Götz Alsmann**: Musik ist keine basisdemokratische Veranstaltung.  
-  _Fuente:_ zu Verona Pooth in der Sendung "Zimmer frei!", WDR-Fernsehen, 15. Dezember 2002 · _Sección:_ Zitate mit Quellenangabe
-- **Alma Mahler**: Mich dürstet nach Vergewaltigung! Wer immer es auch sei!  
-  _Fuente:_ Tagebucheintrag 24. Juli 1901. Tagebuch-Suiten 1898-1902. S. Fischer Verlag, Frankfurt am Main 1997. S. 693. Zitiert nach Anton Uhl: Zwischen Dionysos und Buddha. Norderstedt 2010. S. 45 , und Klaus H · _Sección:_ Zitate mit Quellenangabe
-- **Ludwig van Beethoven**: Wahre Kunst bleibt unvergänglich u der wahre Künstler hat inniges Vergnügen an großen Geistes-Produkten.  
-  _Fuente:_ an Luigi Cherubini in Paris (Konzept), Wien, um den 12. März 1823 (BGA 1611). beethoven-haus-bonn.de · _Sección:_ Zitate mit Quellenangabe
-- **Bette Midler**: Gib einem Mädchen die richtigen Schuhe und sie [sic!] wird die Welt erobern.  
-  _Fuente:_ ** (Original englisch: "I firmly believe that with the right footwear one can rule the world." - Januar 1980 Family Weekly (Newspaper Supplement), Ask Them Yourself: Question for Bette Midler ** "Give · _Sección:_ Zitate mit Quellenangabe
-- **Megan Marie Hart**: Wenn ein Publikum dir Liebe gibt, kannst du es fühlen.  
-  _Fuente:_ :*(Original engl.:"When an audience gives you love, you can feel it.") zitiert auf https://beruhmte-zitate.de/zitate/2119125-megan-marie-hart-wenn-ein-publikum-dir-liebe-gibt-kannst-du-es-fuh/# beruhm · _Sección:_ Zitate mit Quellenangabe
+- **Kurt Cobain**: Ich vermute mal, dass irgendwie jeder, der den Ehrgeiz hat, etwas zu erschaffen und nicht kaputt zu machen, Respekt verdient.  
+  _Fuente:_ :*(Original engl.: "I guess, in a way, anyone with enough ambition to create and not take away is someone who deserves respect.") Kurt Cobain, Tagebücher, (orig.: Journals, 2002), Verlag Kiepenheuer & · _Sección:_ Zitate mit Quellenangabe
+- **Daniel Küblböck**: Das ist keine Kamera und auch sonst nicht irgendwas. Das ist total Hightech.  
+  _Fuente:_ als er während eines Konzerts mit einem Infrarotsichtgerät die Reihen durchleuchtet, zitiert in der Stuttgarter Zeitung Nr. 298/2006 vom 27. Dezember 2006 · _Sección:_ Zitate mit Quellenangabe
 - **Boy George**: Religion ist wie eine schöne Blume mit scharfen Zähnen.  
   _Fuente:_ :*(Original engl.:"Religion is like a beautiful flower with sharp teeth.") In der Autobiographie "Take It Like A Man", London, 1995, Seite 478, ISBN 0283992174 · _Sección:_ Zitate mit Quellenangabe
-- **Götz Alsmann**: Ich höre den Baustellenlärm, aber ich sehe die Schilder nicht.  
-  _Fuente:_ über Hip Hop in der Sendung "Zimmer frei!", WDR-Fernsehen, 22. Oktober 2006 · _Sección:_ Zitate mit Quellenangabe
-- **Drafi Deutscher**: Alkohol kann dich in eine Ampel verwandeln. Und die springt auch immer dann von Grün auf Gelb und schließlich auf Rot, wenn man am wenigsten damit rechnet.  
-  _Fuente:_ Interview mit der Zeitschrift Quick 10/1981 · _Sección:_ Zitate mit Quellenangabe
-- **Harry Belafonte**: Die Vokabel "altes Europa" zu benutzen, das ist, als würde man sagen, die Bürgerrechte sind alt, Jesus ist alt, die Philosophen sind alt.  
-  _Fuente:_ und genau das ist der Punkt. Noch mal: Geschichte ist dazu da, aus ihr zu lernen. Europa ist da in einem höheren Reifestadium. Das ist nicht eure Schande, sondern eure Ehre." - Stuttgarter Zeitung vom · _Sección:_ Zitate mit Quellenangabe
-- **Cat Stevens**: Ich glaube, dass es heutzutage kein interessanteres Thema gibt als die Bildung, als die Frage: Wie erziehen wir unsere Kinder? Welche Werte vermitteln wir Ihnen? [..] Die Bildung ist das höchste Gut, das wir unseren Kindern bieten können.  
-  _Fuente:_ Interview mit der Süddeutschen Zeitung vom 28. Mai 2004 · _Sección:_ Zitate mit Quellenangabe
+- **Gustav Mahler**: Aber Symphonie heißt mir eben: mit allen Mitteln der vorhandenen Technik eine Welt aufbauen.  
+  _Fuente:_ Herbert Killian: Gustav Mahler in den Erinnerungen von Natalie Bauer-Lechner. Wagner, Hamburg 1984, ISBN 3-921-02992-9, S. 35. · _Sección:_ Zitate mit Quellenangabe
+- **Cat Stevens**: Wenn alle Menschen streng nach Christentum, Judaismus, Buddhismus und Islam leben würden, hätten wir sehr viel weniger Probleme auf dieser Welt.  
+  _Fuente:_ Interview in der Berliner Zeitung vom 7. Februar 1996 BZ online · _Sección:_ Zitate mit Quellenangabe
+- **Pierre Boulez**: Ja, es gibt einen inneren Widerspruch zwischen dem Vokabular, das immer Variation verlangt, und einer Technik, die Wiederholung verbietet. Es ist interessant zu sehen, welche Probleme Schönberg gehabt hat und wie er versuchte, zur tonalen Welt zurückzukommen.  
+  _Fuente:_ Interview mit Volker Straebel im April 1999, straebel.de · _Sección:_ Pierre Boulez (1925–2016)
+- **Kurt Cobain**: Manchmal frage ich mich, ob ich nicht gut und gerne der glücklichste Junge der Welt sein könnte.  
+  _Fuente:_ :*(Original engl.: "Sometimes I wonder if I could very well be the luckiest boy in the world.") Kurt Cobain, Tagebücher, (orig.: Journals, 2002), Verlag Kiepenheuer & Witsch, 4. Auflage 2002, aus dem  · _Sección:_ Zitate mit Quellenangabe
+- **Bob Geldof**: Es gab keine falsche Freundlichkeit an ihr, dafür eine Entschlossenheit, die sie nicht gerade zu einer sehr geduldigen Frau machte. Aber sie war absolut selbstlos.  
+  _Fuente:_ :* (Original engl.: "There was no false modesty about her and there was a certainty of purpose which left her little patience. But she was totally selfless." - »Is That It?«, London, 1987) über Mutter · _Sección:_ Zitate mit Quellenangabe
+- **Enrico Caruso**: Ich werde noch einmal nach Neapel zurückkehren, ja, weil ich es zu sehr liebe, aber allein um Vermicelli zu essen.  
+  _Fuente:_ :* (Original ital.: "Tornerò ancora a Napoli, sì, perché l'amo troppo, ma per mangiarvi i vermicelli soltanto." - Zitiert nach: Minerva, Rivista delle riviste, Società Editrice Laziale, Rom 1931, S. 6 · _Sección:_ Zitate mit Quellenangabe
+- **Maria Callas**: Es gibt Leute, die zum Glücklichsein geboren werden, und andere, die zum Unglücklichsein bestimmt sind. Ich habe einfach Pech gehabt.  
+  _Fuente:_ zitiert in "Die Macht der Emotionen", François Lelord, Christophe Andrė (Anmerkung zu Quellen: N. Gage, Onassis et la Callas, Paris (Laffont) 2000, S.313); Piper Verlag München, ISBN 3-492-24631-1 · _Sección:_ Zitate mit Quellenangabe
+- **Joe E. Lewis**: Wenn mich jemand fragt, ob ich Wasser zu meinem Scotch möchte, antworte ich, dass ich durstig bin und nicht schmutzig.  
+  _Fuente:_ :*(Original engl.: "Whenever someone asks me if I want water with my Scotch, I say I'm thirsty, not dirty.") zitiert in: A Double Scotch, How Chivas Regal and the Glenlivet Became Global Icons, F. Pau · _Sección:_ Joe E. Lewis (1902-1971)
+- **Megan Marie Hart**: Ich habe keine Hemmungen, mir Freiheiten zu nehmen, wenn die Partitur es zulässt.  
+  _Fuente:_ :*(Original engl.: "I won’t be afraid of liberties, if the score permits them.") zitiert in "The Marilyn Horne Experience", Zachary LewisThe Oberlin Review, Oberlin, Dezember 2005. (online in [http:// · _Sección:_ Zitate mit Quellenangabe
+- **Anna-Maria Ravnopolska-Dean**: Die Harfe ist ein ganzes Orchester, wenn man ihr großes Potenzial verwenden kann.  
+  _Fuente:_ :* (Original bulg.: "Арфата е цял оркестър, стига да можеш да извлечеш от нея всичките й звуци") Zeitung NordBulgarien, 23, Plewen, Lowetsch, Gabrowo, Weliko Tarnowo, Wratza, Montana und Widin 13-19 J · _Sección:_ Anna-Maria Ravnopolska-Dean (*1960)
+- **Eros Ramazzotti**: Einen konkreten Traum habe ich nicht, aber ich weiß, dass ich nie aufhören werde, Emotionen zu verspüren, und dass ich noch sehr lange Musik machen will.  
+  _Fuente:_ Interview in der annabelle Nr. 19/05 vom 26. Oktober 2005 · _Sección:_ Zitate mit Quellenangabe
+- **Daniel Küblböck**: Das hat schon einen schwulen Sound in der Stimme. Ich werde diesen Song ins Mikro hauchen, daß Ihnen ganz wuschig wird.  
+  _Fuente:_ als er bei einem Konzert dem Publikum ankündigt "Girl From Ipanema" zu singen, zitiert in der Stuttgarter Zeitung Nr. 298/2006 vom 27. Dezember 2006 · _Sección:_ Zitate mit Quellenangabe
+- **Bela B.**: Frank Zappas Musik wäre ohne seinen Humor furzbeschissener Jazzrock gewesen.  
+  _Fuente:_ Interview auf welt.de, 31. Oktober 2007 · _Sección:_ Zitate mit Quellenangabe
+- **Daniel Küblböck**: Ich schlage vor, Weihnachten wegen der gesteigerten Besinnlichkeit nur alle zwei Jahre zu feiern. Das wär' besser, ohne Scheiß. Das ist wie mit dem Oktoberfest, da gehen die Münchner auch nicht jedes Jahr hin, weil das total abnervt.  
+  _Fuente:_ Stuttgarter Zeitung Nr. 298/2006 vom 27. Dezember 2006 · _Sección:_ Zitate mit Quellenangabe
+- **Kurt Huber**: Die Forderung der freien Selbstbestimmung auch des kleinsten Volksteils ist in ganz Europa vergewaltigt, nicht minder die Forderung der Wahrung der rassischen und völkischen Eigenart.  
+  _Fuente:_ Verteidigungsrede vor dem Volksgerichtshof, 19. April 1943; weisse-rose-stiftung.de · _Sección:_ Kurt Huber (1893-1943)
+- **Udo Lindenberg**: Ich bin von Beruf Udo Lindenberg. Meinen Job gibt es nur einmal auf der Welt!  
+  _Fuente:_ Udo Lindenberg, El Panico, 1989, Goldmann Verlag, ISBN 3-442-30379-6 · _Sección:_ Zitate mit Quellenangabe
+- **Rolando Villazón**: Ich habe keine Angst vor der Stille. Die Oper hat Momente, in denen Stille die schönste Musik ist.  
+  _Fuente:_ Frankfurter Allgemeine Sonntagszeitung Nr. 6/2007 vom 11. Februar 2007, S. 26 · _Sección:_ Zitate mit Quellenangabe
+- **Joachim Kaiser**: Alles Misslingen hat seine Gründe, aber alles Gelingen sein Geheimnis.  
+  _Fuente:_ In: "Kaisers Klassik-Kunde", Folge 2 vom 24. Mai 2009 (Original-Video des SZ-Magazins (ab 3:24)) · _Sección:_ Zitate mit Quellenangabe
+- **Julio Iglesias**: Die Musik kann das Zusammenleben erleichtern. Aber das Wichtigste ist Bildung und medizinische Versorgung.  
+  _Fuente:_ im Interview mit Patricia Batlle 10. Oktober 2006, eurovision.de · _Sección:_ Zitate mit Quellenangabe
 - **Friedrich Gulda**: Ich würde sagen, das Elend dieser Welt abzubilden, ist nicht genug. Der Künstler muß sich bemühen, einen Ausweg zu finden.  
   _Fuente:_ in dem Interview mit André Müller "Ich will keine lebende Leiche", erschienen am 2. Juni 1989 in der ZEIT, Nr. 23/1989, S. 64 f · _Sección:_ Zitate mit Quellenangabe
-- **Max Raabe**: Ich schätze Stil, aber an einem Menschen interessieren mich andere Dinge. Was nützt mir jemand, der Stil hat, aber einen ganz unangenehmen Charakter? Da ist mir der schludrige Typ mit Herz lieber.  
-  _Fuente:_ Stuttgarter Zeitung Nr. 64/2008 vom 15. März 2008, S. 28 · _Sección:_ Zitate mit Quellenangabe
+- **Drafi Deutscher**: Alkohol kann dich in eine Ampel verwandeln. Und die springt auch immer dann von Grün auf Gelb und schließlich auf Rot, wenn man am wenigsten damit rechnet.  
+  _Fuente:_ Interview mit der Zeitschrift Quick 10/1981 · _Sección:_ Zitate mit Quellenangabe
+- **Daniel Barenboim**: Sehen Sie, das Unmögliche ist viel einfacher als das Schwierige.  
+  _Fuente:_ :*Vgl. die Darstellung in Daniel Barenboim: Music Quickens Time (2008) p. 67 books.google Daniel Barenboim bei der Ankunft seines West-Eastern Divan Orchestra in Ramalla am 21. August 2005. Dokumentat · _Sección:_ Zitate mit Quellenangabe
+- **Victoria Beckham**: Ich habe in meinem Leben noch nie ein Buch gelesen! Ich habe einfach keine Zeit. Ich höre lieber Musik, allerdings mag ich auch Modezeitschriften sehr gerne.  
+  _Fuente:_ :*("Jamás de mi vida he leído un libro", confió Victoria Beckham en una entrevista a la revista española Chic, cuyos extractos más importantes fueron ya publicados este lunes por la prensa británica:  · _Sección:_ Zitate mit Quellenangabe
+- **Cat Stevens**: Wenn jemand aber Blasphemie betreibt, dann bedeutet das, daß er kein einziges Gesetz mehr achtet, und dann muß er dementsprechend bestraft werden. Schon bei Jesus stand auf Gotteslästerung Steinigung.  
+  _Fuente:_ Interview in der Berliner Zeitung vom 7. Februar 1996 BZ online · _Sección:_ Zitate mit Quellenangabe
 - **Max Goldt**: Dichter ohne Hände schreiben selten dicke Bände.  
   _Fuente:_ Die Kugeln in unseren Köpfen. Rowohlt Taschenbuch Verlag, Hamburg 2005, ISBN 3-499-23554-4, Seite 133 · _Sección:_ Zitate mit Quellenangabe
-- **Giora Feidman**: Musik beginnt nicht mit dem ersten Ton, sondern mit der Stille davor. Und sie endet nicht mit dem letzten Ton, sondern mit dem Klang der Stille danach.  
-  _Fuente:_ http://www.giorafeidman-online.com/de/programme/solo (27.06.2009) · _Sección:_ Zitate mit Quellenangabe
-- **Carl Maria von Weber**: Freunde müßen sich frey bewegen können, und die Freundschaft muß ihnen durch Formen keine Feßeln aufzwingen.  
-  _Fuente:_ Brief vom 12. September 1812 an Hinrich Lichtenstein, Carl-Maria-von-Weber-Gesamtausgabe. Digitale Edition, http://www.weber-gesamtausgabe.de/A040521 · _Sección:_ Zitate mit Quellenangabe
+- **Carla Bruni**: Ich bin von Zeit zu Zeit monogam, aber ich ziehe die Polygamie vor. Die Liebe dauert lange, aber die brennende Lust nur zwei bis drei Wochen.  
+  _Fuente:_ :*(Original französisch: "Je suis monogame de temps en temps mais je préfère la polygamie et la polyandrie. L’amour dure longtemps, mais le désir brûlant, deux à trois semaines." - im Interview mit Ri · _Sección:_ Zitate mit Quellenangabe
+- **Victoria Beckham**: Mode hat absolut nichts mit Geld zu tun.  
+  _Fuente:_ Interview mit InStyle 12/2006 · _Sección:_ Zitate mit Quellenangabe
+- **Friedrich Gulda**: Ich bin der Meinung, daß man das Schlechte nur bekämpfen kann, indem man die Summe des Guten vermehrt.  
+  _Fuente:_ in dem Interview mit André Müller "Ich will keine lebende Leiche", erschienen am 2. Juni 1989 in der ZEIT, Nr. 23/1989, S. 64 f · _Sección:_ Zitate mit Quellenangabe
 
 ## Citas (fr): 40 al azar
 
-- **Philippe Léotard**: L’ivresse, c’est l’art d’être plein, comme la plénitude est l’art d’être ivre.  
-  _Fuente:_ Catégorie:Naissance en 1940 Catégorie:Décès en 2001 Catégorie:Acteur français Catégorie:Chanteur français Catégorie:Poète français · _Sección:_ Citations
-- **Debbie Harry**: Je crois que ce n'est que quand on approche l'adolescence que l'on commence à avoir des doutes sur la religion.  
-  _Fuente:_ === 1978 === · _Sección:_ Citations / Livre-Face It
-- **Rebo**: Je n’aime pas les hommes romantiques, j’aime les hommes brutaux et qui donnent 2000 Fc.  
-  _Fuente:_ == Citations sur la personne == · _Sección:_ Citations
-- **Wiyaala**: Si tu ne m’aimes pas, ce n’est pas grave. Mais n’essaie pas de créer une armée entière. Tu essaies de convaincre les gens de ne pas m’aimer parce que tu ne m’aimes pas. Laisse-les juger eux-mêmes de ce que je fais.  
-  _Fuente:_ == Liens externes == · _Sección:_ Citations
-- **Tiken Jah Fakoly**: Le vrai griot doit la vérité au chef. Il doit dire au gouverneur ce que son peuple pense.  
-  _Fuente:_ == Liens externes == · _Sección:_ Citations
-- **Kareyce Fotso**: S'il vous plait ne faite plus ça à la jeunesse. Vous tuez les élans, vous détruisez le patriotisme, vous avalez les espoirs, vous nourrissez la haine, vous nous poussez à l 'exil.  
-  _Fuente:_ Catégorie:Naissance en 1979 Catégorie:Chanteuse camerounaise Catégorie:Compositrice · _Sección:_ Citations
 - **Pierre Akendengué**: C'est l'éducation qui mènera à un éveil des consciences.  
   _Fuente:_ == Liens externes == · _Sección:_ Citation / Entrevues
+- **Wiyaala**: Si tu ne m’aimes pas, ce n’est pas grave. Mais n’essaie pas de créer une armée entière. Tu essaies de convaincre les gens de ne pas m’aimer parce que tu ne m’aimes pas. Laisse-les juger eux-mêmes de ce que je fais.  
+  _Fuente:_ == Liens externes == · _Sección:_ Citations
 - **Madonna**: Quand j'ai faim, je mange. Quand j'ai soif, je bois. Quand j'ai quelque chose à dire, je le dis.  
   _Fuente:_ {{Réf Livre |titre= Madonna, Biographie intime |auteur= J. Randy Taraborrelli |éditeur= Le Cherche midi |année= 2004 |page= 263 |ISBN= 2-86274 · _Sección:_ Par Madonna / Citations générales / Années 1990
-- **Barbara Hendricks**: Ma tâche, comme artiste, c'est d'être instrument des émotions et, je crois, de nous unir dans les moments où on reconnait que nous sommes des êtres humains.  
-  _Fuente:_ Catégorie:Musicienne Catégorie:Artiste américain Catégorie:Personnalité américaine Catégorie:Personnalité féminine américaine · _Sección:_ Citations
-- **Miley Cyrus**: J'ai toujours adoré de venir à Disneyland, mais fêter mon anniversaire ici avec ma famille, mes amis et les enfants de YSA est vraiment génial ! C'est une nuit que je ne vais jamais oublier.  
-  _Fuente:_ {{Réf Discours | nom = Miley Cyrus | date = 2008 | lieu = | source = MarketWatch | url = http://www.marketwatch.com/news/story/hannah-montanas-miley-cyrus-celebrates/story.aspx?guid={E11F09FF-BA05-49D · _Sección:_ Citations de Miley Cyrus
+- **Yacouba Moumouni**: Ce n'est pas que je l'ai appris comme ça. J'ai toujours chanté quand je mène une activité, uniquement pour me donner le courage de le mener à terme. Quand je marche au pâturage, au champ, j'ai toujours chanté et sans le savoir, ma voix s'est rodée.  
+  _Fuente:_ == Voir aussi == · _Sección:_ Citations
 - **Madonna**: Dans la vie il n'y a aucune véritable sécurité sauf dans la confiance en soi.  
   _Fuente:_ {{Réf Article |titre=Madonna révèle avoir été violée dans un formidable discours contre le sexisme |auteur=Carole Boinet |publication=Les Inrockuptibles |date= 13 décembre 2016 |page= url |ISSN= 0298- · _Sección:_ Par Madonna / Citations générales / Années 2010
-- **Lady Gaga**: It doesn't matter who you are, where you come from, or how much money you have. You have your own destiny and your own life in front of you.  
-  _Fuente:_ {{Réf Article |titre= Lady Gaga en 10 citations inspirantes |auteur= MANON GARRIGUES |publication= https://www.vogue.fr/ |date= 28 mars 2019 |page=url |numéro= |url= https://www.vogue.fr/culture/artic · _Sección:_ Citations / Propos publics
 - **Gwen Stefani**: J'ai dit : “Mon Dieu, je suis japonaise et je ne le savais pas.  
   _Fuente:_ == Voir aussi == · _Sección:_ Citation de Gwen Stefani / Son rapport avec le Japon
 - **Miriam Makeba**: J’ai conservé ma culture, j’ai conservé la musique de mes racines. Grâce à elle, je suis devenue cette voix et cette image de l’Afrique et de son peuple sans même en être consciente.  
   _Fuente:_ {{Choisie citation du jour |puce=* |année=2025 | · _Sección:_ Citations / Citations rapportées
-- **Bad Bunny**: Avant de remercier Dieu, je vais dire : dehors Nous ne sommes pas des sauvages… Nous sommes des êtres humains et nous sommes américains !  
-  _Fuente:_ Pour la traduction : · _Sección:_ Citations / Discours
+- **Tiken Jah Fakoly**: Le vrai griot doit la vérité au chef. Il doit dire au gouverneur ce que son peuple pense.  
+  _Fuente:_ == Liens externes == · _Sección:_ Citations
+- **Barbara Hendricks**: Ma tâche, comme artiste, c'est d'être instrument des émotions et, je crois, de nous unir dans les moments où on reconnait que nous sommes des êtres humains.  
+  _Fuente:_ Catégorie:Musicienne Catégorie:Artiste américain Catégorie:Personnalité américaine Catégorie:Personnalité féminine américaine · _Sección:_ Citations
+- **Miley Cyrus**: J'ai toujours adoré de venir à Disneyland, mais fêter mon anniversaire ici avec ma famille, mes amis et les enfants de YSA est vraiment génial ! C'est une nuit que je ne vais jamais oublier.  
+  _Fuente:_ {{Réf Discours | nom = Miley Cyrus | date = 2008 | lieu = | source = MarketWatch | url = http://www.marketwatch.com/news/story/hannah-montanas-miley-cyrus-celebrates/story.aspx?guid={E11F09FF-BA05-49D · _Sección:_ Citations de Miley Cyrus
+- **Kareyce Fotso**: S'il vous plait ne faite plus ça à la jeunesse. Vous tuez les élans, vous détruisez le patriotisme, vous avalez les espoirs, vous nourrissez la haine, vous nous poussez à l 'exil.  
+  _Fuente:_ Catégorie:Naissance en 1979 Catégorie:Chanteuse camerounaise Catégorie:Compositrice · _Sección:_ Citations
+- **Rebo**: Je n’aime pas les hommes romantiques, j’aime les hommes brutaux et qui donnent 2000 Fc.  
+  _Fuente:_ == Citations sur la personne == · _Sección:_ Citations
+- **Debbie Harry**: Je crois que ce n'est que quand on approche l'adolescence que l'on commence à avoir des doutes sur la religion.  
+  _Fuente:_ === 1978 === · _Sección:_ Citations / Livre-Face It
+- **Lady Gaga**: It doesn't matter who you are, where you come from, or how much money you have. You have your own destiny and your own life in front of you.  
+  _Fuente:_ {{Réf Article |titre= Lady Gaga en 10 citations inspirantes |auteur= MANON GARRIGUES |publication= https://www.vogue.fr/ |date= 28 mars 2019 |page=url |numéro= |url= https://www.vogue.fr/culture/artic · _Sección:_ Citations / Propos publics
 - **Camille Lellouche**: On pourrait croire que quand on est connu, on n’a qu’à claquer des doigts pour avoir ce qu’on veut, que tout est facile. Mais il y a plein de choses que j’ai envie de faire et on ne veut pas de moi, c’est toujours très frustrant et troublant.  
   _Fuente:_ Catégorie:Actrice française Catégorie:Naissance en 1986 Catégorie:Artiste français Catégorie:Personnalité féminine française · _Sección:_ Citations
-- **Yacouba Moumouni**: Ce n'est pas que je l'ai appris comme ça. J'ai toujours chanté quand je mène une activité, uniquement pour me donner le courage de le mener à terme. Quand je marche au pâturage, au champ, j'ai toujours chanté et sans le savoir, ma voix s'est rodée.  
-  _Fuente:_ == Voir aussi == · _Sección:_ Citations
+- **Bad Bunny**: Avant de remercier Dieu, je vais dire : dehors Nous ne sommes pas des sauvages… Nous sommes des êtres humains et nous sommes américains !  
+  _Fuente:_ Pour la traduction : · _Sección:_ Citations / Discours
+- **Philippe Léotard**: L’ivresse, c’est l’art d’être plein, comme la plénitude est l’art d’être ivre.  
+  _Fuente:_ Catégorie:Naissance en 1940 Catégorie:Décès en 2001 Catégorie:Acteur français Catégorie:Chanteur français Catégorie:Poète français · _Sección:_ Citations
 
 ## Citas (it): 40 al azar
 
-- **Francesca Michielin**: [...] tutti gli artisti che mi hanno ispirata, da Carmen Consoli a Dan Black [...], al netto dei numeri hanno lasciato un segno. E ho capito che le carriere sono percorsi: non si tratta di collezionare successi o flop.  
-  _Fuente:_ Dall'intervista di Mattia Marzi, Francesca Michielin: "Volevo ritirarmi. Salvata dai miei miti", rockol.it, 1º ottobre 2025. · _Sección:_ Interviste
-- **Montserrat Caballé**: Non mi considero una leggenda dell'opera, né l'ultima diva, come a volte i giornalisti scrivono. Ogni epoca ha le sue stelle, e nel mio caso l'unico merito è di aver fatto bene il mio lavoro, nel miglior modo possibile, al più alto livello.  
-  _Fuente:_ Da un'intervista del 2014. Citato in "L'unico merito è di aver fatto bene il mio lavoro, nel miglior modo possibile, al più alto livello". Chi era Montserrat Caballé, agi.it, 06 ottobre 2018. · _Sección:_ Citazioni di Montserrat Caballé
-- **Francesco Guccini**: Lei dice che quando è nata, il fascismo non c'era più. Dice anche di essere cristiana, ma quando è nata anche Cristo era già morto..  
-  _Fuente:_ Dall'intervista di Diego Bianchi a Propaganda Live, LA7, 16 settembre 2022; citato in Giulia Turco, Francesco Guccini e la telefonata con Giorgia Meloni: "Rifiutai il suo invito, anni dopo mi infamò", · _Sección:_ Citazioni di Francesco Guccini
-- **Elio**: Ho sempre apprezzato la sua voglia di fare Tv intelligente, e mi sarebbe piaciuto tanto fare il programma con lui. Sarebbe stata un'edizione epica.  
-  _Fuente:_ Dall'intervista di Andrea Scarpa, Elio: «Salvate l'artista Morgan», Style.it, 17 agosto 2010. · _Sección:_ Citazioni di Elio
-- **L'Aura**: Tutto quello che vivo entra a far parte della mia musica.  
-  _Fuente:_ Dall'intervista di MattBrendan, . · _Sección:_ Citazioni di L'Aura
-- **Francesca Michielin**: La musica serve quanto i medicinali, quanto il cibo: cura e nutre in un'altra maniera.  
-  _Fuente:_ Dall'intervista di Manfredi Lamartina, Michielin: "Senza Milano non sarei quella che sono", la Repubblica, sez. Milano, 27 agosto 2020, p. 12. · _Sección:_ Interviste
-- **Yannick Noah**: Canto la pace, la tolleranza, la solidarietà. Quando sono sulla scena raggiungo uno stato di grazia che poche volte ho vissuto su un campo da tennis.  
-  _Fuente:_ Citato in Claudio Colombo, Noah, un match ball a ritmo di reggae, Corriere della Sera, 31 marzo 2002. · _Sección:_ Citazioni di Yannick Noah
-- **Conchita Wurst**: Quando ci s'impegna per amore, rispetto e tolleranza si può solo essere parte di un movimento più grande, che deve essere portato avanti anche dai cittadini e dalla politica.  
-  _Fuente:_ Citato in Conchita Wurst, concerto al Parlamento Europeo per la drag queen con la barba, blitzquotidiano.it, 6 ottobre 2014. · _Sección:_ Citazioni di Conchita Wurst
-- **Esma Redžepova**: Amo l'Italia, gli italiani mi ricordano il mio popolo: festoso e triste allo stesso tempo.  
-  _Fuente:_ Citato in Claudia Gelmi, Esma Redžepova: regina della musica rom e della pace, balcanicaucaso.org, 3 aprile 2011. · _Sección:_ Citazioni di Esma Redžepova
-- **Charles Gounod**: Napoli è un sorriso della Grecia [...] i suoi orizzonti affogati nella porpora e nell'azzurro, il cielo che si riflette nei flutti di zaffiro azzurri, tutto, perfino il suo antico nome di Partenope trascina a quella civiltà brillante.  
-  _Fuente:_ Citato in Renato Mammucari, Napoli. , LER, Marigliano (Napoli), 2006, p. 167. · _Sección:_ Citazioni di Charles Gounod
-- **Paola Turci**: La Chiesa è il più grande ostacolo per la riforma della società, che si vuol definire civile e laica. Pezzi di politica poi le vanno dietro.  
-  _Fuente:_ Dall'intervista di Alessio Poeta, Paola Turci: "Dire che sono lesbica è come dire che sono etero!", gay.it, 8 marzo 2016. · _Sección:_ Citazioni di Paola Turci
+- **Fred De Palma**: Nasce a Porto Rico: Daddy Yankee e Don Omar sono stati i primi a rendere famoso il reggaeton ovunque, nei primi anni '00. Prima ancora c’era il dembow, che ha sonorità molto simili e oggi è diffuso soprattutto in Repubblica Dominicana.  
+  _Fuente:_ Dall'intervista di Marta Blumi Tripodi, Fred De Palma ci spiega perché dovremmo prendere sul serio il reggaeton, rollingstone.it, 5 luglio 2021. · _Sección:_ Citazioni di Fred De Palma
+- **Bruce Springsteen**: Roy Orbison mi fece capire che la vita è una tragedia intervallata da momenti di gloria.  
+  _Fuente:_ DallSXSW di Austin, Texas, 15 marzo 2012; citato in Repubblica.it · _Sección:_ Citazioni di Bruce Springsteen
+- **Conchita Wurst**: Non importa da dove vieni o come ti mostri, conta chi sei e io sono questo.  
+  _Fuente:_ Durante l'intervista al Festival di Sanremo 2015; citato in Conchita, nella vita conta chi sei, ansa.it, 12 febbraio 2015. · _Sección:_ Citazioni di Conchita Wurst
+- **Roberto Vecchioni**: L'Inter è una delle mie tre priorità della vita con moglie e figli [...]. Quando insegnavo, avevo un vezzo: se l'Inter vinceva, il lunedì non interrogavo. Era un modo subdolo per far tifare Inter ai miei studenti.  
+  _Fuente:_ Da un'intervista a Radio Deejay; citato in Federica Bandirali, Vecchioni: «Se l'Inter vinceva il lunedì non interrogavo. Un modo subdolo per farla tifare ai miei studenti», corriere.it, 24 marzo 2024. · _Sección:_ Citazioni di Roberto Vecchioni
+- **Roberto Vecchioni**: Samarcanda oggi non la scriverei. Non credo affatto al destino, credo nella volontà e nella libertà umana.  
+  _Fuente:_ Dall'intervista Giangiacomo Schiavi, Roberto Vecchioni: «Oggi non scriverei più Samarcanda», corriere.it, 2 febbraio 2019. · _Sección:_ Citazioni di Roberto Vecchioni
 - **Henry Purcell**: La musica è come un bambino piccolo, un monello che dà speranza per quel che succederà in Inghilterra quando i suoi maestri saranno maggiormente incoraggiati.  
   _Fuente:_ Citato in AA.VV., Il libro della musica classica, traduzione di Anna Fontebuoni, Gribaudo, 2019, p. 77. ISBN 9788858022894 · _Sección:_ Citazioni di Henry Purcell
-- **Bruce Springsteen**: Quando sarò nella tomba, proverò una grande consolazione all'idea di essere stato l'anello di una lunga catena e di aver aver suonato del buon rock'n' roll.  
-  _Fuente:_ Da L'espresso, 9 luglio 2009 · _Sección:_ Citazioni di Bruce Springsteen
-- **Giuni Russo**: Ho proposto e lavorato sulla "musica di confine" con arie da camera, citazioni che spaziavano dal jazz al blues: un lavoro di cesello che lasciò perplessa la mia casa d'incisione.  
-  _Fuente:_ Citato in . · _Sección:_ 
-- **Laura Pausini**: Se qualcuno deve invidiare qualcosa veramente di me non deve essere il successo, ma il rapporto che io ho con la mia famiglia.  
-  _Fuente:_ Dall'intervista di Alessio Vinci nella puntata di Matrix del 18 dicembre 2009. · _Sección:_ Citazioni di Laura Pausini
-- **Giusy Ferreri**: Molte persone vedono in me una certa solarità, ma quando verrò fuori con i miei pezzi potrebbero scoprire che racconto un mondo sofferto, oscuro e a volte anche aggressivo.  
-  _Fuente:_ Da un'intervista a TvBlog; citato in Esclusivo! Il vizietto di Giusy Ferreri: prima di X Factor, le foto senza veli, gay.tv, 7 luglio 2008. · _Sección:_ Citazioni di Giusy Ferreri
-- **Claudio Monteverdi**: Preferirei essere poco elogiato per il nuovo stile piuttosto che molto per quello comune.  
-  _Fuente:_ Citato in AA.VV., Il libro della musica classica, traduzione di Anna Fontebuoni, Gribaudo, 2019, p. 69. ISBN 9788858022894 · _Sección:_ Citazioni di Claudio Monteverdi
-- **Steve Hackett**: C'è qualcosa di religioso nella famosa introduzione di Tony (a Firth Of Fifth). È quasi un gospel, un incrocio tra il blues e la musica classica.  
-  _Fuente:_ Citato in Mario Giammetti, Genesis. Gli anni prog, Giunti editore, 2013, p. 168. ISBN 978-88-09-77337-0 · _Sección:_ Citazioni di Steve Hackett
-- **Henry Purcell**: Come la poesia è l'armonia di parole, così la musica è quella di note, e se la poesia si innalza sulla prosa... la musica esalta la poesia.  
-  _Fuente:_ Citato in AA.VV., Il libro della musica classica, traduzione di Anna Fontebuoni, Gribaudo, 2019, p. 76. ISBN 9788858022894 · _Sección:_ Citazioni di Henry Purcell
-- **Francesca Michielin**: Vegetariana imperfetta. Cioè di mio non consumo carne né pesce. Ma se sono ospite e me li trovo davanti, li mangio. Come capita quando vado a pranzo da mia nonna: se mi prepara l'arrosto non mi sogno di sprecare la mia porzione.  
-  _Fuente:_ Dall'intervista di Alessandra Cipelli, Francesca Michielin: «Resisti Terra!», donnamoderna.com, 23 marzo 2022. · _Sección:_ Interviste
-- **Salvatore Viganò**: Vorrei, se mi fosse possibile, essere un nuovo Giosuè e arrestare il sole degli anni per la mia Antonietta, perché la vita de' miei balli è legata troppo a quella di lei!  
-  _Fuente:_ Citato in Gino Monaldi, Le regine della danza nel secolo XIX, Fratelli Bocca editori, Torino, 1910, p. 65. · _Sección:_ Citazioni di Salvatore Viganò
-- **J-Ax**: Fa sempre ridere, come una scoreggia. Mi immagino fra sei anni Salvini al governo: avrà reintrodotto le leggi razziali del fascismo. È fortunato, se qualcuno traduce ai nigeriani quello che lui dice, non so se ci torna dalla Nigeria.  
-  _Fuente:_ Citato in Francesco Gilioli e Antonio Nasso; J-Ax contro Salvini: "Fa sempre ridere, come una scoreggia", Repubblica.it, 29 settembre 2015. · _Sección:_ Citazioni di J-Ax
-- **Gene Simmons**: Li ho sempre trovati unici e divertentissimi, ma la cosa più figa dei Chili Peppers è che sanno chi sono, sanno qual è il loro DNA. È fondamentale per una band.  
-  _Fuente:_ Dall'intervista di Angus Harrison, Abbiamo costretto Gene Simmons ad ascoltare Skepta, Death Grips e Radiohead, Vice.com, 12 maggio 2016. · _Sección:_ 
-- **Maurice Ravel**: La grande musica deve venire dal cuore. Qualsiasi musica fatta solo di tecnica e cervello vale meno del foglio su cui è scritta.  
-  _Fuente:_ Citato in AA.VV., Il libro della musica classica, traduzione di Anna Fontebuoni, Gribaudo, 2019, p. 266. ISBN 9788858022894 · _Sección:_ 
-- **Rose Villain**: Le alternative vegane a carne e formaggio sono arrivate ad un livello tale che non capisco perché ci si ostini a sbudellare animaletti che, potendo scegliere, lotterebbero per vivere. Una vita di inferno per 6/7 minuti di piacere nostro. Siamo pazziiiii.  
-  _Fuente:_ Da un post sul profilo ufficiale twitter.com, 10 maggio 2021. · _Sección:_ Citazioni di Rose Villain
-- **Lucio Battisti**: Come autore perché a tutt'oggi la mia attività più importante è quella di autore. Comunque preferisco non passare alla storia della musica.  
-  _Fuente:_ Dal programma radiofonico Formula uno, Rai, 1971 (Link Youtube). · _Sección:_ Citazioni di Lucio Battisti
-- **J-Ax**: Ho sempre rispettato Mango, un cantante virtuoso e perbene, sempre sul palco a portare la sua arte, fino all'ultimo.  
-  _Fuente:_ citato in Mango, biografia e carriera: i messaggi di cordoglio dei colleghi spopolano sul web, Lanostratv.it, 8 dicembre 2014. · _Sección:_ Citazioni di J-Ax
-- **Sergiu Celibidache**: Il popolo di maggior talento per la musica è certamente l'italiano, ma è anche il più ignorante in materia musicale.  
-  _Fuente:_ Dall'intervista a Der Spiegel; citato in Michele Selvini, Concerto (Dvořák). · _Sección:_ Citazioni di Sergiu Celibidache
-- **Franz Schubert**: Le mie creazioni sono il frutto della conoscenza della musica e [della mia conoscenza] del dolore.  
-  _Fuente:_ Dal suo diario, 27 marzo 1824. · _Sección:_ Citazioni di Franz Schubert
-- **Frank Zappa**: La migliore cosa che si possa dire su Jimi Hendrix è che c'è stata una persona che avrebbe davvero fatto bene a non fare uso di droghe.  
-  _Fuente:_ Citato in The Frank Zappa Interview Picture Dis, · _Sección:_ Citazioni di Frank Zappa
-- **Zucchero**: Il cantante, dopo un tour, deve decantare.  
-  _Fuente:_ Dall'intervista a Radio Montecarlo, 21 febbraio 2008. · _Sección:_ Citazioni di Zucchero Fornaciari
-- **Megan Marie Hart**: Mimì non dimentica mai di vedere la bellezza nella vita.  
-  _Fuente:_ **Mimì vergisst nie, die Schönheit im Leben zu sehen. · _Sección:_ Citazioni di Megan Marie Hart
-- **Claudio Cecchetto**: Nascere in una grande città ha i suoi vantaggi dal punto di vista dei servizi, però per "fame" e voglia di arrivare è meglio nascere in provincia.  
-  _Fuente:_ Citato in I mille volti di Claudio Cecchetto, billboard.it, 6 dicembre 2017. · _Sección:_ Citazioni di Claudio Cecchetto
-- **Chad Smith**: Siamo identificati come una californian band, ma questo è semplicemente il posto dove siamo cresciuti e viviamo. Se sei un musicista sincero, però, il luogo in cui vivi ti influenza e condiziona la tua musica.  
-  _Fuente:_ Dall'intervista di Marco Mathieu, citato in Anche i belli piangono, Tutto Musica, luglio 2002, p. 27, 28, 29, 30 e 32. · _Sección:_ Citazioni di Chad Smith
-- **Dulce Pontes**: I concerti sono la parte più felice e intensa della mia vita. Spesso quando salgo sul palcoscenico ho come l'impressione di avere un grande regalo per la gente. E forse questa è la vera ragione della mia vita.  
-  _Fuente:_ Citato nell'intervista Dulce Pontes - La voce del Fado, suono.it, 10 giugno 2004. · _Sección:_ Citazioni di Dulce Pontes
-- **Edvard Grieg**: Ho scritto anche qualcosa per la scena dell'antro del re della montagna... puzza di sterco di mucca, provincialismo norvegese e presunzione trollesca.  
-  _Fuente:_ Citato in AA.VV., Il libro della musica classica, traduzione di Anna Fontebuoni, Gribaudo, 2019, p. 209. ISBN 9788858022894 · _Sección:_ Citazioni di Edvard Grieg
-- **Paul McCartney**: Penso che ci sia l'urgenza di fermare la terribile fugacità del tempo. Con la musica, la pittura... cercate di catturare anche un solo attimo maledetto, prego!  
-  _Fuente:_ Citato in Chris Ingham, Guida completa ai Beatles, traduzione di M. C. Giordano, V. Lovato, G. Olivieri, Vallardi, Milano, 2005, p. 299. ISBN 8882119866 · _Sección:_ Citazioni di Paul McCartney
-- **Fabrizio De André**: Benedetto Croce diceva che fino all'età dei diciotto anni tutti scrivono poesie. Dai diciotto anni in poi, rimangono a scriverle due categorie di persone: i poeti e i cretini. E quindi io precauzionalmente preferirei considerarmi un cantautore.  
-  _Fuente:_ Dal programma televisivo La storia siamo noi, puntata Fabrizio De André – In direzione ostinata e contraria. Video disponibile su Rai.it (00:50). · _Sección:_ Citazioni di Fabrizio De André
-- **Antonello Venditti**: Rino era un folletto, un clown che aveva dentro radici così diverse dalle nostre che era quasi inesplicabile. Quindi, quando ci faceva sentire le canzoni, a me e De Gregori per esempio, noi ci guardavamo con Francesco e cercavamo comunque di collocarlo..  
-  _Fuente:_ Dal programma televisivo Rino vive! – Ma il cielo è sempre più blu di Antonio Carella, La storia siamo noi, Rai tre, 19 novembre 2007. Video disponibile su Youtube.com. · _Sección:_ Citazioni di Antonello Venditti
-- **Vinicio Capossela**: Il mio rapporto con la Sicilia? È come se mi chiedessi quale è il rapporto con mia madre, con qualcuno che fa parte della mia famiglia!  
-  _Fuente:_ Citato in Vinicio Capossela: "La Sicilia è parte di me, è la mia famiglia", lasicilia.it, 5 novembre 2023. · _Sección:_ Citazioni di Vinicio Capossela
+- **Ezio Bosso**: Già Beethoven era paneuropeo. E nella mia orchestra ci sono musicisti da tutta Europa. Vogliamo tornare indietro?  
+  _Fuente:_ Da intervista di Concetto Vecchio, Ezio Bosso “Spero che restino nelle piazze a far rivivere la politica La loro è una bella sfida”, la Repubblica, 26 gennaio 2020, p. 11. · _Sección:_ Citazioni di Ezio Bosso
+- **Giuseppe Di Stefano**: Noi facciamo i cantanti per i quattrini, perché la gloria l'attacchiamo al tram.  
+  _Fuente:_ Dall'intervista di Pier Maria Paoletti, Il tenore monello Di Stefano dalla Scala con simpatia, la Repubblica, 6 aprile 1994. · _Sección:_ Citazioni di Giuseppe Di Stefano
+- **Ezio Bosso**: Se mi volete bene, smettete di chiedermi di mettermi al pianoforte e suonare. Non sapete la sofferenza che mi provoca questo, perché non posso, ho due dita che non rispondono più bene e non posso dare alla musica abbastanza.  
+  _Fuente:_ Citato in Analisa Teggi, Ezio Bosso, non mi sono ritirato e faccio musica meglio di prima, Aletheia, 16 settembre 2019. · _Sección:_ Citazioni di Ezio Bosso
+- **Serena Brancale**: Gli era piaciuto il mio disco, Je so accussì, mi ha mandato un video e quando ho sentito quel '"SRENA!!! Welcome to our family", mi sono sentita male.  
+  _Fuente:_ Dall'intervista di Carmine Saviano, Serena Brancale, la Repubblica, 31 dicembre 2024. · _Sección:_ Citazioni di Serena Brancale
+- **Angelo Branduardi**: Vivo immerso nel verde, circondato di bella gente, e mi piace definire la Valcuvia il mio piccolo Canada.  
+  _Fuente:_ Citato in "La Valcuvia è il mio Canada..." E Branduardi non si è spostato più, ilgiorno.it, 17 marzo 2022. · _Sección:_ Citazioni di Angelo Branduardi
+- **Noel Gallagher**: Suonate "One" e lasciate stare l'Africa, cazzo.  
+  _Fuente:_ Citato in The Telegraph, febbraio 2007; ripreso da Claudio Biazzetti, Le 20 citazioni più cattive di Noel Gallagher. Fabio Fazio incluso, RollingStone.it, 18 marzo 2015. · _Sección:_ Citazioni di Noel Gallagher
+- **Caterina Caselli**: Canta­re mi entusiasmava e mi entusiasma allo stesso modo veder cantare arti­sti che stimo. È bello aiutarli. È bello essere qualcosa per qualcuno.  
+  _Fuente:_ Dall'intervista di Andrea Pedrinelli, Caselli: «Io, artigiana della musica», avvenire.it, 23 agosto 2009. · _Sección:_ Citazioni di Caterina Caselli
+- **Salaam Remi**: Era molto emotiva. È stata dura, ma è stata anche una cosa incredibile. Amy era una ragazza di talento. Credo che lei abbia lasciato qualcosa che va oltre i suoi anni. Ha messo un corpo di lavoro insieme che potrà ispirare una generazione non ancora nata.  
+  _Fuente:_ Citato in Leonardo Jattarelli, Amy Winehouse, la morte 9 anni fa., ilmessaggero.it, 23 luglio 2020. · _Sección:_ 
+- **Anthony Kiedis**: Se il Barone di Münchhausen avesse eiaculato noi quattro Red Hot Chili Peppers sulla scacchiera, direi che Rick Rubin sarebbe il giocatore di scacchi perfetto per questa particolare scacchiera.  
+  _Fuente:_ Dal documentario Funky Monks, 1991; video disponibile su youtube.com, min. 5:11 · _Sección:_ Citazioni di Anthony Kiedis
+- **Ígor Stravinski**: Ho ascoltato, e ho scritto ciò che ho ascoltato. Sono stato il recipiente attraverso cui è passata Le sacre.  
+  _Fuente:_ Citato in AA.VV., Il libro della musica classica, traduzione di Anna Fontebuoni, Gribaudo, 2019, p. 251. ISBN 9788858022894 · _Sección:_ Citazioni di Igor' Fëdorovič Stravinskij
+- **Flea**: Questo disco, Stadium Arcadium, è la nostra grande affermazione, ed è il meglio che possiamo fare, il massimo di cui siamo capaci e se non vi piace questo disco, non vi piacciono i Red Hot Chili Peppers, punto.  
+  _Fuente:_ Dal programma televisivo MTV Essential, MTV; visibile su YouTube.com. · _Sección:_ Citazioni di Flea
+- **Lucio Corsi**: Topo Gigio mi ha insegnato come non diventare una marionetta, mi ha insegnato come fare a tagliare i fili di chi ti vorrebbe far muovere a suo piacimento.  
+  _Fuente:_ Da un post sul profilo ufficiale instagram.com, 26 gennaio 2025. · _Sección:_ Citazioni di Lucio Corsi
+- **Diodato**: Ho fatto una gavetta molto lunga. Ci sono stati momenti in cui ho cantato per 5 persone e sul palco eravamo in 7.  
+  _Fuente:_ Dall'intervista di Alessandro Cattelan a Stasera c'è Cattelan, Rai 2, 28 marzo 2023; citato in un post sul profilo ufficiale @alecattelan, twitter.com, 29 marzo 2023. · _Sección:_ Citazioni di Diodato
+- **Ethel Smyth**: L'atteggiamento di tutti gli inglesi verso le donne artiste è ridicolo... L'arte non è di genere. Quello che importa è come si suona il violino, si dipinge o si compone.  
+  _Fuente:_ Citato in AA.VV., Il libro della musica classica, traduzione di Anna Fontebuoni, Gribaudo, 2019, p. 237. ISBN 9788858022894 · _Sección:_ 
+- **Levante**: Perché si dice una donna con le palle? Una donna è forte, potente: la donna non ha le palle. Il maschilismo è anche una questione di linguaggio.  
+  _Fuente:_ Dall'intervista di Simona Voglino Levy, Levante: «A Sanremo canto la discriminazione di genere», rollingstone.it, 22 gennaio 2020. · _Sección:_ Citazioni di Levante
+- **Angelica Bove**: Io ho un approccio alla musica molto intimista e autobiografico. Non sono una di quelle persone che vive di ansia anticipatoria pensando a qualcosa di importante che deve affrontare. Tendo a vivere la mia vita come sempre, molto tranquillamente.  
+  _Fuente:_ Dall'intervista di Albachiara Re, Angelica Bove: "Il dolore non si gestisce, diventa parte di te. A 19 anni ho visto in faccia la morte e la vita ha cambiato prospettiva", vanityfair.it, 20 febbraio 2 · _Sección:_ Citazioni di Angelica Bove
+- **Sting**: Abbiamo sempre sentito dire che il rock avrebbe potuto cambiare il mondo. Bene, questo sta cominciando a significare qualcosa.  
+  _Fuente:_ Citato in Hallo sono Sting l'altra faccia del divismo rock, la Repubblica, 1º dicembre 1985. · _Sección:_ Citazioni di Sting
+- **MØ**: Quando scrivo per me stessa di solito mi metto al piano e faccio tutto da sola, mentre finora le canzoni che ho scritto per altri sono sempre nate dalla collaborazione con loro: insomma, non mi è mai pesato darle ad altri, essendo nate anche grazie a loro.  
+  _Fuente:_ Dall'intervista di Marta Blumi Tripodi, · _Sección:_ Citazioni di MØ
+- **Zucchero**: Grillo mi fa pensare. Mi fa pensare che sia importante che ci sia questo movimento come strumento di controllo, come una bilancia, un ago che equilibra gli altri.  
+  _Fuente:_ Citato in Maurita Cardone, Intervista con Zucchero: l'emiliano che conquistò l'America a suon di blues, La Voce di New York.com, 5 marzo 2014. · _Sección:_ Citazioni di Zucchero Fornaciari
+- **Erykah Badu**: Segui il tuo intuito. Non mi darà quello che voglio, ma quello di cui ho bisogno.  
+  _Fuente:_ Dall'intervista Erykah Badu, vegnews.com, 6 ottobre 2008. · _Sección:_ Citazioni di Erykah Badu
+- **Caparezza**: Non è che se uno si droga diventa automaticamente un talento. Io sono antiproibizionista, ma non faccio uso di sostanze stupefacenti. Ammiro Frank Zappa: un genio che non usava droghe. Anzi, nei tour le vietava anche alla band.  
+  _Fuente:_ Citato in Andrea Laffranchi, La rabbia di Caparezza, Corriere della Sera, 17 marzo 2008. · _Sección:_ Citazioni di Caparezza
+- **Claudio Villa**: È il più grande di tutti. Nessuno ha scritto tante belle canzoni che rimarranno per decenni, nessuno è completo come lui quale cantautore, showman, attore.  
+  _Fuente:_ Dall'intervista a Oggi, 8 ottobre 1969. · _Sección:_ Citazioni di Claudio Villa
+- **Natalie Imbruglia**: Fino all'adolescenza non ho avuto complessi per la statura, perché i miei familiari erano più piccoli di me.  
+  _Fuente:_ Citato in Un metro e mezzo di successo, dive in miniatura, corriere.it, 19 giugno 2002. · _Sección:_ Citazioni di Natalie Imbruglia
+- **Betta Lemme**: In francese diciamo doll ma la parola non si addiceva alla canzone. Così mi è venuta in mente Bambola, un pezzo iconico. Abbiamo aggiunto in italiano il verso: e come fossi una bambola..  
+  _Fuente:_ Citato in Sandra Cesarale, Betta Lemme con Bambola ha conquistato il web, Corriere della Sera, 7 marzo 2018. · _Sección:_ Citazioni di Betta Lemme
+- **Franco Califano**: La donna romana è un problema, ti scordi la libertà. La milanese è più facile... se bussi ti fa entrare, senza problemi.  
+  _Fuente:_ Dall'intervista di Antonello Piroso, Niente di personale, La7, 25 ottobre 2010. disponibile su Youtube.com. · _Sección:_ Citazioni di Franco Califano
+- **Morgan**: Bè, io li amavo molto [...]. Il problema è che quando uno vuole fare qualche cosa di molto ambizioso, di molto stravagante, di espressionista, di "storto", di cubista… non so come definirlo… viene sempre tacciato di incomprensibilità.  
+  _Fuente:_ Dall'intervista di Riccardo Pirozzi, rilasciata ad Impattosonoro.it e riportata in Intervista a Morgan (impattosonoro.it), InArteMorgan.it, 19 ottobre 2013. · _Sección:_ Citazioni di Morgan
+- **Annalisa**: La musica è importante per chi la riceve, ma anche per me che la faccio: condividendola, mi sono sentita meno sola.  
+  _Fuente:_ Dall'intervista di Simone Marchetti all'evento Vanity Fair Stories; citato in Mario Manca, Annalisa al Vanity Fair Stories: «Cominciamo a parlare di persone, non di donne e uomini», vanityfair.it, 28  · _Sección:_ Citazioni di Annalisa
+- **Nicola Antonio Zingarelli**: Aprite, aprite, padre mio, e lasciate pure aperto: non è per questa porta che deve entrare la morte che sento vicinissima.  
+  _Fuente:_ Citato in Oscar Chilesotti, I nostri maestri del passato, R. Stabilimento musicale Tito di Gio. Ricordi, Milano, 1882, p. 266. · _Sección:_ Citazioni di Nicola Antonio Zingarelli
+- **Ozzy Osbourne**: Veramente non me la sento di essere definito il padre del metal, più che altro il fratello maggiore. .  
+  _Fuente:_ http://www.nyrock.com/interviews/2002/ozzy_int.asp · _Sección:_ Citazioni di Ozzy Osbourne
+- **Barbara Hannigan**: Questo ha a che fare con "l'incorporazione" della musica – nel significato letterale – il corpo che diventa musica. Per me è naturale come cantante, come attrice e come direttrice d'orchestra diventare "un canale" per la partitura del compositore.  
+  _Fuente:_ Dall'intervista di Giovanni Gavazzeni, Barbara Hannigan: il mio corpo è musica , repubblica.it, 14 luglio 2021. · _Sección:_ Citazioni di Barbara Hanningan
+- **Vinicio Capossela**: Le cose che, veramente secondo me, hanno un peso determinante sono gli addii. Perché, non c'è niente da fare, per andare avanti si lascia qualcosa indietro e l'addio è sempre determinante.  
+  _Fuente:_ Da un'intervista di Daniele Luttazzi nel programma televisivo Satyricon, Rai 2, 14 febbraio 2001. · _Sección:_ Citazioni di Vinicio Capossela
+- **Bo Diddley**: Che cosa fa una "donna"? Fa i figli. Questo è qualcosa di notevole, perciò lei ha un titolo: donna..  
+  _Fuente:_ Citato in Charles Shaar Murray, Jimi Hendrix: una chitarra per il secolo (Grosstown Traffic: Jim Hendrix and post-war pop), p. 82, traduzione di Massimo Cotto, Giangiacomo Feltrinelli Editore, Milano  · _Sección:_ Citazioni di Bo Diddley
+- **Bruce Springsteen**: Il mio lavoro, la musica, è una mappa per trovare quello che conta veramente.  
+  _Fuente:_ Dall'intervista in Will Percy, Un narratore americano, Internazionale, n. 243, 31 luglio 1998, p. 14. · _Sección:_ Citazioni di Bruce Springsteen
+- **Carlo Maria Giulini**: Non una volta ho visto un sorriso illuminare il suo volto, ma ancor peggio, nell'oscurità del suo viso, si vede quanto abbia sofferto.  
+  _Fuente:_ Citato in Paolo Petroni, Benedetti Michelangeli, 100 anni di perfezione: arte e curiosità su un pianista d'eccezione in libro di Cotroneo, ansa.it, 21 giugno 2020. · _Sección:_ Citazioni di Carlo Maria Giulini
 
 ## Citas (pt): 40 al azar
 
-- **Felix Mendelssohn**: Somente a música da própria canção pode despertar as mesmas ideias e os mesmos sentimentos em diferentes pessoas, sentimentos que, entretanto, não são expressos pelas mesmas palavras.  
-  _Fuente:_ Carta a Marc-André Souchay, 15 de outubro de 1842. Em: Selected Letters of Mendelssohn, carta 29, 1894. 15 de outubro de 1842 Na mesma correspondência, Mendelssohn examinou as diferenças individuais d · _Sección:_ Música, linguagem e expressão artística
-- **Elton John**: Levei dezesseis anos de dependência de drogas e alcoolismo para finalmente ter a humildade de dizer: preciso de ajuda.  
-  _Fuente:_ Entrevista ao programa Larry King Live, CNN, 25 de janeiro de 2002. 25 de janeiro de 2002 Em entrevista a Larry King, o músico recordou seu processo de reconhecimento da dependência química e a decisã · _Sección:_ Infância, dependência química e transformação pessoal
-- **Robbie Williams**: citação>Não estou interessado. É uma profissão tola e aborrecida.  
-  _Fuente:_ Revista IstoÉ, edição 1785. Declaração ao ser questionado sobre a possibilidade de desenvolver uma carreira como ator. · _Sección:_ Música, carreira e indústria fonográfica
-- **Hermeto Pascoal**: Sou músico, e o músico é meio mágico também, só que sem truques, sem esconder nada. Quando pego um instrumento sinto que estou flutuando. Tem horas que nem sinto os pés no chão.  
-  _Fuente:_ Entrevista ao jornal O Estado de S. Paulo, abril de 1998. abril de 1998 Ao abordar sua relação pessoal com a execução musical, Hermeto associou a experiência artística à magia, distinguindo-a dos arti · _Sección:_ Música universal, criatividade e natureza
-- **Arnold Schönberg**: Em 1915, esbocei uma sinfonia cujo scherzo consistia, acidentalmente, em doze sons.  
-  _Fuente:_ SCHÖNBERG, Arnold. «My Evolution». Arnold Schönberg Center, Viena, registro VR29. Em seu depoimento retrospectivo sobre a evolução de sua linguagem musical, Schönberg identificou experiências anterior · _Sección:_ Composição musical, tradição e inovação
-- **Leonard Bernstein**: A melhor maneira de conhecer algo é no contexto de outra disciplina.  
-  _Fuente:_ The Unanswered Question: Six Talks at Harvard. 1973 Defesa da interdisciplinaridade como método de investigação. Nas conferências de Harvard, Bernstein estabeleceu relações entre teoria musical, lingu · _Sección:_ Citações / Educação e conhecimento
-- **Shakira**: Cresci em um ambiente muito católico. Meu pai tem raízes libanesas. Cresci no norte da Colômbia, onde a vida é muito tradicional. Não tenho coragem suficiente para fazer algumas coisas.  
-  _Fuente:_ OFuxico, 17 de junho de 2010; Shakira too shy to bare all. Irish Examiner, 15 de junho de 2010. junho de 2010 Em entrevista ao Tagesspiegel, jornal alemão, ao explicar suas reservas quanto à possibili · _Sección:_ Maternidade, relacionamentos e identidade
-- **Seu Jorge**: Não quero deixar que a vida do Seu Jorge atrapalhe a vida do Jorge Mário, nem do meu filho, sobretudo neste começo.  
-  _Fuente:_ Seu Jorge: “Hora de voltar para casa, para minha terra, minhas lutas”, entrevista a Melina Dalboni, Veja Rio. 18 de agosto de 2023 Sobre a necessidade de conciliar sua carreira artística com a vida fa · _Sección:_ Trajetória pessoal e profissional
-- **Marina Lima**: O violão transformou a minha existência de cinco anos de idade para sempre.  
-  _Fuente:_ Marina Lima, um songbook para a obra. Revista Continente, 2021. 2021 Marina recebeu seu primeiro violão durante a infância, quando vivia com a família nos Estados Unidos. O instrumento tornou-se funda · _Sección:_ Formação musical, composição e criação artística
-- **Tom Jobim**: Minha vida sempre foi compor. Para deixar de fazê-lo, só se trocasse a composição pela felicidade.  
-  _Fuente:_ Instituto Antônio Carlos Jobim, acervo digital 1970 Entrevista concedida a David Ringel. · _Sección:_ Música e composição
-- **Jean Sibelius**: Frequentemente rejo uma orquestra durante o sono; minhas orquestras são tão imensas que as últimas estantes das violas desaparecem no horizonte. E tudo é tão maravilhoso.  
-  _Fuente:_ Registro de Jussi Jalas, 27 de agosto de 1943. Ver Jean Sibelius: In his own words. 27 de agosto de 1943 Em conversa com Jussi Jalas, Sibelius descreveu experiências imaginativas relacionadas à execuç · _Sección:_ Música, composição e criação artística
-- **Prince**: Queria que minha música, ainda hoje, falasse mais alto por mim.  
-  _Fuente:_ CNN. Entrevista ao programa Larry King Live, reproduzida em 22 de abril de 2016. 1999 Em entrevista a Larry King, ao explicar sua preferência por limitar a exposição pessoal nos meios de comunicação e · _Sección:_ Música, criatividade e formação artística
-- **Kelly Key**: O excesso de fama me tirou muita liberdade.  
-  _Fuente:_ «“Eu não tinha uma relação segura”, diz Kelly Key de Latino». Terra, 2015. 2015 Ao recordar o início precoce de sua carreira, a maternidade na adolescência e a intensa exposição pública, Kelly Key com · _Sección:_ Música, carreira artística e indústria cultural
-- **Luiz Gonzaga**: Descobri o Nordeste musical, musicalmente falando. Não foi o Nordeste, foi o Sertão.  
-  _Fuente:_ Marcos Cirano e Pedro Luís. «Luiz Gonzaga – OUT/1988», entrevista de 17 de outubro de 1988. 17 de outubro de 1988 Em entrevista concedida no Recife, poucos meses antes de sua morte, Gonzaga distinguiu · _Sección:_ Música, formação e trajetória artística
-- **Ozzy Osbourne**: Não sou uma pessoa religiosa, mas acredito em Deus.  
-  _Fuente:_ Declaração atribuída ao cantor em entrevistas sobre suas crenças pessoais e sua relação com a imagem religiosa associada ao heavy metal. · _Sección:_ Atribuídas
-- **Marvin Gaye**: Se alguém contribuísse com uma palavra ou um acorde, eu lhe daria vinte e cinco por cento de uma canção.  
-  _Fuente:_ GEORGE, Nelson. «Two Conversations with Marvin Gaye», entrevista originalmente concedida em 1983. 1983 Em entrevista ao jornalista Nelson George, Gaye comentou suas relações profissionais com os compo · _Sección:_ Música, criação artística e independência profissional
-- **Ville Valo**: Você deve sempre desafiar a si mesmo. Não faz sentido seguir a rotina.  
-  _Fuente:_ Dave Everley. Love, death and HIM: a classic interview with Ville Valo. Metal Hammer. 2013 Sobre a necessidade de renovação artística e as diferenças estilísticas entre os álbuns do HIM, particularmen · _Sección:_ Música, composição e criação artística
-- **Whitney Houston**: Minha mãe me ensinou a cantar, o método correto [...] a respirar com o diafragma.  
-  _Fuente:_ The Gospel According to Whitney. Los Angeles Times, 29 de julho de 1999. 29 de julho de 1999 Sobre sua formação técnica sob a orientação de Cissy Houston, que também a incentivou a estudar as interpre · _Sección:_ Formação musical, interpretação e carreira
-- **Elza Soares**: Eu sempre quis fazer coisa diferente, não suporto rótulo, não sou refrigerante.  
-  _Fuente:_ GZH, 20 de janeiro de 2022. Sobre sua resistência às classificações e convenções da indústria musical. · _Sección:_ Citações / Música e carreira artística
-- **Mick Jagger**: Envolvi-me muito com o lado empresarial dos Stones, principalmente porque sentia que ninguém mais estava interessado.  
-  _Fuente:_ Sky News. Keith sorry for offending Mick, 16 de março de 2012. março de 2012 Sobre a divisão de responsabilidades entre os integrantes dos Rolling Stones, particularmente durante a década de 1980. Jag · _Sección:_ Relações profissionais e administração dos Rolling Stones
+- **Kelly Osbourne**: Foram os cinco melhores anos da minha vida profissional. Sou muito grata pela experiência.  
+  _Fuente:_ Kelly Osbourne Addresses Fashion Police Exit on The Talk, TheWrap, 10 de março de 2015. 10 de março de 2015 Em entrevista ao programa The Talk, após deixar o programa Fashion Police, no qual trabalhou · _Sección:_ Citações / Carreira, televisão e fama
+- **Elvis Presley**: Nunca superei aquilo que chamam de medo do palco. Passo por isso em todos os espetáculos.  
+  _Fuente:_ Entrevista gravada para o documentário Elvis on Tour, Metro-Goldwyn-Mayer, 1972; Graceland. 1972 Sobre o nervosismo que antecedia suas apresentações, mesmo após anos de experiência profissional. · _Sección:_ Música, carreira e criação artística
+- **Cardi B**: Pensei que poderia ser professora de história algum dia, mas o que me desanimou foi quando me disseram quanto se ganha.  
+  _Fuente:_ «Why the whole world is talking about Cardi B», i-D, 8 de fevereiro de 2018. 8 de fevereiro de 2018 Em entrevista anterior ao lançamento de Invasion of Privacy, Almánzar recordou seu interesse pela hi · _Sección:_ Formação, educação e ascensão profissional
+- **Felix Mendelssohn**: Os pensamentos que a música que amo me exprime não são demasiado indefinidos para serem traduzidos em palavras; pelo contrário, são demasiado definidos.  
+  _Fuente:_ Carta a Marc-André Souchay, 15 de outubro de 1842. Em: Briefe aus den Jahren 1830 bis 1847. Leipzig: Hermann Mendelssohn, 1878, p. 221. Ver Letters of Felix Mendelssohn-Bartholdy from 1833 to 1847. 15 · _Sección:_ Música, linguagem e expressão artística
+- **Rita Lee**: Eu gosto dessa palavra rock, pedra… É uma língua.  
+  _Fuente:_ Rita Lee lembra saída dos Mutantes e críticas por ser "roqueira senil". Entrevista de 1981, republicada pela Folha de S.Paulo em 10 de maio de 2023. 1981 Em entrevista sobre sua trajetória musical, re · _Sección:_ Música, rock e trajetória artística
+- **Paul McCartney**: Devo muito do que faço a Little Richard e ao seu estilo; e ele sabia disso.  
+  _Fuente:_ Paul on Little Richard, sítio oficial de Paul McCartney. 9 de maio de 2020 Homenagem publicada por ocasião da morte de Little Richard, com quem os Beatles conviveram e se apresentaram em Hamburgo, em  · _Sección:_ Música, composição e influências artísticas
 - **Martinho da Vila**: citação>O samba foi mal visto e mal falado por muito tempo, assim como fazem com o funk hoje.  
   _Fuente:_ «Martinho da Vila: “O samba foi mal falado como o funk é hoje”». Quatro Cinco Um, 2024. 2024 Martinho estabeleceu uma comparação entre a marginalização histórica do samba e a estigmatização contemporâ · _Sección:_ Racismo, identidade negra e relações com a África
-- **Ivan Lins**: Cara, eu fechei os vidros do Karmann-Ghia, taquei o rádio a toda altura, parei o carro na rua.  
-  _Fuente:_ 29 de agosto de 2025 Ao recordar a primeira vez que ouviu no rádio «Madalena» na voz de Ella Fitzgerald. · _Sección:_ Verificadas
-- **Cazuza**: Eu acho que já que eu tô no palco, que as pessoas estão indo me ver, eu tenho a obrigação de melhorar.  
-  _Fuente:_ Entrevista transcrita por Leidiane Lopes de Souza, Universidade de Brasília, 2012, p. 145, nota 408 dezembro de 1988 Em resposta a uma pergunta sobre a mudança em sua maneira de cantar. · _Sección:_ Rock, composição e palco
-- **João Donato**: Eu não tenho nada a ver com a bossa nova.  
-  _Fuente:_ O Pasquim, 1977. Entrevista reproduzida por TelesToques, 17 de julho de 2023. 1977 Em entrevista ao jornal O Pasquim, Donato manifestou reservas quanto à sua identificação exclusiva com a bossa nova.  · _Sección:_ Formação musical, bossa nova e música brasileira
-- **Gaby Amarantos**: Parece que eu só posso cantar tecnobrega, mas eu sou uma cantora. Há outras coisas que eu sei fazer.  
-  _Fuente:_ Gshow. 4 de junho Sobre as limitações impostas pelos rótulos musicais à sua trajetória artística, durante participação no programa Conversa com Bial, ao lado de Dona Onete. · _Sección:_ Carreira, música e identidade artística
-- **Miley Cyrus**: Jesus ama você e o seu parceiro. Ele sempre quer te mostrar o quanto se importa com você. Esse preconceito é como um papai que deixa de amar seu filho quando descobre que ele é gay. Isso é errado e muito triste. Todo mundo merece ser feliz.  
-  _Fuente:_ «Miley Cyrus recebe bombardeio de críticas depois de apoiar casamento gay», Vírgula, 19 de março de 2010. 2010 Manifestação favorável ao casamento entre pessoas do mesmo sexo. Cyrus, cuja formação fam · _Sección:_ Sexualidade, liberdade individual e diversidade
-- **Steve Harris**: Escutem muitas pessoas diferentes, assimilem um pouco de cada uma e desenvolvam algo próprio.  
-  _Fuente:_ Steve Harris and Dave Murray of Iron Maiden Open Up in 1988 Guitar World Interview, Guitar World, entrevista de 1988, republicada em 2011. 1988 Conselho dirigido aos baixistas que identificavam Harris · _Sección:_ Citações / Formação musical e influências
-- **Carlinhos Brown**: Os projetos sociais não são mérito nenhum para mim, e sim uma forma de gratidão, de retribuir tudo que consegui.  
-  _Fuente:_ Batuque do bem. Revista Filantropia, 2012. 2012 Em entrevista sobre a Associação Pracatum Ação Social, organização sem fins lucrativos fundada em 1994. A entidade desenvolve programas de educação musi · _Sección:_ Candeal, educação e transformação social
-- **Lou Reed**: A música é tão maravilhosa que é bastante extraordinário direcioná-la apenas às crianças.  
-  _Fuente:_ Entrevista à revista Performing Songwriter, 2000; republicada em The Life and Music of Lou Reed, 2013. 2000 Reed questionou a identificação do rock exclusivamente com o público adolescente. Sua produç · _Sección:_ Composição, literatura e experimentação musical
-- **Kelly Osbourne**: É preciso lembrar que ninguém havia feito antes o que nós fizemos.  
-  _Fuente:_ Entrevista ao podcast Armchair Expert, 2021; Kelly Osbourne says she's proud to be a nepo baby, The Independent, 18 de janeiro de 2024. 2021 Recordando a produção de The Osbournes, reality show transm · _Sección:_ Citações / Carreira, televisão e fama
-- **Ray Charles**: Se não sinto nada com a canção, então a deixo de lado.  
-  _Fuente:_ Ian Dove. Ray Charles: ‘Genius? That's nothing to be ashamed of’. New Musical Express, 1963. Republicado pelo The Guardian em 11 de março de 2015. maio de 1963 Em entrevista concedida durante sua prim · _Sección:_ Música, criatividade e influências artísticas
-- **Alanis Morissette**: Quando alguém diz que sou raivosa, isso é, na verdade, um elogio.  
-  _Fuente:_ Alanis Morissette: I still have PTSD from the Jagged Little Pill era. It was a profound violation. The Guardian, 16 de agosto de 2012. 16 de agosto de 2012 Ao discutir a associação recorrente de sua i · _Sección:_ Mulheres, feminismo e indústria musical
-- **Paul McCartney**: Minha estratégia é bastante simples: sempre acompanho o que Ringo está fazendo no bumbo.  
-  _Fuente:_ Entrevista ao Melody Maker, When We Stop Selling Records, We'll Probably Pack It In. 31 de outubro de 1964 Sobre a integração entre o contrabaixo e a bateria de Ringo Starr na estrutura rítmica dos Be · _Sección:_ Música, composição e influências artísticas
-- **Bob Dylan**: Tenho enorme admiração por McCartney. Ele é o único por quem sinto tamanha admiração. Ele consegue fazer tudo.  
-  _Fuente:_ Entrevista à revista Rolling Stone, 2007; reproduzida em Bob Dylan in This Month's Rolling Stone, sítio oficial de Paul McCartney, 13 de maio de 2009. 2007 Sobre a versatilidade musical de Paul McCart · _Sección:_ Influências e relações com outros artistas
-- **João Gordo**: Fui prejudicado pelo uso de drogas, percebo os efeitos danosos à memória e às vezes me sinto meio burro. Hoje sou viciado em minha filha de três meses e em minha música.  
-  _Fuente:_ IstoÉ Gente 9 de agosto de 2004 · _Sección:_ Família e drogas
-- **Nando Reis**: O tipo de música que sempre me atraiu, a que mais me interessou foi a música que vi o Caetano [Veloso] fazendo nos anos 70.  
-  _Fuente:_ TV CULT. Entrevista com Nando Reis. setembro de 2014 Sobre a influência da produção musical de Caetano Veloso durante a década de 1970, período posterior ao tropicalismo e marcado pela aproximação ent · _Sección:_ Música, composição e carreira artística
-- **Morrissey**: Assim que alguém começa a cantar, algo diferente acontece com seu rosto.  
-  _Fuente:_ Entrevista ao The Philippine Star, 19 de abril de 2012. 19 de abril de 2012 Ao comentar as particularidades da interpretação vocal, Morrissey destacou as transformações corporais e expressivas que aco · _Sección:_ Música, literatura e criação artística
-- **Alceu Valença**: Eu sou um artista tão múltiplo quanto a minha cultura.  
-  _Fuente:_ «Eu sou um artista tão múltiplo quanto a minha cultura, diz Alceu Valença», Diario de Pernambuco, 13 de fevereiro de 2020. 13 de fevereiro de 2020 Em entrevista concedida em sua residência no sítio hi · _Sección:_ Identidade cultural e música nordestina
+- **Peter Tosh**: Minha música não existe para fazer você rebolar e dançar.  
+  _Fuente:_ MILLER, Herbie. Peter Tosh – the musician and the revolutionary. The Jamaica Gleaner, 30 de abril de 2023. Em declaração recordada pelo pesquisador e produtor musical Herbie Miller, Tosh distinguiu as · _Sección:_ Igualdade racial, justiça e emancipação africana
+- **Cássia Eller**: Os principais são John Lennon e Paul McCartney. Eu comecei a tocar violão aprendendo as músicas dos Beatles.  
+  _Fuente:_ Gabriel de Sá. Na época dos punks, eu era boa moça, diz Cássia Eller em entrevista rara de 1992. Portal Uai, 21 de junho de 2015. setembro de 1992 Em resposta a uma pergunta sobre suas principais insp · _Sección:_ Formação, carreira e influências musicais
+- **Louis Armstrong**: Toda música é música do povo. Nunca ouvi um cavalo cantar uma canção.  
+  _Fuente:_ Leonard Feather, The Book of Jazz, 1957; também reproduzido no obituário de Louis Armstrong publicado pelo The New York Times, 7 jul. 1971. Comentário bem-humorado sobre as distinções entre os gêneros · _Sección:_ Jazz, interpretação e identidade musical
+- **Taylor Swift**: Nós fizemos aquele «giro» no camarim, quando estávamos ensaiando. Nós começamos a dançar, rodopiar e foi tudo muito divertido. Então decidimos incorporar esse passo no palco […] Foi o melhor momento de todos.  
+  _Fuente:_ Laiza Kertscher, «Taylor Swift comenta como foi dividir o palco com os Rolling Stones», Cifra Club News, 20 de junho de 2013. 2013 Swift recorda os ensaios e a apresentação realizada com Mick Jagger d · _Sección:_ Composição, carreira artística e influências musicais
+- **Prince**: Queria que minha música, ainda hoje, falasse mais alto por mim.  
+  _Fuente:_ CNN. Entrevista ao programa Larry King Live, reproduzida em 22 de abril de 2016. 1999 Em entrevista a Larry King, ao explicar sua preferência por limitar a exposição pessoal nos meios de comunicação e · _Sección:_ Música, criatividade e formação artística
+- **Ville Valo**: Você deve sempre desafiar a si mesmo. Não faz sentido seguir a rotina.  
+  _Fuente:_ Dave Everley. Love, death and HIM: a classic interview with Ville Valo. Metal Hammer. 2013 Sobre a necessidade de renovação artística e as diferenças estilísticas entre os álbuns do HIM, particularmen · _Sección:_ Música, composição e criação artística
+- **Little Richard**: Foi injusto, tanto em relação aos royalties quanto aos direitos de publicação.  
+  _Fuente:_ Nicholas Jennings. Little Richard – Interview with the Legend. Sobre os contratos estabelecidos com a indústria fonográfica e a remuneração de suas composições e gravações. Em 1984, Richard moveu açõe · _Sección:_ Reconhecimento artístico, racismo e indústria fonográfica
+- **João Donato**: Eu tinha muita dificuldade para achar trabalho aqui, porque diziam que minha música era muito moderna para a época, muito dissonante.  
+  _Fuente:_ Entrevista a Corazza, reproduzida em SILVA, Márcio de Oliveira. Dissertação de mestrado. Universidade de Brasília, 2018. Ao recordar os primeiros anos de sua carreira, Donato atribuiu parte de sua dec · _Sección:_ Formação musical, bossa nova e música brasileira
+- **Richard Wagner**: Se tivéssemos uma verdadeira vida, não precisaríamos de arte.  
+  _Fuente:_ WAGNER, Richard. Richard Wagner's Letters to His Dresden Friends, Theodor Uhlig, Wilhelm Fischer, and Ferdinand Heine, p. 172. Carta a Theodor Uhlig. 12 de janeiro de 1852 Carta dirigida ao compositor · _Sección:_ Arte, música e criação dramática
+- **Ludwig van Beethoven**: Ó vós, homens que me considerais ou declarais hostil, obstinado ou misantropo, como sois injustos comigo! Não conheceis a causa secreta daquilo que vos parece ser assim.  
+  _Fuente:_ Testamento de Heiligenstadt, 1802. 6 de outubro de 1802 Na abertura do Testamento de Heiligenstadt, documento dirigido a seus irmãos, no qual descreve o isolamento social provocado pela perda da audiç · _Sección:_ Vida pessoal, surdez e destino
+- **Marina Lima**: Quando vi que gostava mesmo do negócio, fui estudar violão clássico.  
+  _Fuente:_ Marina Lima: o chamado da música. Jornal da Unesp, 5 de abril de 2024. 5 de abril de 2024 Ao recordar sua formação musical, Marina destacou a passagem do aprendizado infantil do instrumento para o est · _Sección:_ Formação musical, composição e criação artística
+- **Billy Corgan**: Portanto, minha atitude é clara agora: é comigo ou fora. Eles concordam.  
+  _Fuente:_ «Billy Corgan ameaça romper com o Smashing». Folha de S.Paulo, 19 de janeiro de 1994. 1994 Em entrevista ao jornal francês Libération, Corgan criticou a dedicação dos demais integrantes dos Smashing P · _Sección:_ Personalidade, relações profissionais e competitividade
+- **Mick Jagger**: Envolvi-me muito com o lado empresarial dos Stones, principalmente porque sentia que ninguém mais estava interessado.  
+  _Fuente:_ Sky News. Keith sorry for offending Mick, 16 de março de 2012. março de 2012 Sobre a divisão de responsabilidades entre os integrantes dos Rolling Stones, particularmente durante a década de 1980. Jag · _Sección:_ Relações profissionais e administração dos Rolling Stones
+- **Ed Motta**: Sou um bobo da corte cheio de informação acerca daquilo que faz. Não me pergunte sobre o Luiz Estevão, porque não sei quem é. Mas, se quiser saber qual é a nova banda do guitarrista do Smiths, eu sei dizer.  
+  _Fuente:_ Revista Veja 23 de agosto de 2000 Sobre seus conhecimentos musicais e seu desinteresse por determinados assuntos da política brasileira. · _Sección:_ Vida pessoal e comportamento
+- **Hermeto Pascoal**: Não comprem para seus filhos brinquedos que não fazem barulho. Esses bichinhos de pelúcia são muito fofinhos, mas não produzem som algum.  
+  _Fuente:_ Hermeto: o alquimista sonoro de todas as emoções. Cliquemusic. O compositor defendia a exploração espontânea das possibilidades sonoras dos objetos cotidianos, especialmente durante a infância. · _Sección:_ Música universal, criatividade e natureza
+- **Joseph Haydn**: Eu estava isolado do mundo; ninguém ao meu redor podia fazer-me duvidar de mim mesmo ou atormentar-me, e assim fui obrigado a tornar-me original.  
+  _Fuente:_ GRIESINGER, Georg August. Biographische Notizen über Joseph Haydn. Leipzig: Breitkopf & Härtel, 1810, p. 24–25. Ver documentação biográfica de Joseph Haydn. Em depoimento ao seu biógrafo Georg August  · _Sección:_ Composição musical, originalidade e formação artística
+- **João Donato**: João Gilberto, com Tom Jobim, ajudou a internacionalizar a nossa música.  
+  _Fuente:_ «Encontros iluminados». Correio Braziliense, 9 de julho de 2019. 2016 Em entrevista concedida por ocasião dos 85 anos de João Gilberto, Donato destacou a importância de seu amigo e parceiro musical pa · _Sección:_ Formação musical, bossa nova e música brasileira
+- **50 Cent**: Os mais realizados e afortunados alcançam o sucesso uma vez; consegui chegar ao topo duas vezes.  
+  _Fuente:_ Curtis Jackson, Hustle Harder, Hustle Smarter, Amistad, 2020. 2020 Em seu livro Hustle Harder, Hustle Smarter, Jackson distingue sua ascensão como intérprete musical de sua posterior consolidação como · _Sección:_ Dinheiro, negócios e ambição profissional
+- **Roberto Carlos**: Quando eu resolvi ser cantor eu queria ter muito sucesso e um carro conversível.  
+  _Fuente:_ Clarín 2014 Ao recordar suas ambições no início da carreira musical. · _Sección:_ Música e carreira artística
+- **Leonard Bernstein**: Permite que a música seja ouvida da maneira mais clara e eficaz.  
+  _Fuente:_ Young People's Concerts. 1958 Sobre os objetivos de uma boa orquestração, cuja função não se limita à ornamentação de uma composição, mas envolve a adequada distribuição dos elementos musicais entre o · _Sección:_ Citações / Composição e interpretação musical
+- **Gustav Mahler**: Que pena não poder sair e caminhar lá fora.  
+  _Fuente:_ Carta a Alma Mahler, citada em CAREY, Leo. «The Meaning of Mahler». The New York Review of Books, 17 de dezembro de 2015. Em carta a Alma Mahler, o compositor manifestou seu desejo de explorar a paisa · _Sección:_ Natureza, existência e experiência humana
 - **Sandy**: O estilo de música que eu estava buscando fazer estava dentro de mim e não condizia com show em estádio.  
   _Fuente:_ «Após turnê com Junior, Sandy confessa preferir carreira solo». Notícias da TV, 2020. 2020 Sobre sua preferência pela carreira solo, mesmo após o sucesso comercial da turnê comemorativa Nossa História · _Sección:_ Música, carreira e formação artística
-- **Katy Perry**: Eu tenho lembranças vívidas de ajoelhar ao lado da minha cama aos nove anos, fazer minha oração e pedir a Deus seios tão grandes que se eu deitasse não conseguiria olhar para os meus pés.  
-  _Fuente:_ Katy Perry diz que pediu a Deus por seios grandes. iG, 17 de agosto de 2009; Katy's boob wish. Cosmopolitan, 17 de agosto de 2009. agosto de 2009 Ao recordar, de maneira humorística, sua infância em u · _Sección:_ Identidade, comportamento e vida pessoal
+- **Freddie Mercury**: Uma canção pode significar qualquer coisa.  
+  _Fuente:_ «Freddie Mercury: In his Own Words». Radio X. Sobre a liberdade de interpretação das composições musicais pelo público. · _Sección:_ Música, composição e influências artísticas
+- **Nando Reis**: Mas foi com a Cássia que realizei um desejo de criança: de ser o Caetano e o Gil para uma cantora da minha geração.  
+  _Fuente:_ Billboard Brasil. Nando Reis: 'Fiz coisas terríveis em mim e com pessoas que amo'. 2024 Sobre sua parceria artística com Cássia Eller, estabelecendo uma comparação com a relação musical de Caetano Vel · _Sección:_ Música, composição e carreira artística
+- **Steve Harris**: Estou mais interessado em escrever boas músicas. Nunca me preocupei em ser um grande baixista.  
+  _Fuente:_ BACON, Tony. Interview: Steve Harris on Iron Maiden's Foundation, entrevista de 1992, publicada pela Reverb, 23 de julho de 2020. 1992 Harris distingue sua atividade como compositor da busca pelo reco · _Sección:_ Citações / Técnica instrumental e composição
+- **Adele**: Minha mente ganha vida quando estou compondo.  
+  _Fuente:_ VAN METER, Jonathan. «Adele: One and Only». Vogue. 12 de fevereiro de 2012 Sobre sua capacidade de expressar sentimentos e experiências pessoais por meio da composição musical. · _Sección:_ Música, composição e identidade artística
+- **Cartola**: Gosto de fazer samba de dor de cotovelo, falando de mulher, de amor, de Deus, porque é isso que acho importante e acaba se tornando uma coisa importante.  
+  _Fuente:_ «Cartola». Almanaque Folha, Folha de S.Paulo. O compositor identifica os sentimentos amorosos e as questões existenciais como elementos centrais de sua produção musical. Sua obra distingue-se pela ela · _Sección:_ Samba, composição musical e identidade mangueirense
+- **Ney Matogrosso**: Diziam que artista não podia andar na rua, como eu ia perder o direito de andar na rua com 31 anos de idade?  
+  _Fuente:_ Caroline Ferreira, «Ney Matogrosso conta por que usava máscara no início da carreira», CNN Brasil, 25 de abril de 2025 24 de abril de 2025 Ao explicar por que se apresentava com o rosto pintado no iní · _Sección:_ Palco, repertório e televisão
+- **Geraldo Vandré**: Nunca dependi muito da palavra inspiração. Escolhia os temas.  
+  _Fuente:_ Geneton Moraes Neto. Entrevista à GloboNews, reproduzida em «Depois de anos de silêncio, Geraldo Vandré concede entrevista», Vermelho, 27 de setembro de 2010. 12 de setembro de 2010 Em entrevista ao j · _Sección:_ Música brasileira, identidade cultural e criação artística
+- **Amy Winehouse**: Eu diria que o jazz é minha própria linguagem.  
+  _Fuente:_ HODGKINSON, Will. «Frank opinions». The Guardian. 27 de fevereiro de 2004 Sobre a importância do jazz em sua formação musical e na construção de sua identidade artística. · _Sección:_ Música, composição e influências artísticas
+- **Ray Charles**: No que me diz respeito, existem apenas dois tipos de música: a boa e a ruim.  
+  _Fuente:_ Rome Neal. Ray Charles: Music Is His Life. CBS News, 1 de maio de 2003. 2003 Em entrevista sobre a diversidade de sua produção artística. Charles rejeitava as divisões rígidas entre gêneros musicais e · _Sección:_ Música, criatividade e influências artísticas
+- **Louis Armstrong**: A música é a própria vida. O que seria deste mundo sem boa música? Não importa de que tipo seja.  
+  _Fuente:_ ARMSTRONG, Louis. «Letter to L/Cpl. Villec (1967)». Em: Thomas Brothers (org.), Louis Armstrong, in His Own Words: Selected Writings. Oxford University Press, 1999. 1967 Em carta a um militar estaduni · _Sección:_ Jazz, interpretação e identidade musical
+- **Elis Regina**: A música é meu arco, minha flecha, meu motor, meu combustível e minha solidão. Amigo, cantar é um ato que se comete absolutamente só e eu adoro.  
+  _Fuente:_ Elis Especial n.º 1, programa Sexta-feira Nobre, Rede Globo, monólogo de abertura. Declamação apresentada na abertura de um especial televisivo da cantora, no qual as apresentações musicais eram inter · _Sección:_ Música, interpretação e criação artística
 
 ## Curiosidades: 60 al azar
 
