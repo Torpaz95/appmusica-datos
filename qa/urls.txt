@@ -1,4 +1,2 @@
-https://en.wikiquote.org/w/index.php?title=Elton_John&action=raw
-https://it.wikiquote.org/w/index.php?title=Bob_Dylan&action=raw
-https://pt.wikiquote.org/w/index.php?title=Gal_Costa&action=raw
-https://de.wikiquote.org/w/index.php?title=Madonna&action=raw
+https://es.wikiquote.org/w/index.php?title=Joaqu%C3%ADn_Sabina&action=raw
+https://es.wikiquote.org/w/index.php?title=Silvio_Rodr%C3%ADguez&action=raw
