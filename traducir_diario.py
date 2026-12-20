@@ -86,6 +86,17 @@ def desmarcar(t):
     return html.unescape(re.sub(r"</?x>", "", t))
 
 
+# Misma entrada para todas las curiosidades de un idioma (DeepL alterna «Wussten Sie» y
+# «Wusstest du», «Lo sapevate» y «Sapevate»).
+INICIOS = {"de": [(r"^Wussten Sie,", "Wusstest du,")], "it": [(r"^Lo sapevate che", "Sapevate che")]}
+
+
+def igualar(t, l):
+    for a, b in INICIOS.get(l, []):
+        t = re.sub(a, b, t)
+    return t
+
+
 def main():
     if not os.environ.get("DEEPL_KEY"):
         print("Falta DEEPL_KEY: no se traduce nada.")
@@ -129,9 +140,13 @@ def main():
             "text": marcar(texto, conservar), "source_lang": "EN", "target_lang": IDIOMAS[l],
             "tag_handling": "xml", "ignore_tags": "x", "preserve_formatting": "1",
         })
-        cache.setdefault(texto, {})[l] = desmarcar(r["translations"][0]["text"])
+        cache.setdefault(texto, {})[l] = igualar(desmarcar(r["translations"][0]["text"]), l)
         gastados += coste
         hechas += 1
+
+    for tr in cache.values():
+        for l in list(tr):
+            tr[l] = igualar(tr[l], l)
 
     # Meter las traducciones en el archivo del día (al final de cada elemento).
     def poner(item, es_fact):
