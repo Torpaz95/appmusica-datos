@@ -1,32 +1,5 @@
 # Traducciones DeepL — muestras de los próximos días
 
-## Día 2026-12-20
-
-- **en:** Did you know that in 2009, the Mariachi Divas de Cindy Shea became the first all-female mariachi band to be nominated for a Grammy Award and the first to win one?
-- **es:** ¿Sabías que, en 2009, las Mariachi Divas de Cindy Shea se convirtieron en la primera banda de mariachi formada íntegramente por mujeres en ser nominada a un premio Grammy y en la primera en ganarlo?
-- **de:** Wusstest du, dass die Mariachi Divas de Cindy Shea im Jahr 2009 als erste rein weibliche Mariachi-Band für einen Grammy nominiert wurden und als erste einen Grammy gewonnen haben?
-- **fr:** Saviez-vous qu'en 2009, les Mariachi Divas de Cindy Shea sont devenues le premier groupe de mariachi entièrement féminin à être nominé pour un Grammy Award et le premier à en remporter un ?
-- **it:** Sapevate che nel 2009 le Mariachi Divas de Cindy Shea sono state la prima band mariachi composta interamente da donne a essere nominata per un Grammy Award e la prima a vincerne uno?
-- **pt:** Você sabia que, em 2009, as Mariachi Divas de Cindy Shea se tornaram a primeira banda de mariachi formada exclusivamente por mulheres a ser indicada ao Prêmio Grammy e a primeira a ganhar um?
-
-## Día 2026-12-21
-
-- **en:** Did you know that Palestinian rapper Shadia Mansour, the "first lady of Arabic Hip Hop", was born in London to Christian parents?
-- **es:** ¿Sabías que la rapera palestina Shadia Mansour, la «first lady of Arabic Hip Hop», nació en Londres de padres cristianos?
-- **de:** Wusstest du, dass die palästinensische Rapperin Shadia Mansour, die „first lady of Arabic Hip Hop“, als Tochter christlicher Eltern in London geboren wurde?
-- **fr:** Saviez-vous que la rappeuse palestinienne Shadia Mansour, la « first lady of Arabic Hip Hop », est née à Londres de parents chrétiens ?
-- **it:** Sapevate che la rapper palestinese Shadia Mansour, la “first lady of Arabic Hip Hop”, è nata a Londra da genitori cristiani?
-- **pt:** Você sabia que a rapper palestina Shadia Mansour, a “first lady of Arabic Hip Hop”, nasceu em Londres, filha de pais cristãos?
-
-## Día 2026-12-22
-
-- **en:** Did you know that Indian musician Niladri Kumar started learning the sitar at the age of four and gave his first live performance when he was six years old?
-- **es:** ¿Sabías que el músico indio Niladri Kumar empezó a aprender a tocar el sitar a los cuatro años y ofreció su primer concierto en directo cuando tenía seis años?
-- **de:** Wusstest du, dass der indische Musiker Niladri Kumar im Alter von vier Jahren mit dem Sitarunterricht begann und mit sechs Jahren seinen ersten Live-Auftritt hatte?
-- **fr:** Saviez-vous que le musicien indien Niladri Kumar a commencé à apprendre le sitar à l'âge de quatre ans et qu'il a donné son premier concert à l'âge de six ans ?
-- **it:** Sapevate che il musicista indiano Niladri Kumar ha iniziato a suonare il sitar all’età di quattro anni e ha tenuto il suo primo concerto dal vivo quando ne aveva sei?
-- **pt:** Você sabia que o músico indiano Niladri Kumar começou a aprender a tocar sitar aos quatro anos de idade e fez sua primeira apresentação ao vivo aos seis anos?
-
 ## Día 2026-12-23
 
 - **en:** Did you know that Australian singer Lana Cantrell, a 1968 Grammy Award nominee for Best New Artist, later became an entertainment lawyer in New York City?
@@ -62,4 +35,31 @@
 - **fr:** Saviez-vous que, bien que Maximilien II ait remplacéAlard du Gaucquier au poste de maître de chapelle, il avait suffisamment d'estime pour lui pour lui accorder un titre de noblesse ?
 - **it:** Sapevate che, pur avendo sostituitoAlard du Gaucquier come maestro di cappella, Massimiliano II lo stimava a tal punto da concedergli un titolo nobiliare?
 - **pt:** Você sabia que, embora Maximiliano II tenha substituído Alard du Gaucquier como maestro da capela, ele o estimava tanto a ponto de conceder-lhe um título de nobreza?
+
+## Día 2026-12-27
+
+- **en:** Did you know that Vajara, founded in 1999, is Tibet's oldest and most famous rock and roll band?
+- **es:** ¿Sabías que Vajara, fundada en 1999, es la banda de rock and roll más antigua y famosa del Tíbet?
+- **de:** Wusstest du, dass Vajara, gegründet 1999, Tibets älteste und berühmteste Rock-’n’-Roll-Band ist?
+- **fr:** Saviez-vous que Vajara, fondé en 1999, est le groupe de rock'n'roll le plus ancien et le plus célèbre du Tibet ?
+- **it:** Sapevate che i Vajaras, fondati nel 1999, sono la band rock and roll più antica e famosa del Tibet?
+- **pt:** Você sabia que a Vajara, fundada em 1999, é a banda de rock and roll mais antiga e famosa do Tibete?
+
+## Día 2026-12-28
+
+- **en:** Did you know that jazz singer Judi Singh mother and father were, respectively, among the earliest Black and Sikh settlers of Alberta, Canada?
+- **es:** ¿Sabías que los padres de la cantante de jazz Judi Singh figuraban, respectivamente, entre los primeros colonos negros y sijs de Alberta (Canadá)?
+- **de:** Wusstest du, dass die Mutter und der Vater der Jazzsängerin Judi Singh zu den ersten schwarzen bzw. Sikh-Siedlern in Alberta, Kanada, gehörten?
+- **fr:** Saviez-vous que la mère et le père de la chanteuse de jazz Judi Singh figuraient respectivement parmi les tout premiers colons noirs et sikhs de l'Alberta, au Canada ?
+- **it:** Sapevate che i genitori della cantante jazz Judi Singh erano, rispettivamente, tra i primi coloni di origine afroamericana e sikh dell’Alberta, in Canada?
+- **pt:** Você sabia que os pais da cantora de jazz Judi Singh estavam, respectivamente, entre os primeiros colonos negros e sikhs de Alberta, no Canadá?
+
+## Día 2026-12-29
+
+- **en:** Did you know that Charles D'Almaine was the first person to make a record using the Stroh violin?
+- **es:** ¿Sabías que Charles D'Almaine fue la primera persona en grabar un disco utilizando el violín Stroh?
+- **de:** Wusstest du, dass Charles D'Almaine der Erste war, der mit der Stroh-Geige eine Schallplatte aufgenommen hat?
+- **fr:** Saviez-vous qu'Charles D'Almainea a été le premier à enregistrer un disque à l'aide du violon Stroh ?
+- **it:** Sapevate che Charles D'Almaine è stato il primo a registrare un disco utilizzando il violino Stroh?
+- **pt:** Você sabia que Charles D'Almaine foi a primeira pessoa a gravar um disco usando o violino Stroh?
 
