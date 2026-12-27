@@ -1,1 +1,1 @@
-https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Andy%20Cizek&language=en&format=json
+https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q128804159&props=sitelinks|claims&format=json
