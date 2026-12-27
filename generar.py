@@ -159,6 +159,10 @@ def descripcion_musical(desc):
     return o is None or m.start() < o.start()
 
 
+# Tipos de disco (igual que ALBUM_TYPES de AlbumRepository.kt y TIPOS de generar_discos.py).
+TIPOS_DISCO = ["Q482994", "Q208569", "Q209939", "Q222910", "Q1366112", "Q2635894", "Q169930", "Q4176708",
+               "Q217199", "Q1754581", "Q24672043", "Q55850593"]
+
 # ---------------------------------------------------------------- consultas a Wikidata
 
 def sparql(q, intentos=4):
@@ -588,7 +592,36 @@ def main():
             if n % 25 == 0 or n == len(lotes):
                 print(f"  detalles: lote {n}/{len(lotes)} ({(time.time() - t0) / 60:.0f} min)", flush=True)
 
+    # Quien tiene al menos un disco propio con artículo en Wikipedia también es músico, aunque su
+    # descripción empiece por otra cosa («American actor and rapper»: Will Smith, con «Big Willie
+    # Style»). Decisión del 27/12/2026. Solo se mira entre las personas que no pasarían por la
+    # descripción.
+    def pasa_desc(e):
+        descs = [x for x in (e["desc"].get("es"), e["desc"].get("en")) if x]
+        return bool(descs) and any(descripcion_musical(x) for x in descs)
+    dudosos = sorted((i for i in personas if info.get(i) and info[i]["wp"] > 0 and not pasa_desc(info[i])),
+                     key=lambda x: int(x[1:]))
+    tipos_disco = " ".join("wd:" + t for t in TIPOS_DISCO)
+
+    def con_disco_lote(lote):
+        vals = " ".join("wd:" + x for x in lote)
+        for intento in range(3):
+            try:
+                b = sparql(f"""SELECT DISTINCT ?p WHERE {{ VALUES ?p {{ {vals} }} VALUES ?t {{ {tipos_disco} }}
+                    ?d wdt:P175 ?p; wdt:P31 ?t. ?art schema:about ?d; schema:isPartOf ?w.
+                    ?w wikibase:wikiGroup "wikipedia" }}""")
+                return {qid(x["p"]["value"]) for x in b}
+            except Exception:
+                time.sleep(20)
+        return set()
+    con_disco = set()
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        for parte in ex.map(con_disco_lote, [dudosos[i:i + 300] for i in range(0, len(dudosos), 300)]):
+            con_disco |= parte
+    print(f"Personas que entran por tener discos con artículo: {len(con_disco)} de {len(dudosos)}", flush=True)
+
     motivos = Counter()
+    motivos["(entran por tener discos propios con artículo)"] = len(con_disco)
     motivos_nombre = Counter()
     artistas = []
     for i in ids:
@@ -624,7 +657,7 @@ def main():
             # Basta con que UNA de las dos lo diga (propietario, 27/12/2026: «que salgan músicos sí o
             # sí»): Wikidata cambió en diciembre de 2026 miles de descripciones en español por otras
             # genéricas («profesora universitaria estadounidense» para la pianista Ursula Oppens).
-            if not descs or not any(descripcion_musical(x) for x in descs):
+            if not (i in con_disco or (descs and any(descripcion_musical(x) for x in descs))):
                 motivos["persona sin descripción" if not desc else "descripción no musical"] += 1
                 continue
             tipo = "f" if e["ocup"] & MUJER else "p"
