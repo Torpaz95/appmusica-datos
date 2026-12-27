@@ -554,6 +554,28 @@ def main():
     for t in tipos_grupo:
         grupos |= candidatos("P31", t)
     grupos -= personas
+    # Miembros de bandas sin profesión en Wikidata (P106 vacío): p. ej. Andy Cizek, cantante de
+    # Monuments, tiene artículo pero ninguna profesión (27/12/2026). Se añaden los miembros de los
+    # grupos (P463 «miembro de» o P527 «tiene parte»); luego pasan los mismos filtros (descripción
+    # de músico, artículo en Wikipedia…).
+    lista_g = sorted(grupos, key=lambda x: int(x[1:]))
+    antes = len(personas)
+
+    def miembros(lote):
+        vals = " ".join("wd:" + g for g in lote)
+        for intento in range(3):
+            try:
+                b = sparql(f"""SELECT DISTINCT ?p WHERE {{ VALUES ?g {{ {vals} }}
+                    {{ ?p wdt:P463 ?g }} UNION {{ ?g wdt:P527 ?p }}
+                    ?p wdt:P31 wd:{HUMANO}; wikibase:sitelinks ?s. FILTER(?s > 0) }}""")
+                return {qid(x["p"]["value"]) for x in b}
+            except Exception:
+                time.sleep(20)
+        return set()
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        for parte in ex.map(miembros, [lista_g[i:i + 400] for i in range(0, len(lista_g), 400)]):
+            personas |= parte
+    print(f"Miembros de bandas añadidos: {len(personas) - antes}", flush=True)
     print(f"Candidatos: {len(personas)} personas, {len(grupos)} grupos", flush=True)
 
     ids = sorted(personas | grupos, key=lambda x: int(x[1:]))
