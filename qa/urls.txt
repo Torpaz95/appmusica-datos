@@ -1,1 +1,1 @@
-https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ursula%20Oppens&language=en&format=json
+https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q529493|Q4769814|Q10307813&props=descriptions|labels&languages=es|en|mul&format=json
