@@ -1,2 +1,1 @@
-https://es.wikiquote.org/w/index.php?title=Joaqu%C3%ADn_Sabina&action=raw
-https://es.wikiquote.org/w/index.php?title=Silvio_Rodr%C3%ADguez&action=raw
+https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Andy%20Cizek&language=en&format=json
