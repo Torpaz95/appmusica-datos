@@ -619,11 +619,12 @@ def main():
                 motivos["no es una persona real"] += 1
                 continue
             desc = e["desc"].get("es") or e["desc"].get("en") or ""
-            # D14: debe presentarse primero como músico. Si tiene descripción en español y en
-            # inglés, las dos tienen que decirlo («cantante, actor…» en una y «actor, singer…» en
-            # la otra quiere decir que no se dedica principalmente a la música).
+            # D14: debe presentarse primero como músico en su descripción en español o en inglés.
             descs = [x for x in (e["desc"].get("es"), e["desc"].get("en")) if x]
-            if not descs or not all(descripcion_musical(x) for x in descs):
+            # Basta con que UNA de las dos lo diga (propietario, 27/12/2026: «que salgan músicos sí o
+            # sí»): Wikidata cambió en diciembre de 2026 miles de descripciones en español por otras
+            # genéricas («profesora universitaria estadounidense» para la pianista Ursula Oppens).
+            if not descs or not any(descripcion_musical(x) for x in descs):
                 motivos["persona sin descripción" if not desc else "descripción no musical"] += 1
                 continue
             tipo = "f" if e["ocup"] & MUJER else "p"
