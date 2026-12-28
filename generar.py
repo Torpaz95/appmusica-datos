@@ -613,11 +613,28 @@ def main():
                 return {qid(x["p"]["value"]) for x in b}
             except Exception:
                 time.sleep(20)
-        return set()
-    con_disco = set()
+        return None  # no se sabe: no se guarda
+    # Lo ya mirado se guarda (datos/personas_con_disco.json) para no repetir la consulta, que es
+    # lenta (75 min el 27/12/2026): cada semana solo se miran las personas nuevas y 1/8 de las
+    # demás, por turnos, para notar discos nuevos.
+    ruta_cache = os.path.join(SALIDA, "personas_con_disco.json")
+    try:
+        cache = json.load(open(ruta_cache, encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    semana = int(time.time() // (7 * 86400)) % 8
+    mirar = [x for x in dudosos if x not in cache or int(x[1:]) % 8 == semana]
+    print(f"Discos propios: {len(mirar)} por mirar de {len(dudosos)}", flush=True)
     with ThreadPoolExecutor(max_workers=3) as ex:
-        for parte in ex.map(con_disco_lote, [dudosos[i:i + 300] for i in range(0, len(dudosos), 300)]):
-            con_disco |= parte
+        lotes = [mirar[i:i + 300] for i in range(0, len(mirar), 300)]
+        for lote, parte in zip(lotes, ex.map(con_disco_lote, lotes)):
+            if parte is None:
+                continue
+            for x in lote:
+                cache[x] = x in parte
+    con_disco = {x for x in dudosos if cache.get(x)}
+    os.makedirs(SALIDA, exist_ok=True)
+    json.dump(cache, open(ruta_cache, "w", encoding="utf-8"), separators=(",", ":"))
     print(f"Personas que entran por tener discos con artículo: {len(con_disco)} de {len(dudosos)}", flush=True)
 
     motivos = Counter()
