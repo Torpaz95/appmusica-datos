@@ -1,21 +1,21 @@
-# Informe de calidad — 2026-12-28 01:21 UTC
+# Informe de calidad — 2026-12-28 08:48 UTC
 
-- Artistas en la lista: **333.298** (244.511 personas, 88.787 grupos)
+- Artistas en la lista: **333.167** (244.377 personas, 88.790 grupos)
 - Tamaño del archivo: **8,1 MB**
-- Sin año: 47.755 (14.3 %)
-- Sin país: 28.860 (8.7 %)
-- Con foto: 117.521 (35.3 %)
-- Fallecidos: 88.540 (26.6 %)
+- Sin año: 47.759 (14.3 %)
+- Sin país: 28.836 (8.7 %)
+- Con foto: 117.407 (35.2 %)
+- Fallecidos: 88.520 (26.6 %)
 - Con su nombre artístico en vez del real: 547
-- Tiempo de generación: 226 min
+- Tiempo de generación: 106 min
 
 ## Descartados
 
-- persona sin descripción: 37.436
-- descripción no musical: 36.844
-- sin nombre en español, inglés ni multilingüe: 21.541
-- sin artículo en Wikipedia: 8.482
-- (entran por tener discos propios con artículo): 2.071
+- persona sin descripción: 37.437
+- descripción no musical: 36.984
+- sin nombre en español, inglés ni multilingüe: 21.540
+- sin artículo en Wikipedia: 8.480
+- (entran por tener discos propios con artículo): 1.933
 
 ## Casos de prueba de las reglas de búsqueda (D14)
 
