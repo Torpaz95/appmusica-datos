@@ -710,6 +710,13 @@ def main():
                              anio=e["anio"], pais=e["pais"], papel=papel, foto=e["foto"],
                              fallecido=e["fallecido"] and i in personas))
 
+    # Fotos de grupo que son el retrato de un solo miembro: fuera (fotos_grupos.py las mide).
+    from fotos_grupos import cargar_cache, es_retrato_de_uno
+    caras = cargar_cache()
+    for a in artistas:
+        if a["tipo"] == "g" and a["foto"] and es_retrato_de_uno(caras.get(a["foto"])):
+            a["foto"] = None
+
     artistas.sort(key=lambda a: (-a["fama"], a["nombre"]))
     ruta = os.path.join(SALIDA, "artistas.tsv.gz")
     limpio = lambda s: s.replace("\t", " ").replace("\n", " ").replace("|", "/")
