@@ -1,35 +1,35 @@
-# Informe de discos — 2026-12-22 17:08 UTC
+# Informe de discos — 2026-12-29 15:22 UTC
 
-- Discos: **179.947**
-- Tamaño: **3,5 MB**
-- Con año: 171.784
-- Con artículo en inglés: 137.374
-- Tiempo: 168 min
+- Discos: **185.618**
+- Tamaño: **3,7 MB**
+- Con año: 177.125
+- Con artículo en inglés: 141.093
+- Tiempo: 9 min
 
 ## Tipos (según Wikidata)
 
-- sin tipo en Wikidata: 103.470
-- S: 43.315
-- L: 10.998
-- C: 10.790
-- E: 9.838
-- B: 1.536
+- sin tipo en Wikidata: 106.766
+- S: 44.856
+- L: 11.294
+- C: 11.024
+- E: 10.065
+- B: 1.613
 
 ## Descartados
 
-- sin artículo en los 6 idiomas: 16.308
-- más de 2 intérpretes: 1.119
-- repetido: 680
-- vídeo: 129
+- sin artículo en los 6 idiomas: 16.905
+- más de 2 intérpretes: 1.137
+- repetido: 708
+- vídeo: 130
 - artículo de discografía: 22
 
 ## Los 40 más conocidos
 
 - Sgt. Pepper's Lonely Hearts Club Band — The Beatles (1967) · 80 Wikipedias
 - A Night at the Opera — Queen (1975) · 66 Wikipedias
+- Thriller — Michael Jackson (1982) · 66 Wikipedias
 - The Dark Side of the Moon — Pink Floyd (1973) · 65 Wikipedias
 - Abbey Road — The Beatles (1969) · 65 Wikipedias
-- Thriller — Michael Jackson (1982) · 65 Wikipedias
 - The Fame — Lady Gaga (2008) · 61 Wikipedias
 - Please Please Me — The Beatles (1963) · 59 Wikipedias
 - The Beatles — The Beatles (1968) · 58 Wikipedias
